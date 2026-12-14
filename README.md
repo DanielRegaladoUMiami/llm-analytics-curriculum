@@ -80,7 +80,7 @@
 
 ## License
 
-This repository is dual-licensed. The full texts are in [LICENSE](LICENSE).
+This repository uses two licenses:
 
-- **Course content** (this README, [`sessions/`](sessions/), [`docs/`](docs/) and [`project/`](project/)) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may reuse and adapt it, including commercially, as long as you give credit and link back to this repository.
-- **Code** in [`labs/`](labs/) is licensed under the [MIT License](https://opensource.org/licenses/MIT). You may use it in any project, as long as you keep the copyright notice.
+- **Course content** (this README, [`sessions/`](sessions/), [`docs/`](docs/) and [`project/`](project/)) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](LICENSE). You may reuse and adapt it, including commercially, as long as you give credit and link back to this repository.
+- **Code** and everything else in [`labs/`](labs/) is licensed under the [MIT License](https://opensource.org/licenses/MIT). See [labs/LICENSE](labs/LICENSE). You may use it in any project, as long as you keep the copyright notice.
