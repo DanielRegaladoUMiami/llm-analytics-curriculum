@@ -77,3 +77,10 @@
 ---
 
 *Links checked December 2026. Free tiers, versions and prices change quickly, so re-check [tool-stack](docs/tool-stack.md) and [logistics](docs/logistics.md) before the semester.*
+
+## License
+
+This repository is dual-licensed. The full texts are in [LICENSE](LICENSE).
+
+- **Course content** (this README, [`sessions/`](sessions/), [`docs/`](docs/) and [`project/`](project/)) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may reuse and adapt it, including commercially, as long as you give credit and link back to this repository.
+- **Code** in [`labs/`](labs/) is licensed under the [MIT License](https://opensource.org/licenses/MIT). You may use it in any project, as long as you keep the copyright notice.
