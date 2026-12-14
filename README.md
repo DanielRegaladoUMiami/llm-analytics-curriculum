@@ -1,0 +1,79 @@
+# Large Language Models for Business Analytics
+### A suggested 12-session graduate curriculum
+
+> **What this is.** A suggested design for a hypothetical graduate course on large language models for business analytics students. It is a proposal, not an official syllabus. It includes a session-by-session plan with linked material, the industry evidence behind each choice, a running project and one runnable sample lab.
+
+---
+
+## At a glance
+
+| Item | Detail |
+|---|---|
+| **Format** | 12 sessions of 2 hours, 2 per week over 6 weeks, plus a final presentation session |
+| **Audience** | Graduate business analytics students who already know Python, statistics and machine learning |
+| **Backbone** | Three skills that outlast any tool: **understand the model → engineer the system → evaluate the solution** |
+| **Running theme** | LLM → LLM with structured outputs → with retrieval → with tools → agent → agentic workflow |
+| **Reference case** | *Acme Outdoor*, a fictional retailer used in every in-class demo. Students apply each session to **their own project** |
+| **Principles** | Concepts over tools · build it by hand before using a framework · evaluation every week · code that works with any model provider |
+
+## Schedule
+
+**Prep effort:** 🟢 reuse common material · 🟡 update · 🔴 new preparation
+
+| Week | # | Session | Module | Prep | Project milestone |
+|---|---|---|---|---|---|
+| 1 | 1 | [Introduction to LLMs and the ecosystem](sessions/01-intro-to-llms/README.md) | 1 · Foundations | 🟢 | |
+| 1 | 2 | [Attention and the Transformer](sessions/02-attention-and-transformers/README.md) | 1 · Foundations | 🟢 | **M1** proposal + dataset on HF Hub |
+| 2 | 3 | [Training, post-training and reasoning](sessions/03-training-post-training-reasoning/README.md) | 1 · Foundations | 🟡 | |
+| 2 | 4 | [LLM APIs, model ecosystem and structured outputs](sessions/04-apis-and-structured-outputs/README.md) | 2 · Working with LLMs | 🟡 | **M2** baseline + test set · HW1 due |
+| 3 | 5 | [Prompt and context engineering](sessions/05-prompt-and-context-engineering/README.md) | 2 · Working with LLMs | 🟡 | |
+| 3 | 6 | [Retrieval-augmented generation](sessions/06-retrieval-augmented-generation/README.md) | 2 · Working with LLMs | 🟢 | **M3** context + RAG |
+| 4 | 7 | [Tool calling, the agent loop and MCP](sessions/07-tool-calling-agent-loop-mcp/README.md) · [sample lab](labs/session-07-agent-from-scratch/README.md) | 3 · Agent Engineering | 🔴 | |
+| 4 | 8 | [Agent harness engineering](sessions/08-agent-harness-engineering/README.md) | 3 · Agent Engineering | 🔴 | **M4** agent with tools + harness |
+| 5 | 9 | [Agentic workflows and loop engineering](sessions/09-agentic-workflows-and-loops/README.md) | 3 · Agent Engineering | 🔴 | |
+| 5 | 10 | [Building and deploying AI applications](sessions/10-building-and-deploying-ai-apps/README.md) | 4 · Application Engineering | 🟡 | **M5** workflow + deployed app |
+| 6 | 11 | [Evaluation, observability and reliability](sessions/11-evaluation-and-reliability/README.md) | 4 · Application Engineering | 🟡 | |
+| 6 | 12 | [Enterprise AI: governance, security and low code](sessions/12-enterprise-ai-governance/README.md) | 4 · Application Engineering | 🟡 | **M6** evaluation report + governance note |
+| 7 | 13 | [Final project presentations](sessions/13-final-presentations/README.md) | | | Final |
+
+## Repository map
+
+```
+.
+├── README.md                     ← you are here
+├── docs/
+│   ├── design-decisions.md       why this order and these topics
+│   ├── evidence.md               industry data and a worth-it rating per session
+│   ├── project.md                running project and weekly milestones
+│   ├── tool-stack.md             one tool per job
+│   ├── grading.md                suggested assessment
+│   ├── logistics.md              checklist before the semester
+│   └── benchmarks.md             comparable courses (Stanford, Berkeley, NYU Stern, HF...)
+├── sessions/
+│   ├── 01-intro-to-llms/ … 13-final-presentations/
+│   │   └── README.md             topics, hands-on, sources, pre-work, milestone
+├── labs/
+│   └── session-07-agent-from-scratch/   runnable sample lab (agent + MCP, offline mock mode)
+└── project/
+    ├── proposal-template.md
+    └── milestone-template.md
+```
+
+## Where to start
+
+- **If you are reviewing the design:** read [design decisions](docs/design-decisions.md), then [evidence](docs/evidence.md).
+- **If you are preparing a session:** open its folder under [`sessions/`](sessions/). Every link has been checked.
+- **If you want to see what a lab feels like:** run the [session 7 sample lab](labs/session-07-agent-from-scratch/README.md). It works offline in mock mode.
+
+## Status
+
+| Part | Status |
+|---|---|
+| Curriculum, evidence, project, stack, logistics | ✅ Draft ready for review |
+| Session 7 lab (agent from scratch + MCP) | ✅ Runnable sample |
+| Labs for the other sessions | ⏳ To build once the structure is approved |
+| Reference implementation (Acme Outdoor) | ⏳ To build |
+
+---
+
+*Links checked December 2026. Free tiers, versions and prices change quickly, so re-check [tool-stack](docs/tool-stack.md) and [logistics](docs/logistics.md) before the semester.*
