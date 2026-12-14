@@ -1,13 +1,21 @@
 # Session 13 · Final project presentations
 
-*Module 4 · AI Application Engineering: evaluate and ship the solution* · 2 hours · Suggested split: ~70 min concepts, ~40 min hands-on, ~10 min project and evaluation habit
+*Final session* · 2 hours · About 15 minutes per team, including questions
 
-[← Session 12](../12-enterprise-ai-governance/README.md) · [Overview](../../README.md) · [Overview →](../../README.md)
-
----
-
-Each team presents a live demo of the deployed app and covers its architecture, evaluation results, business value, limitations and cost.
+[← Session 12](../12-enterprise-ai-governance/README.md) · [Overview](../../README.md)
 
 ---
 
-[← Session 12](../12-enterprise-ai-governance/README.md) · [Overview](../../README.md) · [Overview →](../../README.md)
+Each team presents a **live demo** of its deployed app and covers:
+
+1. The business problem and who it helps.
+2. The architecture, and why it fits the problem (simple designs are welcome).
+3. Evaluation results on the team's test set, with the metrics introduced during the course.
+4. Business value, cost per use and latency.
+5. Security, limitations and what they would do next.
+
+Grading criteria are in [grading](../../docs/grading.md).
+
+---
+
+[← Session 12](../12-enterprise-ai-governance/README.md) · [Overview](../../README.md)
