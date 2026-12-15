@@ -13,9 +13,9 @@ The principle is **one tool per job**, with code written so the provider can be 
 | Structured outputs | [Pydantic](https://docs.pydantic.dev) | 3 onward | Essential |
 | Evaluation | pandas, [scikit-learn metrics](https://scikit-learn.org/stable/modules/model_evaluation.html) and a simple bootstrap; no extra evaluation tool | 4 onward | Essential |
 | Vector store | [Chroma](https://docs.trychroma.com/docs/overview/getting-started) | 6 | Essential |
-| Agent framework | [LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) | 8 and 9 | Essential (the only framework) |
+| Agent framework | [LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) | 8 | Essential (the only framework) |
 | Tool protocol | [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) | 7 onward | Essential |
-| App and deployment | [Gradio](https://www.gradio.app) on HF Spaces; [Streamlit Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud) as backup | 10 | Essential |
+| App and deployment | [Gradio](https://www.gradio.app) and Streamlit, in one [app template](../sessions/10-building-and-deploying-ai-apps/app/README.md); published on [Streamlit Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud) (apps that call an API) or a ZeroGPU Space (apps that run a Hub model) | 10 | Essential |
 | Prompt playgrounds | [Claude Console Workbench](https://support.claude.com/en/articles/8606378-how-to-use-the-workbench), [OpenAI Playground](https://platform.openai.com/playground) | 5 | Demo |
 | Low code | [Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/overview) | 12 | Instructor demo (needs a Microsoft license) |
 | Coding agents | Claude Code, Codex, GitHub Copilot | 10 | Allowed for the project |

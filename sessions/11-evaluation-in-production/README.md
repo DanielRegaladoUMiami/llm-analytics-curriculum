@@ -85,9 +85,6 @@ Students read, run and change it; no coding from scratch.
 | *Acme Outdoor* weekly sales (from the [session 7 lab](../../labs/session-07-agent-from-scratch/README.md)) | Questions with known answers, so agent trajectories can be checked | Generated for the course (MIT) |
 | The team's own test set | Built since session 4 | Team's |
 
-## Hugging Face, free tier
-Downloading the dataset is free. Judging runs on the course's hosted provider or on a free local model.
-
 ## Readings and resources
 - [Anthropic: *Demystifying evals for AI agents*](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents): how to evaluate multi-step agents.
 - [Stanford CS329T syllabus](https://web.stanford.edu/class/cs329t/syllabus.html): a whole course on building and evaluating agentic systems.
@@ -96,9 +93,6 @@ Downloading the dataset is free. Judging runs on the course's hosted provider or
 
 ## Suggested pre-work
 - [DeepLearning.AI: Evaluating AI Agents](https://www.deeplearning.ai/short-courses/evaluating-ai-agents/) (Arize, about 2 h 40 min).
-
-## Evaluation habit
-This session applies the habit to the whole system. The final report must include at least one metric per layer the project uses, each with a confidence interval, and, if the project produces open-ended answers, a judge checked against human labels.
 
 ---
 

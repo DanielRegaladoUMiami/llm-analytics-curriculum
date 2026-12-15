@@ -23,7 +23,7 @@ Teams need a working, shared app before they can evaluate it end to end (session
 
 **Publishing the app, and what it costs**
 - **Hugging Face Spaces:** free accounts can host up to **2 Gradio apps on ZeroGPU**, only if the account is **verified and older than 30 days**, with **5 GPU minutes per day**. Gradio and Docker apps on CPU now require PRO ($9 a month) ([HF docs](https://huggingface.co/docs/hub/spaces-zerogpu), [forum report](https://discuss.huggingface.co/t/new-free-accounts-cannot-create-cpu-basic-gradio-spaces-only-zerogpu-available/177629)).
-- **[Streamlit Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud):** free deployment from a GitHub repository, the course's plan B.
+- **[Streamlit Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud):** free deployment from a GitHub repository. The course's choice for apps that call a hosted model, since CPU Spaces need PRO.
 - Secrets and API keys: never in the code or the repository.
 
 **Cost and performance**
@@ -57,9 +57,6 @@ Students read, run and change it; no coding from scratch.
 ## Data
 The team's own project data. Reminder: only **public or synthetic** data goes into a published app.
 
-## Hugging Face, free tier
-See the deployment rules above. **The accounts students created in session 1 are what make the free option possible**, because of the 30-day requirement.
-
 ## Readings and resources
 - [HF LLM Course, chapter 9](https://huggingface.co/learn/llm-course/chapter9/1): building and sharing demos with Gradio.
 - [Hugging Face Spaces overview](https://huggingface.co/docs/hub/spaces-overview) and [ZeroGPU docs](https://huggingface.co/docs/hub/spaces-zerogpu).
@@ -67,9 +64,6 @@ See the deployment rules above. **The accounts students created in session 1 are
 
 ## Suggested project checkpoint
 **M5 is due at the end of this week:** a workflow or loop chosen and justified with numbers, and a **deployed app**. See the [project guide](../../docs/project.md).
-
-## Evaluation habit
-Add a feedback button to the app and log every request, so session 11 has real data to evaluate.
 
 ---
 

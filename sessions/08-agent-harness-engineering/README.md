@@ -58,9 +58,6 @@ Students read, run and change it; no coding from scratch.
 |---|---|---|
 | *Acme Outdoor* weekly sales (from the [session 7 lab](../../labs/session-07-agent-from-scratch/README.md)) | Same data and tools as session 7, so the only change students see is the harness | Generated for the course (MIT) |
 
-## Hugging Face, free tier
-Not needed in this session.
-
 ## Readings and resources
 - [OpenAI: Harness engineering](https://openai.com/index/harness-engineering/) (Feb 2026).
 - [Anthropic: Effective harnesses for long-running agents](https://anthropic.com/engineering/effective-harnesses-for-long-running-agents) (Nov 2025) and [Harness design for long-running apps](https://anthropic.com/engineering/harness-design-long-running-apps) (Mar 2026).
@@ -73,9 +70,6 @@ Not needed in this session.
 
 ## Suggested project checkpoint
 **M4 is due at the end of this week:** an agent with tools over the team's own data, a minimal MCP server, and a harness (state, guardrails, tracing). See the [project guide](../../docs/project.md).
-
-## Evaluation habit
-**Task completion rate** on the test set, plus five traces read by hand.
 
 ---
 

@@ -9,7 +9,7 @@
 > **By the end of this session, students can** build a test set for an LLM task, choose the right metric for it, tell a real improvement from random noise, weigh quality against cost and speed, and present the result as a one-page scorecard a manager can act on.
 
 ## Why this session comes here
-Every session after this one asks the same question: *is this change better?* A better prompt (session 5), retrieval (session 6), tools (session 7), an agent (sessions 8 and 9). Without a method, the answer is an impression from a few examples. This session gives that method **before** students start changing things, so the weekly evaluation habit has something behind it.
+Every session after this one asks the same question: *is this change better?* A better prompt (session 5), retrieval (session 6), tools (session 7), an agent (sessions 8 and 9). Without a method, the answer is an impression from a few examples. This session gives that method **before** students start changing things, so every comparison from week 3 on has a method behind it.
 
 An evaluation does three jobs in a company: it helps **choose** between options (which model, which prompt, which design), it decides whether a system is **good enough to launch**, and it **catches** when quality drops. Industry data shows the gap: 87% of teams run evaluations, but only 12% are very confident they would catch a drop in quality (see [evidence](../../docs/evidence.md)).
 
@@ -88,9 +88,6 @@ Students read, run and change it; no coding from scratch.
 | [bitext customer support dataset](https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset) | The same data as session 3, so students measure a task they already built. The true `category` and `intent` labels make every metric computable | CDLA-Sharing-1.0 |
 | [PolyAI/banking77](https://huggingface.co/datasets/PolyAI/banking77) (homework 1B) | Students add a confidence interval to their prompting vs. fine-tuning comparison | CC BY 4.0 |
 
-## Hugging Face, free tier
-Downloading the dataset is free. Metrics and the bootstrap run with pandas and [scikit-learn](https://scikit-learn.org/stable/modules/model_evaluation.html), so no paid evaluation tool is needed. Model calls use the course's hosted provider and a free local model with Ollama.
-
 ## Readings and resources
 - [Hamel Husain, *Your AI Product Needs Evals*](https://hamel.dev/blog/posts/evals/): the practical case for test sets and error analysis, from a practitioner.
 - [Claude docs: *Define success criteria and build evaluations*](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests): how to turn "it should be good" into measurable criteria and test cases.
@@ -103,9 +100,6 @@ Downloading the dataset is free. Metrics and the bootstrap run with pandas and [
 
 ## Suggested project checkpoint
 **M2 is due at the end of this week:** a baseline on the team's own data (a Hub model vs. an API model), a structured output schema, a **dev set and a test set** (at least 20 test examples to start, grown during the semester), and the **first scorecard** with confidence intervals. Homework 1 is due too. See the [project guide](../../docs/project.md).
-
-## Evaluation habit
-This session builds the habit itself. From now on, every milestone reports its numbers **on the same test set, with a confidence interval**.
 
 ---
 

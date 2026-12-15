@@ -29,7 +29,7 @@ It gives everyone the same vocabulary before any technical detail, connects LLMs
 
 **What LLMs are good and bad at**
 - Strengths: language, summarizing, drafting, extracting, classifying with few examples.
-- Limits: hallucinations, knowledge cutoff, arithmetic and exact counting, bias, sensitivity to wording.
+- Limits: hallucinations (show one live, and ask the class how we would measure how often it happens), knowledge cutoff, arithmetic and exact counting, bias, sensitivity to wording.
 
 **The landscape**
 - Closed models (served by an API) vs. open-weight models (downloadable).
@@ -61,9 +61,6 @@ Students read, run and change it; no coding from scratch.
 |---|---|---|
 | [PolyAI/banking77](https://huggingface.co/datasets/PolyAI/banking77) | 13,083 real-style banking customer queries labeled with 77 intents. Short texts, a clear business setting, and labels to check against | CC BY 4.0 |
 
-## Hugging Face, free tier
-Everything in this session is free: browsing the Hub, downloading a dataset and an embedding model, and running them in [Google Colab](https://research.google.com/colaboratory/faq.html) or on a laptop.
-
 ## Readings and resources
 - [HF LLM Course, chapter 1](https://huggingface.co/learn/llm-course/chapter1/1): what transformers can do, with no math.
 - [3Blue1Brown, *But what is a GPT?*](https://www.3blue1brown.com/lessons/gpt): the best visual introduction for non-engineers.
@@ -74,11 +71,8 @@ Everything in this session is free: browsing the Hub, downloading a dataset and 
 - First course of the [Hugging Face Fundamentals track on DataCamp](https://www.datacamp.com/tracks/hugging-face-fundamentals).
 
 ## Suggested project checkpoint
-- Form teams. **Every student creates and verifies a Hugging Face account today**: free deployment of an app in session 10 needs an account that is more than 30 days old (see [Hugging Face and data](../../docs/hugging-face-and-data.md)).
+- Form teams. **Every student creates and verifies a Hugging Face account today**: they need it for milestone M1, and a free ZeroGPU app in session 10 needs an account that is more than 30 days old (see [Hugging Face and data](../../docs/hugging-face-and-data.md)).
 - Optional 5-minute hook: show two menus of project ideas, enterprise use cases and Y Combinator's current [Requests for Startups](https://ycombinator.com/rfs).
-
-## Evaluation habit
-Show one hallucination live and ask the class: *how would we measure how often this happens?*
 
 ---
 

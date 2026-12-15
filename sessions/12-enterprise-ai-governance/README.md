@@ -42,7 +42,7 @@ It closes the course with the organization: what changes when the app meets real
 - Why projects get canceled: cost, unclear value and weak risk controls (Gartner).
 
 **The low-code landscape** (45-minute demo)
-- [Microsoft Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/overview): the same four pieces (instructions, knowledge, tools, orchestration) without code.
+- [Microsoft Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/overview): the same four pieces (instructions, knowledge, tools, orchestration) without code. It needs a Microsoft license, so it is an **instructor demo**.
 - When low code is enough, and when a team needs code.
 
 **Emerging topics** (5 minutes, updated each year)
@@ -65,9 +65,6 @@ Students read, run and change it; no coding from scratch.
 |---|---|---|
 | [deepset/prompt-injections](https://huggingface.co/datasets/deepset/prompt-injections) | A small labeled set of injection attempts and normal prompts, to measure how well a defense works | Apache 2.0 |
 
-## Hugging Face, free tier
-Downloading the dataset is free. Copilot Studio requires a Microsoft license, so it is shown as an **instructor demo**.
-
 ## Readings and resources
 - [Microsoft: AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners): lessons 6 (trustworthy agents), 10 (agents in production) and 18 (security).
 - [Microsoft Copilot Studio overview](https://learn.microsoft.com/en-us/microsoft-copilot-studio/overview).
@@ -79,9 +76,6 @@ Downloading the dataset is free. Copilot Studio requires a Microsoft license, so
 
 ## Suggested project checkpoint
 **M6 is due at the end of this week:** the evaluation report, red-team results and a one-page governance note. See the [project guide](../../docs/project.md).
-
-## Evaluation habit
-Report the **injection success rate** before and after your defense.
 
 ---
 

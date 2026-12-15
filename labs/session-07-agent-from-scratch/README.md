@@ -1,8 +1,8 @@
 [← Session 7](../../sessions/07-tool-calling-agent-loop-mcp/README.md) · [Overview](../../README.md)
 
-# Sample lab · An AI agent from scratch, then MCP
+# Session 7 lab · An AI agent from scratch, then MCP
 
-A runnable version of the [session 7](../../sessions/07-tool-calling-agent-loop-mcp/README.md) hands-on. Students build an agent **without a framework**, so that in session 8 they can see exactly what a framework (harness) adds.
+The [session 7](../../sessions/07-tool-calling-agent-loop-mcp/README.md) hands-on · [open the notebook in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/labs/session-07-agent-from-scratch/lab.ipynb). Students build an agent **without a framework**, so that in session 8 they can see exactly what a framework (harness) adds.
 
 **Case:** *Acme Outdoor*, a fictional retailer with 6 stores, 4 product categories and 12 weeks of synthetic sales. A manager asks: *"Which store is underperforming this quarter, and what is driving it?"* One store was built to decline in the second half, so the agent has something real to find.
 
@@ -44,13 +44,12 @@ The weakest store is S04: revenue changed -31.3% from weeks 1-6 to weeks 7-12.
 
 ## Using a real model
 
-The agent talks to any **OpenAI-compatible** endpoint, so the same code works with a hosted provider, a local model or open models on Hugging Face. Set:
+The agent talks to any **OpenAI-compatible** endpoint, so the same code works with the course's hosted provider or a free local model. In the notebook, set `USE_MOCK = False` and pick an option in the same cell. From the command line, set:
 
 | Provider | `LLM_BASE_URL` | `LLM_API_KEY` | `LLM_MODEL` |
 |---|---|---|---|
 | OpenAI | *(leave unset)* | your OpenAI key | a model that supports tool calling |
 | [Ollama](https://docs.ollama.com/API/openai-compatibility) (local, free) | `http://localhost:11434/v1` | `ollama` | a local model that supports tool calling |
-| [Hugging Face router](https://huggingface.co/docs/inference-providers/index) | `https://router.huggingface.co/v1` | your HF token | an open model listed by Inference Providers. **Not free:** free accounts have no Inference Providers credits ([pricing](https://huggingface.co/docs/inference-providers/pricing)) |
 
 ```bash
 export LLM_BASE_URL=http://localhost:11434/v1 LLM_API_KEY=ollama LLM_MODEL=<your-model>
@@ -75,5 +74,6 @@ npx @modelcontextprotocol/inspector python mcp_server.py          # inspect it i
 
 ## Where this leads
 
-- **Session 8 (harness):** port this loop to LangGraph and add state, permissions, retries and tracing. Compare the code side by side.
-- **Session 9 (workflows):** solve the same question as a fixed pipeline, as this agent, and as an evaluator-optimizer loop, then compare accuracy, cost and latency.
+- **Session 8 (harness):** port this loop to LangGraph and add tracing, state, permissions, retries and a step budget. Compare the code side by side.
+- **Session 9 (workflows):** the same loop becomes one of three designs (workflow, agent, evaluator-optimizer loop) for customer support messages, compared on accuracy, cost and human interventions.
+- **Session 11 (evaluation):** this agent's trajectories are scored with test cases: the right tools, the right answer, and the number of steps.

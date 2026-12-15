@@ -63,9 +63,6 @@ Compare accuracy (routing vs. the true labels), cost per message, latency and ho
 |---|---|---|
 | [bitext customer support dataset](https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset) | Customer messages with true categories and intents (so routing accuracy can be measured) and sample responses (useful for the evaluator's checklist) | CDLA-Sharing-1.0 |
 
-## Hugging Face, free tier
-Downloading the dataset is free. The experiment runs on the course's hosted provider or on a free local model.
-
 ## Readings and resources
 - [Anthropic: Building effective agents](https://www.anthropic.com/engineering/building-effective-agents): the reference for workflow patterns.
 - [LangChain: The art of loop engineering](https://www.langchain.com/blog/the-art-of-loop-engineering) and [IBM: What is loop engineering?](https://www.ibm.com/think/topics/loop-engineering).
@@ -75,9 +72,6 @@ Downloading the dataset is free. The experiment runs on the course's hosted prov
 
 ## Suggested pre-work (optional)
 - [DataCamp: Multi-Agent Systems with LangGraph](https://www.datacamp.com/courses/multi-agent-systems-with-langgraph).
-
-## Evaluation habit
-The comparison table **is** the evaluation: *is the extra complexity worth it, in accuracy per dollar?*
 
 ---
 

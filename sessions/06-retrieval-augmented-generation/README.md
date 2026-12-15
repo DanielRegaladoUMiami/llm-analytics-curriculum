@@ -57,9 +57,6 @@ Students read, run and change it; no coding from scratch.
 |---|---|---|
 | [PatronusAI/financebench](https://huggingface.co/datasets/PatronusAI/financebench) | 150 questions about public companies' SEC filings, each with the correct answer **and the evidence passage**. The PDFs are in the [FinanceBench GitHub repository](https://github.com/patronus-ai/financebench) | CC BY-NC 4.0 (fine for teaching, not for commercial use) |
 
-## Hugging Face, free tier
-Free: the dataset, an embedding model from the Hub, and running both locally or in free Colab. Chroma is free and runs locally.
-
 ## Readings and resources
 - [Stanford CS329T syllabus](https://web.stanford.edu/class/cs329t/syllabus.html): public slides on building and evaluating RAG.
 - [Stanford CS329Z](https://cs329z.stanford.edu/), lecture 3 (RAG and agentic RAG).
@@ -71,9 +68,6 @@ Free: the dataset, an embedding model from the Hub, and running both locally or 
 
 ## Suggested project checkpoint
 **M3 is due at the end of this week:** context engineering and RAG over the team's own documents, reporting recall@k on their test set. See the [project guide](../../docs/project.md).
-
-## Evaluation habit
-Two numbers, always reported separately: **did we retrieve the right passage**, and **was the answer faithful to it**.
 
 ---
 

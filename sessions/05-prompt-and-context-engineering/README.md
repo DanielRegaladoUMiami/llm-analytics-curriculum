@@ -54,9 +54,6 @@ A prompt playground first, then the notebook. Students read, run and change it; 
 |---|---|---|
 | [zeroshot/twitter-financial-news-sentiment](https://huggingface.co/datasets/zeroshot/twitter-financial-news-sentiment) | Labeled financial news headlines (10K to 100K rows), short and business relevant. The labels let students measure each prompt version | MIT |
 
-## Hugging Face, free tier
-Downloading the dataset is free. The prompt tests run on the course's hosted provider or on a free local model with Ollama.
-
 ## Readings and resources
 - [Anthropic: Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) (Sep 2025).
 - [Stanford CS25 V6](https://web.stanford.edu/class/cs25/): Andrew Lampinen's talk on what models learn from their parameters vs. from the context, a good bridge to "fine-tune or put it in the prompt?".
@@ -64,9 +61,6 @@ Downloading the dataset is free. The prompt tests run on the course's hosted pro
 
 ## Suggested pre-work
 - [DeepLearning.AI: Context Engineering](https://www.deeplearning.ai/short-courses/context-engineering/) (Chroma). The full course is about 20 hours, so assign **selected lessons only**.
-
-## Evaluation habit
-An A/B test of two prompts on the team's dev set, using the paired bootstrap from session 4: report the difference **and** whether it is bigger than random variation. Only the winner is run on the test set.
 
 ---
 

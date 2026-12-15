@@ -79,9 +79,6 @@ Students read, run and change it; no coding from scratch.
 | Sample text from the [Raschka repository](https://github.com/rasbt/LLMs-from-scratch) (in class and homework 1A) | The session is about the mechanism, so a short text is enough | Public domain text |
 | [PolyAI/banking77](https://huggingface.co/datasets/PolyAI/banking77) (homework 1B) | Intent classification is a typical narrow task where fine-tuning can beat prompting on cost | CC BY 4.0 |
 
-## Hugging Face, free tier
-Downloading small models, running them in free [Google Colab](https://research.google.com/colaboratory/faq.html) or on a laptop, and pushing a fine-tuned model to your own Hub account are all free. Free accounts get 100 GB of private storage. GPU access on free Colab is not guaranteed, so the notebooks use very small models.
-
 ## Readings and resources
 - [3Blue1Brown, *Attention in transformers, visually explained*](https://www.3blue1brown.com/lessons/attention).
 - [Transformer Explainer](https://github.com/poloclub/transformer-explainer): an interactive GPT-2 in the browser.
@@ -112,9 +109,6 @@ The book's code runs on a regular laptop; no GPU is needed.
 
 ## Suggested project checkpoint
 **M1 is due at the end of this week.** See the [project guide](../../docs/project.md).
-
-## Evaluation habit
-Use the decision ladder on a case: *which rung would you try first, and what number would tell you to climb?* Session 4 shows how to get that number and how to trust it.
 
 ---
 

@@ -24,7 +24,7 @@
 | 2 | 4 | [Evaluation foundations: how to know if it works](sessions/04-evaluation-foundations/README.md) | 2 · Working with LLMs | 🔴 | **M2** baseline + test set + scorecard · HW1 due |
 | 3 | 5 | [Prompt and context engineering](sessions/05-prompt-and-context-engineering/README.md) | 2 · Working with LLMs | 🟡 | |
 | 3 | 6 | [Retrieval-augmented generation](sessions/06-retrieval-augmented-generation/README.md) | 2 · Working with LLMs | 🟢 | **M3** context + RAG |
-| 4 | 7 | [Tool calling, the agent loop and MCP](sessions/07-tool-calling-agent-loop-mcp/README.md) · [sample lab](labs/session-07-agent-from-scratch/README.md) | 3 · Agent Engineering | 🔴 | |
+| 4 | 7 | [Tool calling, the agent loop and MCP](sessions/07-tool-calling-agent-loop-mcp/README.md) · [lab](labs/session-07-agent-from-scratch/README.md) | 3 · Agent Engineering | 🔴 | |
 | 4 | 8 | [Agent harness engineering](sessions/08-agent-harness-engineering/README.md) | 3 · Agent Engineering | 🔴 | **M4** agent with tools + harness |
 | 5 | 9 | [Agentic workflows and loop engineering](sessions/09-agentic-workflows-and-loops/README.md) | 3 · Agent Engineering | 🔴 | |
 | 5 | 10 | [Building and deploying AI applications](sessions/10-building-and-deploying-ai-apps/README.md) | 4 · Application Engineering | 🟡 | **M5** workflow + deployed app |
@@ -65,7 +65,7 @@ The project milestones follow the same order: M2 (end of week 2) is the baseline
 │   │   ├── README.md             topics, hands-on, sources, pre-work, milestone
 │   │   └── notebook.ipynb        the hands-on notebook (session 2 also has homework 1A and 1B; session 10 has an app template)
 ├── labs/
-│   └── session-07-agent-from-scratch/   runnable sample lab (agent + MCP, offline mock mode)
+│   └── session-07-agent-from-scratch/   the session 7 lab (agent + MCP, offline mock mode)
 └── project/
     ├── proposal-template.md
     └── milestone-template.md
@@ -74,7 +74,7 @@ The project milestones follow the same order: M2 (end of week 2) is the baseline
 ## Where to start
 
 - **If you are reviewing the design:** read [design decisions](docs/design-decisions.md), then [evidence](docs/evidence.md).
-- **If you are preparing a session:** open its folder under [`sessions/`](sessions/). Each one lists learning objectives, key topics, a suggested in-class plan, data, free-tier notes, resources, and the suggested homework or project checkpoint. Every link has been checked.
+- **If you are preparing a session:** open its folder under [`sessions/`](sessions/). Each one lists learning objectives, key topics, a suggested in-class plan, the hands-on notebook, data, resources, and the suggested homework or project checkpoint. What is free is explained once, in [Hugging Face and data](docs/hugging-face-and-data.md). Every link has been checked.
 - **If you are budgeting the course:** read [Hugging Face and data](docs/hugging-face-and-data.md).
 - **If you want to see what a lab feels like:** open any session's notebook in Colab, or run the [session 7 lab](labs/session-07-agent-from-scratch/README.md), which works offline in mock mode.
 

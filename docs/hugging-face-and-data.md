@@ -18,8 +18,8 @@
 | HF Learn courses (LLM, Agents, smol...) | ✅ Free | | ✅ Readings |
 | **Inference Providers** (call models through HF's API) | ❌ **No monthly credits**: free users must buy credits ([pricing](https://huggingface.co/docs/inference-providers/pricing)) | PRO: $2/month included; Team: $2 per seat | ❌ **Not used.** Replaced by one hosted provider (course budget) and free local models with Ollama |
 | Spaces: static pages | ✅ Free | | Optional |
-| Spaces: **Gradio on ZeroGPU** | ✅ Up to **2 apps**, only if the account is **verified and older than 30 days**; **5 GPU minutes per day** ([ZeroGPU docs](https://huggingface.co/docs/hub/spaces-zerogpu)) | PRO: 8× quota | ✅ Session 10 deployment |
-| Spaces: Gradio or Docker on **CPU** | ❌ Requires PRO since mid-2026 ([forum report](https://discuss.huggingface.co/t/new-free-accounts-cannot-create-cpu-basic-gradio-spaces-only-zerogpu-available/177629)) | PRO: $9/month | ❌ Plan B is free [Streamlit Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud) |
+| Spaces: **Gradio on ZeroGPU** | ✅ Up to **2 apps**, only if the account is **verified and older than 30 days**; **5 GPU minutes per day** ([ZeroGPU docs](https://huggingface.co/docs/hub/spaces-zerogpu)) | PRO: 8× quota | ✅ Session 10, for apps that run a Hub model |
+| Spaces: Gradio or Docker on **CPU** | ❌ Requires PRO since mid-2026 ([forum report](https://discuss.huggingface.co/t/new-free-accounts-cannot-create-cpu-basic-gradio-spaces-only-zerogpu-available/177629)) | PRO: $9/month | ❌ Apps that only call an API go to free [Streamlit Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud) instead |
 | PRO account | | $9/month per person | Not required |
 | Team organization | | $20/month per user; gives every member PRO benefits | Only if the school wants to remove all limits |
 

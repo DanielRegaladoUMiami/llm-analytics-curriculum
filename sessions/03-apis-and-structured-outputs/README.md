@@ -57,9 +57,6 @@ Students read, run and change it; no coding from scratch.
 |---|---|---|
 | [bitext customer support dataset](https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset) | 26,872 customer messages with **true category and intent labels** (orders, refunds, invoices, delivery...), so extraction accuracy can be measured | CDLA-Sharing-1.0 |
 
-## Hugging Face, free tier
-Downloading the dataset and open models is free. **Hugging Face Inference Providers is not free**: free accounts get no monthly credits and must buy them (PRO accounts get $2 a month). The course therefore uses **one hosted provider paid by the course budget, plus free local models with Ollama**. See [Hugging Face and data](../../docs/hugging-face-and-data.md).
-
 ## Readings and resources
 - [OpenAI: structured outputs guide](https://developers.openai.com/api/docs/guides/structured-outputs).
 - [Pydantic documentation](https://docs.pydantic.dev).
@@ -71,9 +68,6 @@ Downloading the dataset and open models is free. **Hugging Face Inference Provid
 
 ## Suggested project checkpoint
 **Start M2** (due at the end of this week, after session 4): run a baseline on the team's own data and draft the structured output schema. See the [project guide](../../docs/project.md).
-
-## Evaluation habit
-Schema compliance rate and field accuracy on 200 messages. Session 4 asks the next question: *how sure are we about those numbers, and is the cheaper model good enough?*
 
 ---
 

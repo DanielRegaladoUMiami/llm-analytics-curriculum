@@ -20,7 +20,7 @@ Ordered from more theoretical to more practical. ⭐ marks the most useful for t
 | ⭐ [Raschka: LLMs from Scratch](https://github.com/rasbt/LLMs-from-scratch) + [Reasoning from Scratch](https://github.com/rasbt/reasoning-from-scratch) | | Suggested core textbook (*Build a Large Language Model From Scratch*), plus the new reasoning book | GitHub notebooks | Session 2; HW1 |
 | ⭐ [Hugging Face LLM Course](https://huggingface.co/learn/llm-course/chapter1/1) | | Transformers, datasets, sharing, demos, fine-tuning, reasoning | Free | Labs throughout |
 | ⭐ [Hugging Face Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) | | Agent from scratch; smolagents, LlamaIndex and LangGraph; agentic RAG; observability | Free, with certificate | Sessions 6, 7, 11 |
-| [Hugging Face smol course](https://huggingface.co/learn/smol-course/unit0/1) | | Instruction tuning, evaluation, DPO | Free | HW1B |
+| [Hugging Face smol course](https://huggingface.co/learn/smol-course/unit0/1) | | Instruction tuning, evaluation, DPO | Free | Session 2 reading |
 | [Microsoft: AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) | | 18 lessons, including MCP, context engineering, memory and security | GitHub | Session 12 |
 | [DeepLearning.AI short courses](https://www.deeplearning.ai/courses?topics=Agents) | | 1 to 2 hour courses, including harness, loop engineering, MCP, evaluation and governance | Free | Pre-work |
 | [DataCamp](https://www.datacamp.com/blog/best-ai-agent-courses) | | LangChain, LangGraph, MCP and Hugging Face tracks | Free through Classrooms (to confirm) | Pre-work |

@@ -45,11 +45,11 @@ Everything so far (structured outputs, context, retrieval) can become a **tool**
 |---|---|
 | 0:00 to 0:45 | Concepts: tools and the loop |
 | 0:45 to 1:05 | Concepts: MCP |
-| 1:05 to 1:50 | Hands-on: the [sample lab](../../labs/session-07-agent-from-scratch/README.md) |
+| 1:05 to 1:50 | Hands-on: the [lab](../../labs/session-07-agent-from-scratch/README.md) |
 | 1:50 to 2:00 | Wrap-up |
 
-## Hands-on: the sample lab (ready to use: read, run, change)
-The [`session-07-agent-from-scratch`](../../labs/session-07-agent-from-scratch/README.md) lab is ready to use:
+## Hands-on: [the lab](../../labs/session-07-agent-from-scratch/README.md) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/labs/session-07-agent-from-scratch/lab.ipynb)
+Students read, run and change it; no coding from scratch.
 1. Read the agent loop (about 60 lines) and the three sales tools.
 2. Run it **offline** with the scripted mock model, then with a real model.
 3. Watch the agent find the underperforming store and explain why.
@@ -62,9 +62,6 @@ The [`session-07-agent-from-scratch`](../../labs/session-07-agent-from-scratch/R
 | *Acme Outdoor* weekly sales (in the [lab](../../labs/session-07-agent-from-scratch/README.md)) | Synthetic retail data (6 stores, 4 categories, 12 weeks) with one store built to decline, so the agent has something real to find | Generated for the course (MIT) |
 | [gretelai/synthetic_text_to_sql](https://huggingface.co/datasets/gretelai/synthetic_text_to_sql) (optional) | Questions paired with SQL queries across business domains, to discuss and test text-to-SQL tools | Apache 2.0 |
 
-## Hugging Face, free tier
-Not needed beyond the optional dataset. The lab runs offline, or on any OpenAI-compatible endpoint, including a free local model with Ollama.
-
 ## Readings and resources
 - [HF Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction), unit 1: an agent from scratch.
 - [MCP: introduction](https://modelcontextprotocol.io/docs/getting-started/intro) and the [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk).
@@ -75,9 +72,6 @@ Not needed beyond the optional dataset. The lab runs offline, or on any OpenAI-c
 - [DeepLearning.AI: MCP, Build Rich-Context AI Apps with Anthropic](https://www.deeplearning.ai/short-courses/mcp-build-rich-context-ai-apps-with-anthropic/).
 
 > **Note for instructors:** the lab uses MCP Python SDK 2.x, where the server class is `MCPServer`. Many 2025 tutorials, including these short courses, use the 1.x name `FastMCP`.
-
-## Evaluation habit
-**Tool-selection accuracy** (did it call the right tool?) and **argument correctness** (with the right inputs?).
 
 ---
 

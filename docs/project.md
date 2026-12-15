@@ -14,13 +14,13 @@
 - **One test set all semester.** From M2 on, every milestone reports its numbers on the same dev and test sets, with confidence intervals (method from [session 4](../sessions/04-evaluation-foundations/README.md)). The test set can grow, but it is never used to tune prompts.
 - **No coding from scratch.** Teams adapt the in-class notebooks to their own data, and may use AI coding assistants (session 10) as long as they can explain every part of their code.
 
-| Suggested checkpoint | Due | Deliverable | Hugging Face piece (free tier) |
+| Suggested checkpoint | Due | Deliverable | Free tool piece |
 |---|---|---|---|
 | **M1** | End of week 1 | Problem, users, value proposition, data sources | **Upload the dataset to the HF Hub** ([guide](https://huggingface.co/docs/hub/datasets-adding)) |
 | **M2** | End of week 2 | Baseline: a Hub model vs. an API model, a structured output schema, a dev set and a test set (at least 20 test examples to start), and the first **scorecard** with confidence intervals | **Load a model from the Hub** |
 | **M3** | End of week 3 | Context engineering + RAG over their documents, with recall@k | Embeddings model from the Hub |
 | **M4** | End of week 4 | An agent with tools over their data, an MCP server and a harness (state, guardrails, tracing) | |
-| **M5** | End of week 5 | A workflow or loop chosen and justified, and a **deployed app** | **Deploy a ZeroGPU Space** (account must be 30+ days old) or Streamlit Community Cloud |
+| **M5** | End of week 5 | A workflow or loop chosen and justified, and a **deployed app** | Publish with the [app template](../sessions/10-building-and-deploying-ai-apps/app/README.md): Streamlit Community Cloud, or a **ZeroGPU Space** if the app runs a Hub model (account must be 30+ days old) |
 | **M6** | End of week 6 | Evaluation report (one metric per layer, an LLM judge checked against human labels if needed, a monitoring plan), red-team results and a governance note | |
 | **Final** | Session 13 | Live demo and presentation | |
 
