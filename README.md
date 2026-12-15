@@ -10,17 +10,18 @@
 | Item | Detail |
 |---|---|
 | **Format** | 12 sessions of 2 hours, 2 per week over 6 weeks, plus a final presentation session |
-| **Audience** | Graduate business analytics students who already know Python, statistics and machine learning |
+| **Audience** | **Business school** students in a master's in business analytics, **not** computer science or engineering. They know Python (pandas), statistics and introductory machine learning; no deep learning background is assumed |
 | **Backbone** | Three skills that outlast any tool: **understand the model → engineer the system → evaluate the solution** |
 | **Running theme** | LLM → LLM with structured outputs → with retrieval → with tools → agent → agentic workflow |
 | **Reference case** | *Acme Outdoor*, a fictional retailer used in every in-class demo. Students apply each session to **their own project** |
-| **Principles** | Concepts over tools · build it by hand before using a framework · evaluation every week · code that works with any model provider |
+| **Principles** | Concepts over tools · intuition and visuals before math · notebooks students read, run and change (no coding from scratch) · business data in every session · evaluation every week · free tools first |
+| **Cost** | Only the **free tier** of Hugging Face, free Colab or laptops, and one hosted LLM provider paid from the course budget. See [what is free](docs/hugging-face-and-data.md) |
 
 ## Schedule
 
 **Prep effort:** 🟢 reuse common material · 🟡 update · 🔴 new preparation
 
-| Week | # | Session | Module | Prep | Project milestone |
+| Week | # | Session | Module | Prep | Suggested project checkpoint |
 |---|---|---|---|---|---|
 | 1 | 1 | [Introduction to LLMs and the ecosystem](sessions/01-intro-to-llms/README.md) | 1 · Foundations | 🟢 | |
 | 1 | 2 | [Attention and the Transformer](sessions/02-attention-and-transformers/README.md) | 1 · Foundations | 🟢 | **M1** proposal + dataset on HF Hub |
@@ -43,6 +44,7 @@
 ├── README.md                     ← you are here
 ├── docs/
 │   ├── design-decisions.md       why this order and these topics
+│   ├── hugging-face-and-data.md  what is free, and the dataset used in each session
 │   ├── evidence.md               industry data and a worth-it rating per session
 │   ├── project.md                running project and weekly milestones
 │   ├── tool-stack.md             one tool per job
@@ -62,7 +64,8 @@
 ## Where to start
 
 - **If you are reviewing the design:** read [design decisions](docs/design-decisions.md), then [evidence](docs/evidence.md).
-- **If you are preparing a session:** open its folder under [`sessions/`](sessions/). Every link has been checked.
+- **If you are preparing a session:** open its folder under [`sessions/`](sessions/). Each one lists learning objectives, key topics, a suggested in-class plan, data, free-tier notes, resources, and the suggested homework or project checkpoint. Every link has been checked.
+- **If you are budgeting the course:** read [Hugging Face and data](docs/hugging-face-and-data.md).
 - **If you want to see what a lab feels like:** run the [session 7 sample lab](labs/session-07-agent-from-scratch/README.md). It works offline in mock mode.
 
 ## Status
@@ -71,7 +74,7 @@
 |---|---|
 | Curriculum, evidence, project, stack, logistics | ✅ Draft ready for review |
 | Session 7 lab (agent from scratch + MCP) | ✅ Runnable sample |
-| Labs for the other sessions | ⏳ To build once the structure is approved |
+| Suggested notebooks for the other sessions | ⏳ To build once the structure is approved (datasets already chosen) |
 | Reference implementation (Acme Outdoor) | ⏳ To build |
 
 ---

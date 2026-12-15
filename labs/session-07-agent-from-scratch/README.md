@@ -49,8 +49,8 @@ The agent talks to any **OpenAI-compatible** endpoint, so the same code works wi
 | Provider | `LLM_BASE_URL` | `LLM_API_KEY` | `LLM_MODEL` |
 |---|---|---|---|
 | OpenAI | *(leave unset)* | your OpenAI key | a model that supports tool calling |
-| [Ollama](https://ollama.com) (local, free) | `http://localhost:11434/v1` | `ollama` | a local model that supports tool calling |
-| [Hugging Face router](https://huggingface.co/docs/inference-providers/index) | `https://router.huggingface.co/v1` | your HF token | an open model listed by Inference Providers |
+| [Ollama](https://docs.ollama.com/API/openai-compatibility) (local, free) | `http://localhost:11434/v1` | `ollama` | a local model that supports tool calling |
+| [Hugging Face router](https://huggingface.co/docs/inference-providers/index) | `https://router.huggingface.co/v1` | your HF token | an open model listed by Inference Providers. **Not free:** free accounts have no Inference Providers credits ([pricing](https://huggingface.co/docs/inference-providers/pricing)) |
 
 ```bash
 export LLM_BASE_URL=http://localhost:11434/v1 LLM_API_KEY=ollama LLM_MODEL=<your-model>

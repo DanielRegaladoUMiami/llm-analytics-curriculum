@@ -1,32 +1,78 @@
 # Session 4 · LLM APIs, the model ecosystem and structured outputs
 
-*Module 2 · Working with LLMs: engineer the inputs and outputs* · 2 hours · Suggested split: ~70 min concepts, ~40 min hands-on, ~10 min project and evaluation habit
+*Module 2 · Working with LLMs: engineer the inputs and outputs* · 2 hours
 
 [← Session 3](../03-training-post-training-reasoning/README.md) · [Overview](../../README.md) · [Session 5 →](../05-prompt-and-context-engineering/README.md)
 
 ---
 
-- **Why here:** This is the bridge from the model to the system. Structured outputs turn LLM text into **data**, which is the strongest link to analytics skills.
-- **Trend check:** Code that works with any provider, mixing open and closed models and running some locally.
-- **Key topics:**
-  - Hosted APIs vs. open models ([HF Inference Providers](https://huggingface.co/docs/inference-providers/index), [Ollama](https://ollama.com)).
-  - Model selection by quality, cost, latency and privacy.
-  - Streaming and multimodal inputs.
-  - **Structured outputs** with JSON schema and [Pydantic](https://docs.pydantic.dev), with validation and retries.
-- **Hands-on:**
-  - Run the same task on two hosted providers and one local model.
-  - Extract fields from customer reviews into a Pydantic schema, then into a dataframe.
-- **Teaching sources:**
-  - [OpenAI structured outputs guide](https://platform.openai.com/docs/guides/structured-outputs)
-  - [Claude Developer Platform](https://platform.claude.com)
-  - [HF Inference Providers](https://huggingface.co/docs/inference-providers/index)
-  - [Ollama](https://ollama.com)
-- **Pre-work:** [DeepLearning.AI: Function-calling and data extraction with LLMs](https://www.deeplearning.ai/short-courses/function-calling-and-data-extraction-with-llms/) (about 1 h).
-- **Evaluation habit:** Schema compliance rate and field accuracy on a **20 example test set** that every team keeps all semester.
-- 💰 **Note:** HF Inference Providers is pay-as-you-go for free accounts. Monthly credits are included only for PRO and Team plans. Plan an API budget (see [logistics](../../docs/logistics.md)).
+> **By the end of this session, students can** call an LLM from Python, choose a model on quality, cost, speed and privacy, and turn unstructured text into a clean table they can analyze.
 
-### Project checkpoint
-Milestone **M2** is due at the end of this week. See the [project guide](../../docs/project.md).
+## Why this session comes here
+It is the bridge from the model to the system. **Structured outputs turn LLM text into data**, which is where business analytics students have the biggest advantage: once the output is a dataframe, everything they know (pandas, SQL, dashboards, statistics) applies.
+
+## Key topics
+
+**Calling a model**
+- What an API call looks like: messages (system, user, assistant) and settings (temperature, maximum length).
+- Tokens in, tokens out: estimating the **cost per task** and per month at business volume.
+- Latency, streaming and rate limits; batch processing for large jobs.
+
+**Choosing a model**
+- Closed (API) vs. open-weight (local) models; small vs. large; reasoning vs. standard.
+- The four-way trade-off: quality, cost, speed and data privacy.
+- Reading a model card.
+- Running an open model locally with [Ollama](https://docs.ollama.com/API/openai-compatibility) when data cannot leave the company.
+- Writing code that works with any provider, so switching models is a one-line change.
+
+**Structured outputs**
+- Why free text is hard to use downstream.
+- Defining the output you want as a schema with [Pydantic](https://docs.pydantic.dev): fields, types, allowed values.
+- Validation and retries when the model gets it wrong.
+- Classic analytics uses: tagging tickets, coding survey answers, extracting fields from emails, invoices or contracts.
+
+**Beyond text**
+- Multimodal inputs in one slide: reading a receipt, a chart or a scanned form.
+
+**Data and compliance**
+- What not to send to an external API (personal and confidential data), and how to check a provider's data terms.
+
+## Suggested in-class plan
+| Time | Activity |
+|---|---|
+| 0:00 to 0:50 | Concepts: calling and choosing models |
+| 0:50 to 1:10 | Concepts: structured outputs |
+| 1:10 to 1:50 | Hands-on (below) |
+| 1:50 to 2:00 | Project checkpoint briefing |
+
+## Suggested hands-on (notebook to be built: students read, run and change it; no coding from scratch)
+1. Send the same request to one hosted model and one local model (Ollama). Compare answer, speed and cost.
+2. Define a Pydantic schema for customer support messages: `category`, `intent`, `sentiment`, `urgency`.
+3. Extract those fields from 200 messages into a dataframe.
+4. **Measure accuracy** against the dataset's real `category` and `intent` labels, and chart the confusion.
+
+## Data
+| Dataset | Why it fits | License |
+|---|---|---|
+| [bitext customer support dataset](https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset) | 26,872 customer messages with **true category and intent labels** (orders, refunds, invoices, delivery...), so extraction accuracy can be measured | CDLA-Sharing-1.0 |
+
+## Hugging Face, free tier
+Downloading the dataset and open models is free. **Hugging Face Inference Providers is not free**: free accounts get no monthly credits and must buy them (PRO accounts get $2 a month). The course therefore uses **one hosted provider paid by the course budget, plus free local models with Ollama**. See [Hugging Face and data](../../docs/hugging-face-and-data.md).
+
+## Readings and resources
+- [OpenAI: structured outputs guide](https://developers.openai.com/api/docs/guides/structured-outputs).
+- [Pydantic documentation](https://docs.pydantic.dev).
+- [Ollama: OpenAI-compatible API](https://docs.ollama.com/API/openai-compatibility): the same code talks to a local model.
+- [HF LLM Course, chapter 2](https://huggingface.co/learn/llm-course/chapter2/1): using models from the Hub.
+
+## Suggested pre-work
+- [DeepLearning.AI: Function-calling and data extraction with LLMs](https://www.deeplearning.ai/short-courses/function-calling-and-data-extraction-with-llms/) (about 1 h 20 min).
+
+## Suggested project checkpoint
+**M2 is due at the end of this week:** a baseline on the team's own data, a structured output schema, and the first **20-example test set** the team will keep all semester. Homework 1 is due too. See the [project guide](../../docs/project.md).
+
+## Evaluation habit
+Schema compliance rate and field accuracy on the test set. These two numbers start every team's scorecard.
 
 ---
 

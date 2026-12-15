@@ -6,7 +6,7 @@
 |---|---|---|
 | Final project | 30% | Live demo, report, evaluation results, business value and limitations |
 | Quizzes | 25% | **Concepts**, which outlast the tools |
-| Homework | 25% | **HW1** (10%): a small GPT from scratch plus a fine-tuning comparison, the same for everyone<br>**Project milestones M1 to M6** (15%): one per week, applied to each team's own project |
+| Homework | 25% | **Suggested HW1** (10%): a guided small-GPT notebook plus a prompting vs. fine-tuning comparison, the same for everyone<br>**Project milestones M1 to M6** (15%): one per week, applied to each team's own project |
 | Attendance and participation | 20% | In-class labs and discussion |
 
 ## How milestones are graded

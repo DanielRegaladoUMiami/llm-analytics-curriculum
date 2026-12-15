@@ -6,7 +6,7 @@
 
 ---
 
-Each team presents a **live demo** of its deployed app and covers:
+**Suggested format.** Each team presents a **live demo** of its deployed app and covers:
 
 1. The business problem and who it helps.
 2. The architecture, and why it fits the problem (simple designs are welcome).
