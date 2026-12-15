@@ -14,6 +14,13 @@
 - **Approach:** understand the model, engineer the system, evaluate the solution. Each team applies every session to its own project, using notebooks they read, run and change.
 - **Cost:** free tools first (Hugging Face free tier, Colab, Ollama) plus one hosted LLM provider. See [what is free](docs/hugging-face-and-data.md).
 
+## Where to start
+
+- **If you are reviewing the design:** read [design decisions](docs/design-decisions.md), then [evidence](docs/evidence.md).
+- **If you are preparing a session:** open its page, starting with [session 1](sessions/01-intro-to-llms/README.md). Each one lists learning objectives, key topics, a suggested in-class plan, the hands-on notebook, data, resources, and the suggested homework or project checkpoint. What is free is explained once, in [Hugging Face and data](docs/hugging-face-and-data.md). Every link has been checked.
+- **If you are budgeting the course:** read [Hugging Face and data](docs/hugging-face-and-data.md).
+- **If you want to see what a lab feels like:** open any session's notebook in Colab, or run the [session 7 lab](labs/session-07-agent-from-scratch/README.md), which works offline in mock mode.
+
 ## Schedule
 
 **Prep effort:** 🟢 reuse common material · 🟡 update · 🔴 new preparation
@@ -73,13 +80,6 @@ The project milestones follow the same order: M2 (end of week 2) is the baseline
     ├── proposal-template.md
     └── milestone-template.md
 ```
-
-## Where to start
-
-- **If you are reviewing the design:** read [design decisions](docs/design-decisions.md), then [evidence](docs/evidence.md).
-- **If you are preparing a session:** open its page, starting with [session 1](sessions/01-intro-to-llms/README.md). Each one lists learning objectives, key topics, a suggested in-class plan, the hands-on notebook, data, resources, and the suggested homework or project checkpoint. What is free is explained once, in [Hugging Face and data](docs/hugging-face-and-data.md). Every link has been checked.
-- **If you are budgeting the course:** read [Hugging Face and data](docs/hugging-face-and-data.md).
-- **If you want to see what a lab feels like:** open any session's notebook in Colab, or run the [session 7 lab](labs/session-07-agent-from-scratch/README.md), which works offline in mock mode.
 
 ---
 

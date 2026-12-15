@@ -41,9 +41,24 @@ website:
   repo-url: https://github.com/DanielRegaladoUMiami/llm-analytics-curriculum
   repo-actions: [source]
   page-navigation: true
+  navbar:
+    background: primary
+    left:
+      - text: Overview
+        href: README.md
+      - text: Why this order
+        href: docs/design-decisions.md
+      - text: Running project
+        href: docs/project.md
+    right:
+      - icon: github
+        href: https://github.com/DanielRegaladoUMiami/llm-analytics-curriculum
+        aria-label: GitHub repository
+  page-footer:
+    left: "A suggested curriculum, not an official syllabus. Content CC BY 4.0, code MIT."
+    right: "Built with [Quarto](https://quarto.org)"
   sidebar:
     style: docked
-    search: true
     contents:
       - text: Overview
         href: README.md
@@ -104,6 +119,6 @@ website:
 
 format:
   html:
-    theme: cosmo
+    theme: [cosmo, theme.scss]
     toc: true
     code-copy: true

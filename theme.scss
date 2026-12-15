@@ -1,0 +1,44 @@
+/*-- scss:defaults --*/
+// University colors, from the official identity guide: green #005030, orange #F47321, and #C35009 for orange text on white
+$um-green: #005030;
+$um-orange: #F47321;
+$um-orange-text: #C35009;
+$um-light: #f3f7f5;
+
+$primary: $um-green;
+$link-color: $um-green;
+$headings-color: $um-green;
+$navbar-bg: $um-green;
+$navbar-fg: #ffffff;
+$navbar-hl: $um-orange;
+$sidebar-bg: $um-light;
+$sidebar-fg: #1f2d27;
+$sidebar-hl: $um-orange-text;
+$code-color: $um-orange-text;
+$footer-bg: $um-light;
+
+/*-- scss:rules --*/
+h2 {
+  border-bottom: 3px solid $um-orange;
+  padding-bottom: 0.3rem;
+}
+
+blockquote {
+  border-left: 4px solid $um-orange;
+  background: #fff6ef;
+  color: $body-color;   // darker than the default gray, easier to read
+  padding: 0.75rem 1rem;
+}
+
+// Bootstrap colors table cells through these variables, so set them too
+.table > thead > tr > th,
+table > thead > tr > th {
+  --bs-table-bg: #{$um-green};
+  --bs-table-color: #ffffff;
+  background-color: $um-green;
+  color: #ffffff;
+}
+
+.sidebar-item-section > .sidebar-item-container .sidebar-item-text {
+  font-weight: 600;
+}
