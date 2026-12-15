@@ -50,10 +50,11 @@ It gives everyone the same vocabulary before any technical detail, connects LLMs
 | 1:05 to 1:45 | Hands-on (below) |
 | 1:45 to 2:00 | Project kickoff and Hugging Face accounts |
 
-## Suggested hands-on (notebook to be built: students read, run and change it; no coding from scratch)
+## Hands-on: [the notebook](notebook.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/01-intro-to-llms/notebook.ipynb)
+Students read, run and change it; no coding from scratch.
 1. Tokenize a few customer messages and count tokens. Estimate the cost of processing 100,000 of them.
 2. Turn 2,000 banking customer queries into embeddings with a free model from the Hub, then find the most similar queries to a new one. Visualize the clusters.
-3. Ask a small model to label queries with no training (zero-shot) and compare with the real labels.
+3. Label queries with no training (zero-shot), by comparing each query with the names of the intents, and measure accuracy against the real labels.
 
 ## Data
 | Dataset | Why it fits | License |

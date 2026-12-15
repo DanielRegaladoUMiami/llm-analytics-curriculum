@@ -45,7 +45,8 @@ It is the bridge from the model to the system. **Structured outputs turn LLM tex
 | 1:10 to 1:50 | Hands-on (below) |
 | 1:50 to 2:00 | Preview of session 4: how good is this extraction, really? |
 
-## Suggested hands-on (notebook to be built: students read, run and change it; no coding from scratch)
+## Hands-on: [the notebook](notebook.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/03-apis-and-structured-outputs/notebook.ipynb)
+Students read, run and change it; no coding from scratch.
 1. Send the same request to one hosted model and one local model (Ollama). Compare answer, speed and cost. Optionally, add a reasoning model on a business math problem and compare its accuracy, length and cost.
 2. Define a Pydantic schema for customer support messages: `category`, `intent`, `sentiment`, `urgency`.
 3. Extract those fields from 200 messages into a dataframe.

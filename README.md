@@ -67,7 +67,8 @@ The project milestones follow the same order: M2 (end of week 2) is the baseline
 │   └── benchmarks.md             comparable courses (Stanford, Berkeley, NYU Stern, HF...)
 ├── sessions/
 │   ├── 01-intro-to-llms/ … 13-final-presentations/
-│   │   └── README.md             topics, hands-on, sources, pre-work, milestone
+│   │   ├── README.md             topics, hands-on, sources, pre-work, milestone
+│   │   └── notebook.ipynb        the hands-on notebook (sessions 1, 3 and 4 so far)
 ├── labs/
 │   └── session-07-agent-from-scratch/   runnable sample lab (agent + MCP, offline mock mode)
 └── project/
@@ -88,7 +89,8 @@ The project milestones follow the same order: M2 (end of week 2) is the baseline
 |---|---|
 | Curriculum, evidence, project, stack, logistics | ✅ Draft ready for review |
 | Session 7 lab (agent from scratch + MCP) | ✅ Runnable sample |
-| Suggested notebooks for the other sessions | ⏳ To build once the structure is approved (datasets already chosen) |
+| Notebooks for sessions 1, 3 and 4 | ✅ Sample, ready for review (run free with Ollama, or in Colab with an API key) |
+| Notebooks for the other sessions | ⏳ Same pattern, once the samples are approved (datasets already chosen) |
 | Reference implementation (Acme Outdoor) | ⏳ To build |
 
 ---

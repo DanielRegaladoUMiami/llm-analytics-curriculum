@@ -73,8 +73,9 @@ This is also where business analytics students have an edge. Test sets, metrics 
 | 1:20 to 1:55 | Hands-on (below) |
 | 1:55 to 2:00 | M2 briefing: the scorecard each team will keep |
 
-## Suggested hands-on (notebook to be built: students read, run and change it; no coding from scratch)
-1. Load 300 bitext messages and split them into a dev set (100) and a test set (200), keeping every category in both.
+## Hands-on: [the notebook](notebook.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/04-evaluation-foundations/notebook.ipynb)
+Students read, run and change it; no coding from scratch.
+1. Take 27 bitext messages per category (297 in total) and split them into a dev set (99) and a test set (198), keeping every category in both.
 2. Run the session 3 extraction with two models: a larger hosted model and a cheaper or local one (Ollama).
 3. Compute accuracy, precision and recall per category, the confusion matrix, schema compliance, cost per 1,000 messages and average latency.
 4. Bootstrap a 95% confidence interval for each model's accuracy and for the **paired difference** between them.
