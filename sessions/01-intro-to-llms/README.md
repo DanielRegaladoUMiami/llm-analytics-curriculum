@@ -2,7 +2,7 @@
 
 *Module 1 · LLM Foundations: understand the model* · 2 hours
 
-[← Overview](../../README.md) · [Session 2 →](../02-attention-and-transformers/README.md)
+[← Overview](../../README.md) · [Session 2 →](../02-how-llms-are-built/README.md)
 
 ---
 
@@ -81,4 +81,4 @@ Show one hallucination live and ask the class: *how would we measure how often t
 
 ---
 
-[← Overview](../../README.md) · [Session 2 →](../02-attention-and-transformers/README.md)
+[← Overview](../../README.md) · [Session 2 →](../02-how-llms-are-built/README.md)

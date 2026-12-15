@@ -6,11 +6,12 @@ The principle is **one tool per job**, with code written so the provider can be 
 
 | Job | Tool | Sessions | Priority |
 |---|---|---|---|
-| Core language | Python + [PyTorch](https://pytorch.org) | All, 2 to 3 for PyTorch | Essential |
+| Core language | Python + [PyTorch](https://pytorch.org) | All; PyTorch only in session 2 and homework 1 | Essential |
 | Models, datasets, demos | [Hugging Face](https://huggingface.co/learn) **free tier**: `transformers`, `datasets`, Hub, ZeroGPU Spaces (see [what is free](hugging-face-and-data.md)) | 1 to 6, 9 to 12 | Essential (**course backbone**) |
-| Hosted LLM | **One** provider: [OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs) or [Claude](https://platform.claude.com), paid from the course budget | 4 onward | Essential |
-| Local models (free) | [Ollama](https://docs.ollama.com/API/openai-compatibility) | 4 onward | Essential |
-| Structured outputs | [Pydantic](https://docs.pydantic.dev) | 4 onward | Essential |
+| Hosted LLM | **One** provider: [OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs) or [Claude](https://platform.claude.com), paid from the course budget | 3 onward | Essential |
+| Local models (free) | [Ollama](https://docs.ollama.com/API/openai-compatibility) | 3 onward | Essential |
+| Structured outputs | [Pydantic](https://docs.pydantic.dev) | 3 onward | Essential |
+| Evaluation | pandas, [scikit-learn metrics](https://scikit-learn.org/stable/modules/model_evaluation.html) and a simple bootstrap; no extra evaluation tool | 4 onward | Essential |
 | Vector store | [Chroma](https://docs.trychroma.com/docs/overview/getting-started) | 6 | Essential |
 | Agent framework | [LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) | 8 and 9 | Essential (the only framework) |
 | Tool protocol | [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) | 7 onward | Essential |

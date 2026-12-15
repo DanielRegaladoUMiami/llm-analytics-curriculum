@@ -31,7 +31,7 @@
 
 | Option | Use | Note |
 |---|---|---|
-| Student laptops | Sessions 2 and 3 (small GPT), local models with [Ollama](https://docs.ollama.com/API/openai-compatibility) | Raschka's code is designed to run on a regular laptop |
+| Student laptops | Session 2 and homework 1 (small GPT), local models with [Ollama](https://docs.ollama.com/API/openai-compatibility) | Raschka's code is designed to run on a regular laptop |
 | [Google Colab](https://research.google.com/colaboratory/faq.html) (free tier) | Embeddings, small models, fine-tuning in homework 1B | GPU access is not guaranteed on the free tier, so notebooks use very small models |
 
 ## 3. Data used in each session
@@ -41,16 +41,16 @@ Every dataset below was checked on the Hugging Face Hub (or, for 10-K PDFs, on G
 | Session | Topic | Dataset | Size | What students do with it | License |
 |---|---|---|---|---|---|
 | 1 | Intro, tokens, embeddings | [PolyAI/banking77](https://huggingface.co/datasets/PolyAI/banking77) | 13,083 customer queries, 77 intents | Count tokens and cost, embed queries, find similar ones, zero-shot labels | CC BY 4.0 |
-| 2 | Attention, transformer | Sample text from the [Raschka repository](https://github.com/rasbt/LLMs-from-scratch) | One short story | Train a tiny GPT and look at attention weights | Public domain text |
-| 3 | Training, fine-tuning | [PolyAI/banking77](https://huggingface.co/datasets/PolyAI/banking77) | as above | Homework 1B: prompting vs. fine-tuning on intent classification | CC BY 4.0 |
-| 4 | Structured outputs | [bitext customer support](https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset) | 26,872 messages | Extract category and intent with a schema; measure accuracy against the true labels | CDLA-Sharing-1.0 |
+| 2 | How LLMs are built | Sample text from the [Raschka repository](https://github.com/rasbt/LLMs-from-scratch); [PolyAI/banking77](https://huggingface.co/datasets/PolyAI/banking77) | One short story; 13,083 queries | Look at attention weights and train a tiny GPT (homework 1A); prompting vs. fine-tuning on intent classification (homework 1B) | Public domain text; CC BY 4.0 |
+| 3 | Structured outputs | [bitext customer support](https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset) | 26,872 messages | Extract category and intent with a schema; first look at accuracy against the true labels | CDLA-Sharing-1.0 |
+| 4 | Evaluation foundations | [bitext customer support](https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset) (same task as session 3) | 300 messages, split into dev and test | Compare two models on accuracy, confusion matrix, cost and latency, with bootstrap confidence intervals | CDLA-Sharing-1.0 |
 | 5 | Prompt and context engineering | [zeroshot/twitter-financial-news-sentiment](https://huggingface.co/datasets/zeroshot/twitter-financial-news-sentiment) | 10K to 100K headlines | Zero-shot vs. few-shot prompts, compared on accuracy and cost | MIT |
 | 6 | RAG | [PatronusAI/financebench](https://huggingface.co/datasets/PatronusAI/financebench) + 10-K PDFs on [GitHub](https://github.com/patronus-ai/financebench) | 150 questions with answers and evidence | Build RAG over annual reports; measure whether retrieval finds the evidence | CC BY-NC 4.0 |
 | 7 | Tools and MCP | *Acme Outdoor* (synthetic, in the [lab](../labs/session-07-agent-from-scratch/README.md)); optional [gretelai/synthetic_text_to_sql](https://huggingface.co/datasets/gretelai/synthetic_text_to_sql) | 288 rows; text-to-SQL pairs | Agent with sales tools; text-to-SQL discussion | MIT (course); Apache 2.0 |
 | 8 | Harness | *Acme Outdoor* | 288 rows | Same agent, now with state, permissions and tracing | MIT (course) |
 | 9 | Workflows and loops | [bitext customer support](https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset) | as above | Workflow vs. agent vs. loop on 100 messages | CDLA-Sharing-1.0 |
 | 10 | Build and deploy | The team's own project data | | Publish the app | Team's |
-| 11 | Evaluation | [PatronusAI/financebench](https://huggingface.co/datasets/PatronusAI/financebench) + the team's test set | 150 questions | LLM-as-judge vs. human labels; compare two versions with statistics | CC BY-NC 4.0 |
+| 11 | Evaluating apps and agents | [PatronusAI/financebench](https://huggingface.co/datasets/PatronusAI/financebench), *Acme Outdoor* and the team's test set | 150 questions; 288 rows | LLM-as-judge vs. human labels; agent trajectories; a regression test after a prompt change | CC BY-NC 4.0; MIT (course) |
 | 12 | Security | [deepset/prompt-injections](https://huggingface.co/datasets/deepset/prompt-injections) | Under 1,000 labeled prompts | Measure how many injections get through, before and after a defense | Apache 2.0 |
 
 **Why these datasets:** each one is public, small enough for free Colab or a laptop, from a **business setting** (banking, customer support, finance, retail) and **labeled**, so students can measure results instead of judging them by eye.

@@ -18,7 +18,7 @@ Everything so far (structured outputs, context, retrieval) can become a **tool**
 - Why LLMs should not do math or look up numbers "in their head": the tool does it, the model decides when.
 
 **Function calling**
-- Describing a tool to the model: name, purpose and typed arguments (a schema, like session 4).
+- Describing a tool to the model: name, purpose and typed arguments (a schema, like session 3).
 - The model chooses a tool and its arguments; **your code** runs it. The model never touches the data directly.
 - Writing good tool descriptions is prompt engineering for tools.
 

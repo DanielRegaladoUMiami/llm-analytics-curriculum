@@ -2,7 +2,7 @@
 
 *Module 4 · AI Application Engineering: evaluate and ship the solution* · 2 hours
 
-[← Session 9](../09-agentic-workflows-and-loops/README.md) · [Overview](../../README.md) · [Session 11 →](../11-evaluation-and-reliability/README.md)
+[← Session 9](../09-agentic-workflows-and-loops/README.md) · [Overview](../../README.md) · [Session 11 →](../11-evaluation-in-production/README.md)
 
 ---
 
@@ -72,4 +72,4 @@ Add a feedback button to the app and log every request, so session 11 has real d
 
 ---
 
-[← Session 9](../09-agentic-workflows-and-loops/README.md) · [Overview](../../README.md) · [Session 11 →](../11-evaluation-and-reliability/README.md)
+[← Session 9](../09-agentic-workflows-and-loops/README.md) · [Overview](../../README.md) · [Session 11 →](../11-evaluation-in-production/README.md)

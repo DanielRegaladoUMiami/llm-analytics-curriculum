@@ -2,7 +2,7 @@
 
 *Module 4 · AI Application Engineering: evaluate and ship the solution* · 2 hours
 
-[← Session 11](../11-evaluation-and-reliability/README.md) · [Overview](../../README.md) · [Session 13 →](../13-final-presentations/README.md)
+[← Session 11](../11-evaluation-in-production/README.md) · [Overview](../../README.md) · [Session 13 →](../13-final-presentations/README.md)
 
 ---
 
@@ -84,4 +84,4 @@ Report the **injection success rate** before and after your defense.
 
 ---
 
-[← Session 11](../11-evaluation-and-reliability/README.md) · [Overview](../../README.md) · [Session 13 →](../13-final-presentations/README.md)
+[← Session 11](../11-evaluation-in-production/README.md) · [Overview](../../README.md) · [Session 13 →](../13-final-presentations/README.md)

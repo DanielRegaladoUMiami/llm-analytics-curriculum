@@ -1,15 +1,15 @@
-# Session 4 · LLM APIs, the model ecosystem and structured outputs
+# Session 3 · LLM APIs, the model ecosystem and structured outputs
 
-*Module 2 · Working with LLMs: engineer the inputs and outputs* · 2 hours
+*Module 2 · Working with LLMs: engineer and measure the inputs and outputs* · 2 hours
 
-[← Session 3](../03-training-post-training-reasoning/README.md) · [Overview](../../README.md) · [Session 5 →](../05-prompt-and-context-engineering/README.md)
+[← Session 2](../02-how-llms-are-built/README.md) · [Overview](../../README.md) · [Session 4 →](../04-evaluation-foundations/README.md)
 
 ---
 
 > **By the end of this session, students can** call an LLM from Python, choose a model on quality, cost, speed and privacy, and turn unstructured text into a clean table they can analyze.
 
 ## Why this session comes here
-It is the bridge from the model to the system. **Structured outputs turn LLM text into data**, which is where business analytics students have the biggest advantage: once the output is a dataframe, everything they know (pandas, SQL, dashboards, statistics) applies.
+It is the bridge from the model to the system. **Structured outputs turn LLM text into data**, which is where business analytics students have the biggest advantage: once the output is a dataframe, everything they know (pandas, SQL, dashboards, statistics) applies. It also sets up session 4: once the output is a table, it can be measured.
 
 ## Key topics
 
@@ -21,7 +21,7 @@ It is the bridge from the model to the system. **Structured outputs turn LLM tex
 **Choosing a model**
 - Closed (API) vs. open-weight (local) models; small vs. large; reasoning vs. standard.
 - The four-way trade-off: quality, cost, speed and data privacy.
-- Reading a model card.
+- Reading a model card, and what open-weight licenses allow commercially.
 - Running an open model locally with [Ollama](https://docs.ollama.com/API/openai-compatibility) when data cannot leave the company.
 - Writing code that works with any provider, so switching models is a one-line change.
 
@@ -43,13 +43,13 @@ It is the bridge from the model to the system. **Structured outputs turn LLM tex
 | 0:00 to 0:50 | Concepts: calling and choosing models |
 | 0:50 to 1:10 | Concepts: structured outputs |
 | 1:10 to 1:50 | Hands-on (below) |
-| 1:50 to 2:00 | Project checkpoint briefing |
+| 1:50 to 2:00 | Preview of session 4: how good is this extraction, really? |
 
 ## Suggested hands-on (notebook to be built: students read, run and change it; no coding from scratch)
-1. Send the same request to one hosted model and one local model (Ollama). Compare answer, speed and cost.
+1. Send the same request to one hosted model and one local model (Ollama). Compare answer, speed and cost. Optionally, add a reasoning model on a business math problem and compare its accuracy, length and cost.
 2. Define a Pydantic schema for customer support messages: `category`, `intent`, `sentiment`, `urgency`.
 3. Extract those fields from 200 messages into a dataframe.
-4. **Measure accuracy** against the dataset's real `category` and `intent` labels, and chart the confusion.
+4. Take a **first look at accuracy** against the dataset's real `category` and `intent` labels. Session 4 turns this into a proper evaluation, with the same data.
 
 ## Data
 | Dataset | Why it fits | License |
@@ -69,11 +69,11 @@ Downloading the dataset and open models is free. **Hugging Face Inference Provid
 - [DeepLearning.AI: Function-calling and data extraction with LLMs](https://www.deeplearning.ai/short-courses/function-calling-and-data-extraction-with-llms/) (about 1 h 20 min).
 
 ## Suggested project checkpoint
-**M2 is due at the end of this week:** a baseline on the team's own data, a structured output schema, and the first **20-example test set** the team will keep all semester. Homework 1 is due too. See the [project guide](../../docs/project.md).
+**Start M2** (due at the end of this week, after session 4): run a baseline on the team's own data and draft the structured output schema. See the [project guide](../../docs/project.md).
 
 ## Evaluation habit
-Schema compliance rate and field accuracy on the test set. These two numbers start every team's scorecard.
+Schema compliance rate and field accuracy on 200 messages. Session 4 asks the next question: *how sure are we about those numbers, and is the cheaper model good enough?*
 
 ---
 
-[← Session 3](../03-training-post-training-reasoning/README.md) · [Overview](../../README.md) · [Session 5 →](../05-prompt-and-context-engineering/README.md)
+[← Session 2](../02-how-llms-are-built/README.md) · [Overview](../../README.md) · [Session 4 →](../04-evaluation-foundations/README.md)

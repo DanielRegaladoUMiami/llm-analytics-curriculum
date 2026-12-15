@@ -30,18 +30,18 @@ Benchmark syllabi show what universities teach. This section checks what **indus
 | # | Session | Worth it? | Why, based on the evidence | What it means for the session |
 |---|---|---|---|---|
 | 1 | Intro to LLMs | ⭐⭐⭐ | Every course opens this way | Short theory and launch the project on day 1 |
-| 2 | Attention & Transformer | ⭐⭐ | Practitioners rarely build models (85% build on APIs), but every benchmark teaches it, and it is **the course's differentiator** among business schools | One session plus HW1. It should not grow |
-| 3 | Training, post-training, reasoning | ⭐⭐ | Only 10% of builders post-train, but every frontier model is now a reasoning model and open-model usage is rising | Concepts and a **decision rule**; fine-tuning only as a lab. **This is the session to cut first if time is short** |
-| 4 | APIs & structured outputs | ⭐⭐⭐ | Provider share changed sharply in one year; 59% of deployed agents coordinate several models | Code that works with any provider; structured outputs as the bridge to analytics |
+| 2 | How LLMs are built: transformer, training, reasoning | ⭐⭐ | Practitioners rarely build models (85% build on direct API calls) and only 10% post-train, but every benchmark teaches the architecture, every frontier model is now a reasoning model, and it is **the course's differentiator** among business schools | Two former sessions joined into one, intuition first, plus HW1. **It should not grow** |
+| 3 | APIs & structured outputs | ⭐⭐⭐ | Provider share changed sharply in one year; 59% of deployed agents coordinate several models | Code that works with any provider; structured outputs as the bridge to analytics |
+| 4 | Evaluation foundations | ⭐⭐⭐ | 87% run evals but only 12% are very confident they would catch a regression; MSBA students already have the statistics | Taught in week 2 so that every later session is measured with a method, not by impression |
 | 5 | Prompt & context engineering | ⭐⭐⭐ | 79% of teams still write prompts by hand | Teach the craft plus testing; skip prompt optimizers |
 | 6 | RAG | ⭐⭐ | Enterprise chatbots are the #2 spend category ($25B); 69% of production agents read confidential data | One modern session, not the center of the course |
 | 7 | Tool calling, agent loop & MCP | ⭐⭐⭐ | Agents are mainstream and MCP is the standard | Build from scratch, then MCP |
 | 8 | Agent harness engineering | ⭐⭐⭐ | Reliability comes from simple, controllable design; security is handled by design (read-only access) | Frame the harness as **reliability engineering** |
 | 9 | Workflows & loops | ⭐⭐⭐ for workflows, ⭐ for the "loop engineering" label | 80% use predefined workflows; Gartner expects 40%+ of agent projects to be canceled | Center it on **workflow vs. agent**; keep multi-agent brief |
 | 10 | Build, deploy & agentic coding | ⭐⭐⭐ | Coding agents are the largest market, and companies now build instead of buying | Include agentic coding as a building skill |
-| 11 | Evaluation | ⭐⭐⭐ **(top)** | Almost everyone runs evals, but almost no one trusts them; MSBA students have the statistics | If any session gets extra time, it is this one |
+| 11 | Evaluating apps and agents | ⭐⭐⭐ **(top)** | 70% use LLM-as-judge, and judges need calibration; almost everyone runs evals, but almost no one trusts them | Judges, agent trajectories and monitoring, building on session 4 |
 | 12 | Enterprise, security & Copilot | ⭐⭐⭐ | Security is the #1 blocker; 30M+ Copilot seats; Gartner's cancellation reasons are cost, value and risk | More time on security; a 45 minute Copilot demo |
 
-**Bottom line:** no session should be cut. The two with the weakest practical evidence (2 and 3) stay because they are the course's differentiator and match the course's emphasis on concepts, but **they should not grow**. If time is needed, take it from session 3 and give it to evaluation (11) and security (12).
+**Bottom line:** no topic was cut. The two theory sessions with the weakest practical evidence were joined into one (session 2), which stays because it is the course's differentiator and matches the course's emphasis on concepts, but **it should not grow**. The session this freed went to the topic with the strongest evidence: evaluation is now taught twice, its foundations in week 2 (session 4) and full systems in week 6 (session 11). If more time is needed, take it from session 2 and give it to security (12).
 
 > **Caveat:** These are industry surveys, mostly of builders and large companies, and some come from vendors (LangChain, Menlo). They show direction, not precise truth.

@@ -1,6 +1,6 @@
 # Session 6 · Retrieval-augmented generation (RAG)
 
-*Module 2 · Working with LLMs: engineer the inputs and outputs* · 2 hours
+*Module 2 · Working with LLMs: engineer and measure the inputs and outputs* · 2 hours
 
 [← Session 5](../05-prompt-and-context-engineering/README.md) · [Overview](../../README.md) · [Session 7 →](../07-tool-calling-agent-loop-mcp/README.md)
 
