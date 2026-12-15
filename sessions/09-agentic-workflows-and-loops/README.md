@@ -14,11 +14,13 @@ With a reliable agent in hand, the question becomes how to organize the work. **
 ## Key topics
 
 **The autonomy spectrum**
+
 - Single call → chain of calls → workflow → agent → multi-agent system.
 - More autonomy = more flexibility, but also more cost, latency and unpredictability.
 - **When not to use an agent**: stable processes with known steps.
 
 **Workflow patterns** (Anthropic's reference list)
+
 - **Prompt chaining**: fixed steps, each feeding the next.
 - **Routing**: classify the input, then send it to the right handler.
 - **Parallelization**: split a job, or ask several times and vote.
@@ -26,19 +28,23 @@ With a reliable agent in hand, the question becomes how to organize the work. **
 - **Evaluator and optimizer**: one model drafts, another critiques, repeat.
 
 **Feedback loops ("loop engineering")**
+
 - Success criteria a machine can check.
 - Verifiers and evaluators inside the loop.
 - Stop conditions, budgets (steps, tokens, money) and escalation to a person.
 - Where the term comes from, and a caveat: it is spreading in industry ([IBM](https://www.ibm.com/think/topics/loop-engineering), [LangChain](https://www.langchain.com/blog/the-art-of-loop-engineering)), but the only empirical study so far ([Lulla et al., 2026](https://arxiv.org/abs/2608.21884)) is about coding agents and finds no systematic evidence of benefits yet.
 
 **Multi-agent systems**
+
 - When several specialized agents help, and why they often fail: coordination, cost, errors that compound.
 
 **Designing for people**
+
 - Human-in-the-loop checkpoints and handoffs.
 - Mapping an existing business process (as in a process diagram) to a workflow before writing any prompt.
 
 **Measuring the choice**
+
 - Accuracy, cost per task, latency and the number of human interventions.
 
 ## Suggested in-class plan
@@ -52,6 +58,7 @@ With a reliable agent in hand, the question becomes how to organize the work. **
 ## Hands-on: [a mini experiment, in the notebook](notebook.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/09-agentic-workflows-and-loops/notebook.ipynb)
 Students read, run and change it; no coding from scratch.
 Handle 50 customer support messages (100 if time allows) three ways:
+
 1. **A fixed workflow**: classify → route → draft a reply from a template.
 2. **A single agent** with the same tools.
 3. **An evaluator-optimizer loop**: draft, critique against a checklist, revise.

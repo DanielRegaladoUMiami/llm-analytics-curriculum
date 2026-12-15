@@ -14,25 +14,30 @@ Everything so far (structured outputs, context, retrieval) can become a **tool**
 ## Key topics
 
 **From answering to acting**
+
 - What a tool is: a function, an API, a SQL query, a calculator, a search.
 - Why LLMs should not do math or look up numbers "in their head": the tool does it, the model decides when.
 
 **Function calling**
+
 - Describing a tool to the model: name, purpose and typed arguments (a schema, like session 3).
 - The model chooses a tool and its arguments; **your code** runs it. The model never touches the data directly.
 - Writing good tool descriptions is prompt engineering for tools.
 
 **The agent loop**
+
 - Reason → act → observe, repeated until done.
 - Stop conditions and a maximum number of steps (an agent must never loop forever).
 - Errors returned to the model as information, so it can recover.
 
 **Safe tool design for business data**
+
 - Read-only tools first; write actions (send, update, pay) need approval.
 - Validating arguments and limiting what a tool can return.
 - Tools for analytics: SQL and text-to-SQL, pandas summaries, KPI calculators, internal APIs.
 
 **MCP (Model Context Protocol)**
+
 - The problem it solves: every app × every data source = too many custom connections.
 - The pieces: host app, client, server; what a server exposes (tools, resources, prompts); local vs. remote servers.
 - The ecosystem: the same server works in Claude, ChatGPT, Microsoft Copilot, VS Code and custom agents. MCP is now vendor-neutral under the Linux Foundation's [Agentic AI Foundation](https://blog.modelcontextprotocol.io/posts/2025-12-09-mcp-joins-agentic-ai-foundation/).
@@ -50,6 +55,7 @@ Everything so far (structured outputs, context, retrieval) can become a **tool**
 
 ## Hands-on: [the lab](../../labs/session-07-agent-from-scratch/README.md) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/labs/session-07-agent-from-scratch/lab.ipynb)
 Students read, run and change it; no coding from scratch.
+
 1. Read the agent loop (about 60 lines) and the three sales tools.
 2. Run it **offline** with the scripted mock model, then with a real model.
 3. Watch the agent find the underperforming store and explain why.

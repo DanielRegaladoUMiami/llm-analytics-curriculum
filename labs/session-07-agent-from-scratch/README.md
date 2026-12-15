@@ -15,7 +15,7 @@ The [session 7](../../sessions/07-tool-calling-agent-loop-mcp/README.md) hands-o
 | [`agent.py`](agent.py) | The agent loop in plain Python: reason → act → observe, with a step limit |
 | [`mock_llm.py`](mock_llm.py) | A scripted stand-in for an LLM, so everything runs **offline with no API key** |
 | [`mcp_server.py`](mcp_server.py) | The same tools exposed through the **Model Context Protocol** |
-| [`data/`](data/) | The synthetic dataset and the script that generates it (seeded) |
+| [`data/`](data/make_data.py) | The synthetic dataset and the [script that generates it](data/make_data.py) (seeded) |
 | [`tests/`](tests/test_lab.py) | Six tests: data, tools, error handling, the loop, the step limit and the MCP server |
 
 ## Quick start

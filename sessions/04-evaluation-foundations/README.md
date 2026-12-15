@@ -18,12 +18,14 @@ This is also where business analytics students have an edge. Test sets, metrics 
 ## Key topics
 
 **Why LLM systems need evaluation**
+
 - The same input can give different outputs, and small wording changes can change results.
 - A demo shows the best case; an evaluation shows the typical and the worst case.
 - The three jobs of an evaluation: choose, decide to launch, catch regressions.
 - Public benchmarks and leaderboards vs. your own task: why the top-ranked model may not be the best for you.
 
 **Building a test set**
+
 - Where examples come from: labeled datasets, real (anonymized) cases, edge cases, and examples written by people who know the business.
 - Writing down what "correct" means **before** testing: labels or reference answers.
 - **Dev set vs. test set:** improve prompts on the dev set, and use the test set only to report. The same overfitting idea students know from machine learning.
@@ -42,12 +44,14 @@ This is also where business analytics students have an edge. Test sets, metrics 
 - Not all errors cost the same: missing an urgent complaint is worse than flagging a calm one. Weight the metric by business cost.
 
 **Quality is not the only number**
+
 - Cost per task and per month at business volume.
 - Latency: how long the user waits.
 - Reliability: how often the call fails, times out, refuses or breaks the schema.
 - **Quality per dollar:** a cheaper model that is 2 points less accurate may be the right business choice.
 
 **Is the difference real? Statistics for LLM evaluation**
+
 - Confidence intervals for accuracy, and the **bootstrap** as a simple, general way to get them.
 - Worked example: 91% vs. 88% on 50 examples is noise, because each interval is about ±8 points. With 1,000 examples the interval shrinks to about ±2 points, and the same gap starts to mean something.
 - **Paired comparisons:** score both versions on the same examples, which detects smaller differences.
@@ -56,10 +60,12 @@ This is also where business analytics students have an edge. Test sets, metrics 
 - Multiple comparisons: trying 20 prompts and keeping the best one overstates its quality, which is why the test set stays untouched.
 
 **Error analysis: read the failures**
+
 - Read 20 to 50 failures by hand, group them into types, and fix the biggest group first.
 - Some "errors" are in the test set itself (wrong or ambiguous labels): fix the data too.
 
 **The evaluation loop and the scorecard**
+
 - Change one thing → run on the dev set → read the failures → decide. Report on the test set only at milestones.
 - A **one-page scorecard** for managers: quality with its confidence interval, cost per 1,000 tasks, latency, the top failure types, and a recommendation.
 - Every team keeps this scorecard all semester, and each later session adds a row: prompts (5), retrieval (6), tools (7), agents (8 and 9), the deployed app (10), judges and monitoring (11), security (12).
@@ -75,6 +81,7 @@ This is also where business analytics students have an edge. Test sets, metrics 
 
 ## Hands-on: [the notebook](notebook.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/04-evaluation-foundations/notebook.ipynb)
 Students read, run and change it; no coding from scratch.
+
 1. Take 27 bitext messages per category (297 in total) and split them into a dev set (99) and a test set (198), keeping every category in both.
 2. Run the session 3 extraction with two models: a larger hosted model and a cheaper or local one (Ollama).
 3. Compute accuracy, precision and recall per category, the confusion matrix, schema compliance, cost per 1,000 messages and average latency.

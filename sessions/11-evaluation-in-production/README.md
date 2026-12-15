@@ -16,6 +16,7 @@ It is also **the most valuable session for the job market**: 87% of teams run ev
 ## Key topics
 
 **From foundations to full systems**
+
 - What carries over from session 4: dev and test sets, metrics, confidence intervals, error analysis, the scorecard.
 - What is new: answers with no single right version, many steps per task, and real users after launch.
 
@@ -31,6 +32,7 @@ It is also **the most valuable session for the job market**: 87% of teams run ev
 | Business app | Cost per task, latency, user satisfaction, business value |
 
 **LLM-as-judge**
+
 - When to use it: open-ended answers where exact checks do not work.
 - Writing the rubric: simple pass/fail criteria are easier to trust than 1-to-10 scales.
 - Pairwise comparisons: "which of these two answers is better?"
@@ -38,23 +40,28 @@ It is also **the most valuable session for the job market**: 87% of teams run ev
 - **Calibrating the judge** against a sample of human labels, and deciding when it can be trusted.
 
 **Human evaluation**
+
 - Who labels (people who know the business), labeling guidelines, and agreement between raters (Cohen's kappa in one slide).
 
 **Evaluating RAG**
+
 - Retrieval: did we find the right passage (recall@k)?
 - Generation: is the answer supported by the passage (faithfulness), and does it answer the question (relevance)?
 - Always report the two separately, so the team knows which part to fix.
 
 **Evaluating agents**
+
 - The outcome: was the task completed?
 - The path (trajectory): right tools, right order, wasted steps, arguments that were wrong.
 - Cost and steps per task, and safety: did the agent try something it was not allowed to do?
 
 **Observability**
+
 - Tracing every request: inputs, context, tool calls, outputs, cost and latency, with the framework's tracing (session 8).
 - Using traces for error analysis: the same "read the failures" habit from session 4, on real traffic.
 
 **Reliability after launch**
+
 - Monitoring quality, cost and latency over time; drift when user questions change or the provider updates the model.
 - **Regression tests**: rerun the test set whenever a prompt, model or tool changes, like unit tests for software.
 - Online signals: thumbs up or down, escalations to a human, A/B tests with real users.
@@ -72,6 +79,7 @@ It is also **the most valuable session for the job market**: 87% of teams run ev
 
 ## Hands-on: [the notebook](notebook.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/11-evaluation-in-production/notebook.ipynb)
 Students read, run and change it; no coding from scratch.
+
 1. Answer 30 FinanceBench questions from their evidence passages, and score the answers with an LLM judge.
 2. Hand-label 20 answers and measure how often the judge agrees with the humans.
 3. Score the session 8 agent's trajectories on Acme Outdoor questions: right tools, right order, steps used.

@@ -1,0 +1,109 @@
+# Builds the website version of this repository: https://quarto.org
+# Locally: `quarto preview`. On GitHub, .github/workflows/publish.yml publishes it on every push to main.
+project:
+  type: website
+  render:   # Quarto skips README files unless each one is listed by name
+    - README.md
+    - "docs/*.md"
+    - sessions/01-intro-to-llms/README.md
+    - sessions/02-how-llms-are-built/README.md
+    - sessions/03-apis-and-structured-outputs/README.md
+    - sessions/04-evaluation-foundations/README.md
+    - sessions/05-prompt-and-context-engineering/README.md
+    - sessions/06-retrieval-augmented-generation/README.md
+    - sessions/07-tool-calling-agent-loop-mcp/README.md
+    - sessions/08-agent-harness-engineering/README.md
+    - sessions/09-agentic-workflows-and-loops/README.md
+    - sessions/10-building-and-deploying-ai-apps/README.md
+    - sessions/11-evaluation-in-production/README.md
+    - sessions/12-enterprise-ai-governance/README.md
+    - sessions/13-final-presentations/README.md
+    - "sessions/*/*.ipynb"
+    - "sessions/10-building-and-deploying-ai-apps/app/README.md"
+    - "labs/session-07-agent-from-scratch/README.md"
+    - "labs/session-07-agent-from-scratch/lab.ipynb"
+    - "project/*.md"
+  resources:   # files the pages link to, copied as they are
+    - LICENSE
+    - "labs/LICENSE"
+    - "labs/session-07-agent-from-scratch/*.py"
+    - "labs/session-07-agent-from-scratch/requirements.txt"
+    - "labs/session-07-agent-from-scratch/data/*"
+    - "labs/session-07-agent-from-scratch/tests/*.py"
+    - "sessions/10-building-and-deploying-ai-apps/app/*.py"
+    - "sessions/10-building-and-deploying-ai-apps/app/requirements.txt"
+
+execute:
+  enabled: false   # notebooks are shown, never run
+
+website:
+  title: "LLMs for Business Analytics"
+  repo-url: https://github.com/DanielRegaladoUMiami/llm-analytics-curriculum
+  repo-actions: [source]
+  page-navigation: true
+  sidebar:
+    style: docked
+    search: true
+    contents:
+      - text: Overview
+        href: README.md
+      - section: "Module 1 · Foundations"
+        contents:
+          - text: "1 · Introduction to LLMs"
+            href: sessions/01-intro-to-llms/README.md
+          - text: "2 · How LLMs are built"
+            href: sessions/02-how-llms-are-built/README.md
+      - section: "Module 2 · Working with LLMs"
+        contents:
+          - text: "3 · APIs and structured outputs"
+            href: sessions/03-apis-and-structured-outputs/README.md
+          - text: "4 · Evaluation foundations"
+            href: sessions/04-evaluation-foundations/README.md
+          - text: "5 · Prompt and context engineering"
+            href: sessions/05-prompt-and-context-engineering/README.md
+          - text: "6 · Retrieval-augmented generation"
+            href: sessions/06-retrieval-augmented-generation/README.md
+      - section: "Module 3 · Agent engineering"
+        contents:
+          - text: "7 · Tool calling, the agent loop and MCP"
+            href: sessions/07-tool-calling-agent-loop-mcp/README.md
+          - text: "8 · Agent harness engineering"
+            href: sessions/08-agent-harness-engineering/README.md
+          - text: "9 · Workflows and loops"
+            href: sessions/09-agentic-workflows-and-loops/README.md
+      - section: "Module 4 · Application engineering"
+        contents:
+          - text: "10 · Building and deploying apps"
+            href: sessions/10-building-and-deploying-ai-apps/README.md
+          - text: "11 · Evaluating apps and agents"
+            href: sessions/11-evaluation-in-production/README.md
+          - text: "12 · Enterprise AI and governance"
+            href: sessions/12-enterprise-ai-governance/README.md
+          - text: "13 · Final presentations"
+            href: sessions/13-final-presentations/README.md
+      - section: "Design and evidence"
+        contents:
+          - text: Design decisions
+            href: docs/design-decisions.md
+          - text: Evidence
+            href: docs/evidence.md
+          - text: Benchmark courses
+            href: docs/benchmarks.md
+      - section: "Running the course"
+        contents:
+          - text: Running project
+            href: docs/project.md
+          - text: Grading
+            href: docs/grading.md
+          - text: Tool stack
+            href: docs/tool-stack.md
+          - text: Hugging Face and data
+            href: docs/hugging-face-and-data.md
+          - text: Logistics
+            href: docs/logistics.md
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    code-copy: true

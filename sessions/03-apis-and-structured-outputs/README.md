@@ -14,11 +14,13 @@ It is the bridge from the model to the system. **Structured outputs turn LLM tex
 ## Key topics
 
 **Calling a model**
+
 - What an API call looks like: messages (system, user, assistant) and settings (temperature, maximum length).
 - Tokens in, tokens out: estimating the **cost per task** and per month at business volume.
 - Latency, streaming and rate limits; batch processing for large jobs.
 
 **Choosing a model**
+
 - Closed (API) vs. open-weight (local) models; small vs. large; reasoning vs. standard.
 - The four-way trade-off: quality, cost, speed and data privacy.
 - Reading a model card, and what open-weight licenses allow commercially.
@@ -26,15 +28,18 @@ It is the bridge from the model to the system. **Structured outputs turn LLM tex
 - Writing code that works with any provider, so switching models is a one-line change.
 
 **Structured outputs**
+
 - Why free text is hard to use downstream.
 - Defining the output you want as a schema with [Pydantic](https://docs.pydantic.dev): fields, types, allowed values.
 - Validation and retries when the model gets it wrong.
 - Classic analytics uses: tagging tickets, coding survey answers, extracting fields from emails, invoices or contracts.
 
 **Beyond text**
+
 - Multimodal inputs in one slide: reading a receipt, a chart or a scanned form.
 
 **Data and compliance**
+
 - What not to send to an external API (personal and confidential data), and how to check a provider's data terms.
 
 ## Suggested in-class plan
@@ -47,6 +52,7 @@ It is the bridge from the model to the system. **Structured outputs turn LLM tex
 
 ## Hands-on: [the notebook](notebook.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/03-apis-and-structured-outputs/notebook.ipynb)
 Students read, run and change it; no coding from scratch.
+
 1. Send the same request to one hosted model and one local model (Ollama). Compare answer, speed and cost. Optionally, add a reasoning model on a business math problem and compare its accuracy, length and cost.
 2. Define a Pydantic schema for customer support messages: `category`, `intent`, `sentiment`, `urgency`.
 3. Extract those fields from 200 messages into a dataframe.

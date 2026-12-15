@@ -14,29 +14,35 @@ Teams need a working, shared app before they can evaluate it end to end (session
 ## Key topics
 
 **Architecture of an LLM application**
+
 - The layers: interface, orchestration (workflow or agent), model, knowledge (RAG), tools, logs.
 - Drawing your project's architecture on one page.
 
 **Interfaces for prototypes**
+
 - [Gradio](https://www.gradio.app) vs. Streamlit: what each is good at, with the same chat app in both.
 - Streaming answers, showing sources, collecting user feedback (thumbs up or down).
 
 **Publishing the app, and what it costs**
+
 - **Hugging Face Spaces:** free accounts can host up to **2 Gradio apps on ZeroGPU**, only if the account is **verified and older than 30 days**, with **5 GPU minutes per day**. Gradio and Docker apps on CPU now require PRO ($9 a month) ([HF docs](https://huggingface.co/docs/hub/spaces-zerogpu), [forum report](https://discuss.huggingface.co/t/new-free-accounts-cannot-create-cpu-basic-gradio-spaces-only-zerogpu-available/177629)).
 - **[Streamlit Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud):** free deployment from a GitHub repository. The course's choice for apps that call a hosted model, since CPU Spaces need PRO.
 - Secrets and API keys: never in the code or the repository.
 
 **Cost and performance**
+
 - Estimating monthly cost: tokens per request × requests × price.
 - Cost levers: smaller models, shorter context, caching, batching.
 - Latency and user experience.
 
 **Building with AI coding assistants**
+
 - Agentic coding tools (Claude Code, Codex, GitHub Copilot) and what they are good at.
 - **Reviewing AI-written code**: read it, run the tests, never paste secrets, keep changes small.
 - Version control basics for business teams: GitHub, commits, README.
 
 **From prototype to production**
+
 - What changes: monitoring, security, access control, scaling, support. Preview of build vs. buy (session 12).
 
 ## Suggested in-class plan
@@ -49,6 +55,7 @@ Teams need a working, shared app before they can evaluate it end to end (session
 
 ## Hands-on: [the app template](app/README.md)
 Students read, run and change it; no coding from scratch.
+
 1. Start from the [template app](app/README.md): one `answer()` function behind a Gradio and a Streamlit interface, with a request log and thumbs up or down.
 2. Plug in the team's own workflow or agent from previous milestones.
 3. Publish it on Streamlit Community Cloud (apps that call an API) or on a ZeroGPU Space (apps that run a Hub model).

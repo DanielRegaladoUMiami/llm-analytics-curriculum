@@ -2,6 +2,8 @@
 ### A suggested 12-session graduate curriculum
 
 > **What this is.** A suggested design for a hypothetical graduate course on large language models for business analytics students. It is a proposal, not an official syllabus. It includes a session-by-session plan with linked material, the industry evidence behind each choice, a running project, a notebook for every hands-on session and a runnable agent lab.
+>
+> **Read it as a website:** [danielregaladoumiami.github.io/llm-analytics-curriculum](https://danielregaladoumiami.github.io/llm-analytics-curriculum/), rebuilt automatically from this repository.
 
 ---
 
@@ -51,6 +53,7 @@ The project milestones follow the same order: M2 (end of week 2) is the baseline
 ```
 .
 ├── README.md                     ← you are here
+├── _quarto.yml                   the website version of this repository (Quarto)
 ├── docs/
 │   ├── design-decisions.md       why this order and these topics
 │   ├── hugging-face-and-data.md  what is free, and the dataset used in each session
@@ -74,7 +77,7 @@ The project milestones follow the same order: M2 (end of week 2) is the baseline
 ## Where to start
 
 - **If you are reviewing the design:** read [design decisions](docs/design-decisions.md), then [evidence](docs/evidence.md).
-- **If you are preparing a session:** open its folder under [`sessions/`](sessions/). Each one lists learning objectives, key topics, a suggested in-class plan, the hands-on notebook, data, resources, and the suggested homework or project checkpoint. What is free is explained once, in [Hugging Face and data](docs/hugging-face-and-data.md). Every link has been checked.
+- **If you are preparing a session:** open its page, starting with [session 1](sessions/01-intro-to-llms/README.md). Each one lists learning objectives, key topics, a suggested in-class plan, the hands-on notebook, data, resources, and the suggested homework or project checkpoint. What is free is explained once, in [Hugging Face and data](docs/hugging-face-and-data.md). Every link has been checked.
 - **If you are budgeting the course:** read [Hugging Face and data](docs/hugging-face-and-data.md).
 - **If you want to see what a lab feels like:** open any session's notebook in Colab, or run the [session 7 lab](labs/session-07-agent-from-scratch/README.md), which works offline in mock mode.
 
@@ -86,5 +89,5 @@ The project milestones follow the same order: M2 (end of week 2) is the baseline
 
 This repository uses two licenses:
 
-- **Course content** (this README, [`sessions/`](sessions/), [`docs/`](docs/) and [`project/`](project/)) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](LICENSE). You may reuse and adapt it, including commercially, as long as you give credit and link back to this repository.
-- **Code** and everything else in [`labs/`](labs/) is licensed under the [MIT License](https://opensource.org/licenses/MIT). See [labs/LICENSE](labs/LICENSE). You may use it in any project, as long as you keep the copyright notice.
+- **Course content** (this README and the `sessions/`, `docs/` and `project/` folders) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](LICENSE). You may reuse and adapt it, including commercially, as long as you give credit and link back to this repository.
+- **Code** and everything else in the `labs/` folder is licensed under the [MIT License](https://opensource.org/licenses/MIT). See [labs/LICENSE](labs/LICENSE). You may use it in any project, as long as you keep the copyright notice.

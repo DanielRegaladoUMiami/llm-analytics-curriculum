@@ -14,29 +14,35 @@ It gives everyone the same vocabulary before any technical detail, connects LLMs
 ## Key topics
 
 **What an LLM is**
+
 - Next-token prediction: an LLM is a very large model that predicts the next piece of text.
 - Generative vs. predictive models: how an LLM relates to the classifiers and regressions students already know.
 - Foundation models: one model, many tasks (summarize, classify, extract, draft, answer, act).
 
 **How we got here, in 20 minutes**
+
 - Rules and keyword search → statistical NLP → word embeddings → transformers (2017) → foundation models → chat assistants → agents.
 
 **The building blocks students will hear about all semester**
+
 - **Tokens and tokenization:** why "tokens", not words, drive both cost and limits.
 - **Embeddings:** text as numbers, so that similar meanings sit close together. The bridge to clustering and features from earlier courses.
 - **The context window:** how much the model can "see" at once.
 - **Sampling and temperature:** why the same question can get different answers.
 
 **What LLMs are good and bad at**
+
 - Strengths: language, summarizing, drafting, extracting, classifying with few examples.
 - Limits: hallucinations (show one live, and ask the class how we would measure how often it happens), knowledge cutoff, arithmetic and exact counting, bias, sensitivity to wording.
 
 **The landscape**
+
 - Closed models (served by an API) vs. open-weight models (downloadable).
 - Main model families and providers, and the **Hugging Face Hub** as the "GitHub of models and datasets".
 - Cost and speed basics: price per million tokens, and why that matters at business scale.
 
 **Where LLMs create value in business**
+
 - A use-case map: generate, summarize, extract, classify, search, act.
 - First look at responsible use: never paste confidential or personal data into a public tool.
 
@@ -52,6 +58,7 @@ It gives everyone the same vocabulary before any technical detail, connects LLMs
 
 ## Hands-on: [the notebook](notebook.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/01-intro-to-llms/notebook.ipynb)
 Students read, run and change it; no coding from scratch.
+
 1. Tokenize a few customer messages and count tokens. Estimate the cost of processing 100,000 of them.
 2. Turn 2,000 banking customer queries into embeddings with a free model from the Hub, then find the most similar queries to a new one. Visualize the clusters.
 3. Label queries with no training (zero-shot), by comparing each query with the names of the intents, and measure accuracy against the real labels.

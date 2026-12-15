@@ -14,34 +14,41 @@ It closes the course with the organization: what changes when the app meets real
 ## Key topics
 
 **Security threats specific to LLMs**
+
 - Prompt injection: direct (the user) and indirect (hidden in a document, an email or a web page).
 - Data leakage and exfiltration through answers or tools.
 - Tool misuse: an agent doing more than it should.
 - Jailbreaks.
 
 **Controls**
+
 - Least privilege and read-only tools by default.
 - Input and output filtering; detecting injection attempts.
 - Human approval for risky actions; sandboxing.
 - Logging and audit trails.
 
 **Privacy and data governance**
+
 - Personal and confidential data, retention, and vendor data terms.
 - Where data is processed, and why some companies require local models.
 
 **Responsible AI**
+
 - Bias and fairness, transparency to users, explaining decisions.
 - An overview of the regulatory landscape (for example, the EU AI Act and sector rules in finance and health), at the level a manager needs.
 
 **Governance in practice**
+
 - AI use policies, an inventory of models and use cases, risk tiers, approval workflows.
 
 **Making it work in an organization**
+
 - Build vs. buy vs. low code: total cost of ownership.
 - Measuring ROI and adoption; change management.
 - Why projects get canceled: cost, unclear value and weak risk controls (Gartner).
 
 **The low-code landscape** (45-minute demo)
+
 - [Microsoft Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/overview): the same four pieces (instructions, knowledge, tools, orchestration) without code. It needs a Microsoft license, so it is an **instructor demo**.
 - When low code is enough, and when a team needs code.
 
@@ -56,6 +63,7 @@ It closes the course with the organization: what changes when the app meets real
 
 ## Hands-on: [the notebook](notebook.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/12-enterprise-ai-governance/notebook.ipynb)
 Students read, run and change it; no coding from scratch.
+
 1. Run a set of known prompt-injection attempts against a simple assistant and measure how many get through.
 2. Add defenses one at a time (a stricter system prompt, an input check, an output filter) and measure again, including how many normal messages each one blocks.
 3. Red-team the team's own app for 15 minutes and record what broke.

@@ -24,6 +24,7 @@
 | Team organization | | $20/month per user; gives every member PRO benefits | Only if the school wants to remove all limits |
 
 **Two consequences for the course calendar**
+
 1. Students must **create and verify their Hugging Face account in session 1** (ideally before the course starts), or their account will not be 30 days old by the deployment session.
 2. The course needs a small budget for **one hosted LLM provider**. Everything else can run for free.
 

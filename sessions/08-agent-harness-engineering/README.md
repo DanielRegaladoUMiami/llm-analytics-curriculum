@@ -14,10 +14,12 @@ The bare loop from session 7 works in a demo but breaks in real use. The "harnes
 ## Key topics
 
 **Model + harness = system**
+
 - Why the same model can be excellent in one product and poor in another.
 - Recent industry thinking: OpenAI, Anthropic and Martin Fowler's writing on harnesses (readings below).
 
 **The parts of a harness**
+
 - **Instructions**: system prompts and reusable instruction files ("skills").
 - **Context management**: what to keep, summarize or drop as a task grows.
 - **Tool registry**: which tools exist, with their descriptions and permissions.
@@ -32,10 +34,12 @@ The bare loop from session 7 works in a demo but breaks in real use. The "harnes
 - **Evaluation hooks**: checks that run on every output.
 
 **Frameworks as ready-made harnesses**
+
 - [LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) in one diagram: a graph of steps (nodes), paths (edges) and shared state. LangChain v1 is now built on top of it.
 - When a framework helps (state, retries, tracing out of the box) and when it hurts (hidden complexity, harder debugging).
 
 **Reliability mindset**
+
 - Common agent failure modes: loops, the wrong tool, invented arguments, silent partial failures.
 - Reading a trace to find the root cause.
 
@@ -49,6 +53,7 @@ The bare loop from session 7 works in a demo but breaks in real use. The "harnes
 
 ## Hands-on: [the notebook](notebook.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/08-agent-harness-engineering/notebook.ipynb)
 Students read, run and change it; no coding from scratch.
+
 1. Open the session 7 agent next to its LangGraph version. Map each part of the plain-Python loop to the framework.
 2. Add, one at a time: tracing, persistent state, a read-only permission check, a retry on tool errors, and a step budget.
 3. Break it on purpose (a tool that fails, a confusing question) and use the trace to explain what happened.

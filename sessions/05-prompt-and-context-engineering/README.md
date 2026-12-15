@@ -14,6 +14,7 @@ Once the output is structured (session 3) and the team can measure it (session 4
 ## Key topics
 
 **Writing a good prompt**
+
 - The anatomy: role, task, context, constraints, output format, examples.
 - Zero-shot vs. few-shot (adding examples), and how to pick good examples.
 - Step-by-step instructions and asking the model to reason, and when reasoning models make this unnecessary.
@@ -21,10 +22,12 @@ Once the output is structured (session 3) and the team can measure it (session 4
 - Reducing hallucinations: allow "I don't know", require quotes or sources, separate facts from opinions.
 
 **Prompts as business assets**
+
 - Versioning prompts like code, keeping a prompt library, and testing changes (A/B on the dev set, with the method from session 4).
 - Prompt sensitivity: small wording changes, big result changes, and why testing beats intuition.
 
 **Context engineering**
+
 - The context window as a **budget**: instructions, examples, data, memory and tool results all compete for space and cost.
 - Ordering and formatting context (sections, tables, delimiters).
 - Long-context pitfalls: information "lost in the middle" and quality loss as context grows.
@@ -33,6 +36,7 @@ Once the output is structured (session 3) and the team can measure it (session 4
 - Cost tools: shorter prompts and prompt caching.
 
 **Security preview**
+
 - Prompt injection in one example: text in the input that tries to override your instructions (full treatment in session 12).
 
 ## Suggested in-class plan
@@ -45,6 +49,7 @@ Once the output is structured (session 3) and the team can measure it (session 4
 
 ## Hands-on: [the notebook](notebook.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/05-prompt-and-context-engineering/notebook.ipynb)
 A prompt playground first, then the notebook. Students read, run and change it; no coding from scratch.
+
 1. In the [Claude Console Workbench](https://support.claude.com/en/articles/8606378-how-to-use-the-workbench) or the [OpenAI Playground](https://platform.openai.com/playground), iterate a system prompt that labels financial news headlines as positive, negative or neutral. No code.
 2. In the notebook, run three versions (zero-shot, few-shot with 3 examples, few-shot with 15) on a 200-headline dev set, then write a fourth version.
 3. Compare accuracy (with confidence intervals), tokens used and cost. Decide which prompt goes to "production", run it once on a 300-headline test set, and defend it with the numbers.

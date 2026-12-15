@@ -16,6 +16,7 @@ Students should see how the model works before an API hides it. This one session
 **Part 1 · From text to a prediction**
 
 *From words to meaning in context*
+
 - Embeddings recap, and why one vector per word is not enough ("bank" of a river vs. a bank account).
 - Attention as a **weighted lookup**: each word asks a question (query), the other words offer labels (keys) and content (values). Analogy: a search engine inside the sentence.
 - **Self-attention**: every word looks at every other word to update its meaning.
@@ -24,11 +25,13 @@ Students should see how the model works before an API hides it. This one session
 - **Positional information**: how the model knows word order.
 
 *The transformer, as one diagram*
+
 - Attention + feed-forward layer + shortcuts (residual connections) + normalization, stacked many times.
 - What "a 7-billion-parameter model" means and why size matters.
 - GPT end to end: text → tokens → embeddings → transformer blocks → probabilities for the next token → sampling.
 
 *Architecture choices that show up in business decisions*
+
 - Why long context is expensive (attention grows with the length of the text).
 - Encoder models (BERT-style, good for classification and embeddings) vs. decoder models (GPT-style, good for generation).
 - Mixture-of-experts in one slide: big models that only use part of themselves per token.
@@ -36,27 +39,32 @@ Students should see how the model works before an API hides it. This one session
 **Part 2 · From a raw model to an assistant**
 
 *Pretraining: how a model learns language*
+
 - Web-scale text and one objective: make the right next token more likely.
 - Scaling laws in one picture: more data, parameters and compute give better models, at a steep cost.
 - Why almost no company trains a model from scratch: cost, data and talent.
 
 *Post-training*
+
 - Instruction tuning (supervised fine-tuning): teaching the model to follow instructions.
 - Preference alignment (RLHF, DPO), as intuition: teaching the model which answers people prefer.
 - Base model vs. instruct model: same knowledge, different behavior.
 
 *Reasoning models*
+
 - "Thinking before answering": chain of thought and test-time compute.
 - How they are trained (reinforcement learning on problems with checkable answers), at intuition level.
 - The trade-off: better accuracy on hard problems vs. higher cost and latency. When it is worth paying for.
 
 *Fine-tuning for business*
+
 - What it is good for: consistent format or tone, narrow classification, smaller and cheaper models.
 - What it is **not** good for: adding new knowledge (that is what retrieval is for).
 - Full fine-tuning vs. parameter-efficient fine-tuning (LoRA), in one slide.
 - Data needs and privacy risks of training on company data.
 
 **The decision ladder** (used all semester)
+
 - Prompt → add knowledge (retrieval) → add tools → fine-tune → train. Climb only when the step below fails **on a measured test**, which is what session 4 teaches.
 
 ## Suggested in-class plan
@@ -70,6 +78,7 @@ Students should see how the model works before an API hides it. This one session
 
 ## Hands-on: [the notebook](notebook.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/02-how-llms-are-built/notebook.ipynb)
 Students read, run and change it; no coding from scratch.
+
 1. Compute attention by hand on three toy word vectors, then plot GPT-2's real attention weights for a business sentence as a heat map. Change the layer, the head and the sentence.
 2. Ask the same five questions to a small **base** model and its **instruct** version from the Hub. Compare the answers and explain the difference with post-training.
 
@@ -97,12 +106,14 @@ Students read, run and change it; no coding from scratch.
 **Two guided notebooks, not coding from scratch.** The same for everyone.
 
 **1A · A small GPT** ([notebook](homework-1a-small-gpt.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/02-how-llms-are-built/homework-1a-small-gpt.ipynb)). Students run a small GPT built from Raschka's code (chapters 4 and 5) and train it briefly on the sample text, then:
+
 - change two settings (for example, number of layers and training steps) and report what happens to quality and training time;
 - write one paragraph explaining each component of the model **in business language**, as if to a manager.
 
 The book's code runs on a regular laptop; no GPU is needed.
 
 **1B · Prompting vs. fine-tuning on a business task** ([notebook](homework-1b-prompting-vs-fine-tuning.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/02-how-llms-are-built/homework-1b-prompting-vs-fine-tuning.ipynb)):
+
 - classify 200 banking77 queries by prompting a small model;
 - fine-tune a small model (DistilBERT) on 3,000 labeled queries;
 - compare accuracy (with a confidence interval, from session 4), time and estimated cost, and recommend one option in a half-page memo.

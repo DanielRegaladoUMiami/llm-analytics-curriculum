@@ -14,10 +14,12 @@ RAG is context engineering for information that does not fit in the window, or t
 ## Key topics
 
 **Why RAG**
+
 - The model does not know your private, recent or detailed documents.
 - Grounding answers in sources, with citations a manager can check.
 
 **The pipeline, step by step**
+
 - Ingest and parse documents (PDF, Word, web pages), and why tables and scanned PDFs are hard.
 - **Chunking**: splitting documents into passages, with size, overlap and keeping section titles.
 - **Embeddings** (free models from the Hub) and a vector store ([Chroma](https://docs.trychroma.com/docs/overview/getting-started)).
@@ -26,14 +28,17 @@ RAG is context engineering for information that does not fit in the window, or t
 - Generation: "answer only from these passages and cite them".
 
 **Modern variants**
+
 - **Agentic RAG**: retrieval becomes a tool the model calls when needed, with query rewriting.
 - RAG vs. long context vs. fine-tuning: a decision table.
 
 **Evaluating RAG**
+
 - Retrieval quality: did the right passage come back (recall@k)?
 - Answer quality: is the answer supported by the passages (faithfulness), and does it answer the question (relevance)?
 
 **Enterprise reality**
+
 - Common failures: bad chunking, outdated documents, duplicated versions, tables.
 - Document permissions: users must only retrieve what they are allowed to see.
 - Keeping the index fresh.
@@ -48,6 +53,7 @@ RAG is context engineering for information that does not fit in the window, or t
 
 ## Hands-on: [the notebook](notebook.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/06-retrieval-augmented-generation/notebook.ipynb)
 Students read, run and change it; no coding from scratch.
+
 1. Index the 2022 annual reports (10-K) of AMD, American Express and Boeing from FinanceBench.
 2. Ask FinanceBench's 21 questions about them, comparing keyword, semantic and hybrid search. The dataset includes the **evidence passage** for each one, so students can check whether retrieval found it.
 3. Change one setting (chunk size, number of passages, hybrid search on or off) and compare recall@k and answer accuracy.
