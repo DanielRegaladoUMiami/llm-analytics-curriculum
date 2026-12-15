@@ -86,7 +86,7 @@ website:
             href: sessions/04-evaluation-foundations/README.md
           - text: "5 · Prompt and context engineering"
             href: sessions/05-prompt-and-context-engineering/README.md
-          - text: "6 · Retrieval-augmented generation"
+          - text: "6 · Retrieval: your documents (RAG)"
             href: sessions/06-retrieval-augmented-generation/README.md
       - section: "Module 3 · Agent engineering"
         contents:

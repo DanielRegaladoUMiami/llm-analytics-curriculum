@@ -32,7 +32,7 @@
 | 2 | 3 | [LLM APIs, model ecosystem and structured outputs](sessions/03-apis-and-structured-outputs/README.md) | 2 · Working with LLMs | 🟡 | |
 | 2 | 4 | [Evaluation foundations: how to know if it works](sessions/04-evaluation-foundations/README.md) | 2 · Working with LLMs | 🔴 | **M2** baseline + test set + scorecard · HW1 due |
 | 3 | 5 | [Prompt and context engineering](sessions/05-prompt-and-context-engineering/README.md) | 2 · Working with LLMs | 🟡 | |
-| 3 | 6 | [Retrieval-augmented generation](sessions/06-retrieval-augmented-generation/README.md) | 2 · Working with LLMs | 🟢 | **M3** context + RAG |
+| 3 | 6 | [Retrieval: giving the model your documents (RAG)](sessions/06-retrieval-augmented-generation/README.md) | 2 · Working with LLMs | 🟢 | **M3** context + RAG |
 | 4 | 7 | [Tool calling, the agent loop and MCP](sessions/07-tool-calling-agent-loop-mcp/README.md) · [lab](labs/session-07-agent-from-scratch/README.md) | 3 · Agent Engineering | 🔴 | |
 | 4 | 8 | [Agent harness engineering](sessions/08-agent-harness-engineering/README.md) | 3 · Agent Engineering | 🔴 | **M4** agent with tools + harness |
 | 5 | 9 | [Agentic workflows and loop engineering](sessions/09-agentic-workflows-and-loops/README.md) | 3 · Agent Engineering | 🔴 | |

@@ -8,7 +8,7 @@ Many LLM courses designed in 2023 and 2024 follow a similar outline: an introduc
 
 Across the courses reviewed in [benchmarks](benchmarks.md) (Stanford CME 295, CS224N, CS329T, CS329Z, Berkeley Agentic AI, NYU Stern) three shifts stand out:
 
-1. **RAG is now one part of context engineering**, not the center of the course. CME 295 covers RAG, tool calling, MCP and harnesses in a single agents lecture.
+1. **RAG is no longer the center of an LLM course.** It is taught as one way to fill the model's context with company documents. CME 295 covers RAG, tool calling, MCP and harnesses in a single agents lecture; this curriculum gives it one session of twelve.
 2. **Students build things by hand before using a framework.** CS329Z builds RAG, tool use and the agent loop from scratch before teaching DSPy and LangGraph.
 3. **Evaluation is a recurring habit, not a single lecture.** CS329Z gives it three to four lectures, and CS329T is built around it.
 

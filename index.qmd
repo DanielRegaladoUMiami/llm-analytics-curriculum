@@ -44,7 +44,7 @@ Turn model output into data, and measure it.
 3. [APIs and structured outputs](sessions/03-apis-and-structured-outputs/README.md)
 4. [Evaluation foundations](sessions/04-evaluation-foundations/README.md)
 5. [Prompt and context engineering](sessions/05-prompt-and-context-engineering/README.md)
-6. [Retrieval-augmented generation](sessions/06-retrieval-augmented-generation/README.md)
+6. [Retrieval: your documents (RAG)](sessions/06-retrieval-augmented-generation/README.md)
 
 [Milestones M2: baseline and test set. M3: retrieval over the team's documents.]{.path-milestones}
 :::

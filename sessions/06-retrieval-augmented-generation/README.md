@@ -1,4 +1,4 @@
-# Session 6 · Retrieval-augmented generation (RAG)
+# Session 6 · Retrieval: giving the model your documents (RAG)
 
 *Module 2 · Working with LLMs: engineer and measure the inputs and outputs* · 2 hours
 
