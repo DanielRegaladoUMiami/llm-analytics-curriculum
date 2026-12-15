@@ -3,6 +3,8 @@
 project:
   type: website
   render:   # Quarto skips README files unless each one is listed by name
+    - index.qmd
+    - notebooks.qmd
     - README.md
     - "docs/*.md"
     - sessions/01-intro-to-llms/README.md
@@ -44,11 +46,15 @@ website:
   navbar:
     background: primary
     left:
-      - text: Overview
+      - text: Home
+        href: index.qmd
+      - text: Schedule
         href: README.md
+      - text: Notebooks
+        href: notebooks.qmd
       - text: Why this order
         href: docs/design-decisions.md
-      - text: Running project
+      - text: Project
         href: docs/project.md
     right:
       - icon: github
@@ -60,8 +66,12 @@ website:
   sidebar:
     style: docked
     contents:
-      - text: Overview
+      - text: Home
+        href: index.qmd
+      - text: Schedule
         href: README.md
+      - text: Notebooks
+        href: notebooks.qmd
       - section: "Module 1 · Foundations"
         contents:
           - text: "1 · Introduction to LLMs"

@@ -1,0 +1,26 @@
+---
+title: "Notebooks"
+---
+
+Every hands-on session has a notebook. Students read it, run it and change it; nobody codes from scratch. Each one opens in Google Colab with one click, or runs on a laptop.
+
+**What they need:** the notebooks marked *free* run with no key at all. The others call a language model: either a free local model with [Ollama](https://ollama.com), or the course's hosted provider with an API key kept in Colab's *Secrets*, never in the notebook.
+
+| Session | Notebook | What students do | Needs |
+|---|---|---|---|
+| 1 | [Tokens, embeddings and meaning](sessions/01-intro-to-llms/notebook.ipynb) | Estimate the cost of 100,000 messages, search by meaning, sort messages with no training | Free |
+| 2 | [Inside the model](sessions/02-how-llms-are-built/notebook.ipynb) | See attention in GPT-2, compare a raw model with an assistant | Free |
+| 2 | [Homework 1A: train a small GPT](sessions/02-how-llms-are-built/homework-1a-small-gpt.ipynb) | Train a small GPT, change it, explain it to a manager | Free |
+| 2 | [Homework 1B: prompting vs. fine-tuning](sessions/02-how-llms-are-built/homework-1b-prompting-vs-fine-tuning.ipynb) | Compare both on 77 banking intents, then write a memo | Ollama or key |
+| 3 | [From text to a table](sessions/03-apis-and-structured-outputs/notebook.ipynb) | Turn 200 support messages into a clean table | Ollama or key |
+| 4 | [Evaluation foundations](sessions/04-evaluation-foundations/notebook.ipynb) | Compare two models with confidence intervals and fill a scorecard | Ollama or key |
+| 5 | [Which prompt goes to production?](sessions/05-prompt-and-context-engineering/notebook.ipynb) | Test zero-shot and few-shot prompts on a dev set | Ollama or key |
+| 6 | [RAG over annual reports](sessions/06-retrieval-augmented-generation/notebook.ipynb) | Search three 10-K reports and answer with citations | Ollama or key |
+| 7 | [An agent from scratch, then MCP](labs/session-07-agent-from-scratch/lab.ipynb) | Read a 60-line agent, run it, measure its tool choices | Free offline; Ollama or key for a real model |
+| 8 | [Agent harness with LangGraph](sessions/08-agent-harness-engineering/notebook.ipynb) | Add tracing, memory, permissions, retries and a budget | Ollama or key |
+| 9 | [Workflow, agent or loop?](sessions/09-agentic-workflows-and-loops/notebook.ipynb) | Build one job three ways and compare cost and quality | Ollama or key |
+| 10 | [App template](sessions/10-building-and-deploying-ai-apps/app/README.md) | Put the team's assistant in a web app and publish it | Ollama or key |
+| 11 | [Judges, people and regressions](sessions/11-evaluation-in-production/notebook.ipynb) | Check an LLM judge against human labels, test a prompt change | Ollama or key |
+| 12 | [Prompt injection and defenses](sessions/12-enterprise-ai-governance/notebook.ipynb) | Attack an assistant, add defenses, measure what leaks | Ollama or key |
+
+Each notebook page has an **Open in Colab** link at the top.

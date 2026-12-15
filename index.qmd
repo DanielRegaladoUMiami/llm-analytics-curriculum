@@ -1,0 +1,107 @@
+---
+pagetitle: "LLMs for Business Analytics"
+page-layout: full
+toc: false
+sidebar: false
+---
+
+::: {.hero}
+# Large Language Models for Business Analytics
+
+[A suggested 12-session course for business analytics students: how large language models work, how to build with them, and how to tell whether what you built works.]{.lead}
+
+Two sessions of 2 hours per week for 6 weeks, then final presentations. Every hands-on session has a notebook students read, run and change, using free tools first. It is a proposal, not an official syllabus.
+
+[See the schedule](README.md){.btn .btn-primary} [Why this order](docs/design-decisions.md#why-this-order){.btn .btn-outline-primary} [Browse the notebooks](notebooks.qmd){.btn .btn-outline-primary}
+:::
+
+## The course, week by week
+
+Four modules, in this order: each one uses what the one before it built. Teams apply every session to their own project, and hand in one milestone a week.
+
+:::: {.course-path}
+
+::: {.path-stop}
+[Week 1]{.path-when}
+
+### Foundations
+
+Understand the model.
+
+1. [Introduction to LLMs](sessions/01-intro-to-llms/README.md)
+2. [How LLMs are built](sessions/02-how-llms-are-built/README.md)
+
+[Milestone M1: project proposal and dataset. Homework 1 starts.]{.path-milestones}
+:::
+
+::: {.path-stop}
+[Weeks 2 and 3]{.path-when}
+
+### Working with LLMs
+
+Turn model output into data, and measure it.
+
+3. [APIs and structured outputs](sessions/03-apis-and-structured-outputs/README.md)
+4. [Evaluation foundations](sessions/04-evaluation-foundations/README.md)
+5. [Prompt and context engineering](sessions/05-prompt-and-context-engineering/README.md)
+6. [Retrieval-augmented generation](sessions/06-retrieval-augmented-generation/README.md)
+
+[Milestones M2: baseline and test set. M3: retrieval over the team's documents.]{.path-milestones}
+:::
+
+::: {.path-stop}
+[Weeks 4 and 5]{.path-when}
+
+### Agent engineering
+
+Give the model tools, and make it reliable.
+
+7. [Tool calling, the agent loop and MCP](sessions/07-tool-calling-agent-loop-mcp/README.md)
+8. [Agent harness engineering](sessions/08-agent-harness-engineering/README.md)
+9. [Workflows and loops](sessions/09-agentic-workflows-and-loops/README.md)
+
+[Milestone M4: an agent with tools and a harness.]{.path-milestones}
+:::
+
+::: {.path-stop}
+[Weeks 5 to 7]{.path-when}
+
+### Application engineering
+
+Ship it, evaluate it, govern it.
+
+10. [Building and deploying apps](sessions/10-building-and-deploying-ai-apps/README.md)
+11. [Evaluating apps and agents](sessions/11-evaluation-in-production/README.md)
+12. [Enterprise AI and governance](sessions/12-enterprise-ai-governance/README.md)
+13. [Final presentations](sessions/13-final-presentations/README.md)
+
+[Milestones M5: a deployed app. M6: evaluation report and governance note.]{.path-milestones}
+:::
+
+::::
+
+## Where to start
+
+:::: {.start-list}
+
+::: {.start-item}
+**Reviewing the design?**
+Read the [design decisions](docs/design-decisions.md), then the [industry evidence](docs/evidence.md) behind each session.
+:::
+
+::: {.start-item}
+**Preparing a class?**
+Open its session page. Every page follows the same order: what students will be able to do, why the session comes here, key topics, an in-class plan, the hands-on notebook, data, readings and the project checkpoint.
+:::
+
+::: {.start-item}
+**Planning the budget?**
+[Hugging Face and data](docs/hugging-face-and-data.md) explains what is free and what is not, and lists the dataset used in each session.
+:::
+
+::: {.start-item}
+**Want to try it?**
+Open any [notebook](notebooks.qmd) in Colab. The [session 7 lab](labs/session-07-agent-from-scratch/README.md) even runs offline, with no API key.
+:::
+
+::::
