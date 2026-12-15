@@ -811,109 +811,109 @@
   {
     "objectID": "sessions/06-retrieval-augmented-generation/README.html",
     "href": "sessions/06-retrieval-augmented-generation/README.html",
-    "title": "Session 6 · Retrieval-augmented generation (RAG)",
+    "title": "Session 6 · Retrieval: giving the model your documents (RAG)",
     "section": "",
     "text": "Module 2 · Working with LLMs: engineer and measure the inputs and outputs · 2 hours\n← Session 5 · Overview · Session 7 →\n\n\nBy the end of this session, students can build a question-answering assistant over company documents, make it cite its sources, measure whether it retrieves the right passages, and decide when RAG is the right tool.\n\n\n\nRAG is context engineering for information that does not fit in the window, or that changes. It is still in every 2026 syllabus, but as one part of context and agents, not the center of the course (CME 295 L7, CS224N, CS329Z L3).\n\n\n\nWhy RAG\n\nThe model does not know your private, recent or detailed documents.\nGrounding answers in sources, with citations a manager can check.\n\nThe pipeline, step by step\n\nIngest and parse documents (PDF, Word, web pages), and why tables and scanned PDFs are hard.\nChunking: splitting documents into passages, with size, overlap and keeping section titles.\nEmbeddings (free models from the Hub) and a vector store (Chroma).\nRetrieval: keyword search vs. semantic search vs. hybrid search, plus reranking.\nMetadata filters: company, year, department, access rights.\nGeneration: “answer only from these passages and cite them”.\n\nModern variants\n\nAgentic RAG: retrieval becomes a tool the model calls when needed, with query rewriting.\nRAG vs. long context vs. fine-tuning: a decision table.\n\nEvaluating RAG\n\nRetrieval quality: did the right passage come back (recall@k)?\nAnswer quality: is the answer supported by the passages (faithfulness), and does it answer the question (relevance)?\n\nEnterprise reality\n\nCommon failures: bad chunking, outdated documents, duplicated versions, tables.\nDocument permissions: users must only retrieve what they are allowed to see.\nKeeping the index fresh.\n\n\n\n\n\n\n\nTime\nActivity\n\n\n\n\n0:00 to 0:50\nConcepts: pipeline and variants\n\n\n0:50 to 1:05\nConcepts: evaluation and enterprise reality\n\n\n1:05 to 1:50\nHands-on (below)\n\n\n1:50 to 2:00\nProject checkpoint briefing\n\n\n\n\n\n\nStudents read, run and change it; no coding from scratch.\n\nIndex the 2022 annual reports (10-K) of AMD, American Express and Boeing from FinanceBench.\nAsk FinanceBench’s 21 questions about them, comparing keyword, semantic and hybrid search. The dataset includes the evidence passage for each one, so students can check whether retrieval found it.\nChange one setting (chunk size, number of passages, hybrid search on or off) and compare recall@k and answer accuracy.\n\n\n\n\n\n\n\nDataset\nWhy it fits\nLicense\n\n\n\n\nPatronusAI/financebench\n150 questions about public companies’ SEC filings, each with the correct answer and the evidence passage. The PDFs are in the FinanceBench GitHub repository\nCC BY-NC 4.0 (fine for teaching, not for commercial use)\n\n\n\n\n\n\n\nStanford CS329T syllabus: public slides on building and evaluating RAG.\nStanford CS329Z, lecture 3 (RAG and agentic RAG).\nHF Agents Course, unit 3 (agentic RAG).\nChroma: getting started.\n\n\n\n\n\nDataCamp: Retrieval Augmented Generation (RAG) with LangChain (3 h).\n\n\n\n\nM3 is due at the end of this week: context engineering and RAG over the team’s own documents, reporting recall@k on their test set. See the project guide.\n\n← Session 5 · Overview · Session 7 →",
     "crumbs": [
       "Home",
       "Module 2 · Working with LLMs",
-      "6 · Retrieval-augmented generation"
+      "6 · Retrieval: your documents (RAG)"
     ]
   },
   {
     "objectID": "sessions/06-retrieval-augmented-generation/README.html#why-this-session-comes-here",
     "href": "sessions/06-retrieval-augmented-generation/README.html#why-this-session-comes-here",
-    "title": "Session 6 · Retrieval-augmented generation (RAG)",
+    "title": "Session 6 · Retrieval: giving the model your documents (RAG)",
     "section": "",
     "text": "RAG is context engineering for information that does not fit in the window, or that changes. It is still in every 2026 syllabus, but as one part of context and agents, not the center of the course (CME 295 L7, CS224N, CS329Z L3).",
     "crumbs": [
       "Home",
       "Module 2 · Working with LLMs",
-      "6 · Retrieval-augmented generation"
+      "6 · Retrieval: your documents (RAG)"
     ]
   },
   {
     "objectID": "sessions/06-retrieval-augmented-generation/README.html#key-topics",
     "href": "sessions/06-retrieval-augmented-generation/README.html#key-topics",
-    "title": "Session 6 · Retrieval-augmented generation (RAG)",
+    "title": "Session 6 · Retrieval: giving the model your documents (RAG)",
     "section": "",
     "text": "Why RAG\n\nThe model does not know your private, recent or detailed documents.\nGrounding answers in sources, with citations a manager can check.\n\nThe pipeline, step by step\n\nIngest and parse documents (PDF, Word, web pages), and why tables and scanned PDFs are hard.\nChunking: splitting documents into passages, with size, overlap and keeping section titles.\nEmbeddings (free models from the Hub) and a vector store (Chroma).\nRetrieval: keyword search vs. semantic search vs. hybrid search, plus reranking.\nMetadata filters: company, year, department, access rights.\nGeneration: “answer only from these passages and cite them”.\n\nModern variants\n\nAgentic RAG: retrieval becomes a tool the model calls when needed, with query rewriting.\nRAG vs. long context vs. fine-tuning: a decision table.\n\nEvaluating RAG\n\nRetrieval quality: did the right passage come back (recall@k)?\nAnswer quality: is the answer supported by the passages (faithfulness), and does it answer the question (relevance)?\n\nEnterprise reality\n\nCommon failures: bad chunking, outdated documents, duplicated versions, tables.\nDocument permissions: users must only retrieve what they are allowed to see.\nKeeping the index fresh.",
     "crumbs": [
       "Home",
       "Module 2 · Working with LLMs",
-      "6 · Retrieval-augmented generation"
+      "6 · Retrieval: your documents (RAG)"
     ]
   },
   {
     "objectID": "sessions/06-retrieval-augmented-generation/README.html#suggested-in-class-plan",
     "href": "sessions/06-retrieval-augmented-generation/README.html#suggested-in-class-plan",
-    "title": "Session 6 · Retrieval-augmented generation (RAG)",
+    "title": "Session 6 · Retrieval: giving the model your documents (RAG)",
     "section": "",
     "text": "Time\nActivity\n\n\n\n\n0:00 to 0:50\nConcepts: pipeline and variants\n\n\n0:50 to 1:05\nConcepts: evaluation and enterprise reality\n\n\n1:05 to 1:50\nHands-on (below)\n\n\n1:50 to 2:00\nProject checkpoint briefing",
     "crumbs": [
       "Home",
       "Module 2 · Working with LLMs",
-      "6 · Retrieval-augmented generation"
+      "6 · Retrieval: your documents (RAG)"
     ]
   },
   {
     "objectID": "sessions/06-retrieval-augmented-generation/README.html#hands-on-the-notebook-open-in-colab",
     "href": "sessions/06-retrieval-augmented-generation/README.html#hands-on-the-notebook-open-in-colab",
-    "title": "Session 6 · Retrieval-augmented generation (RAG)",
+    "title": "Session 6 · Retrieval: giving the model your documents (RAG)",
     "section": "",
     "text": "Students read, run and change it; no coding from scratch.\n\nIndex the 2022 annual reports (10-K) of AMD, American Express and Boeing from FinanceBench.\nAsk FinanceBench’s 21 questions about them, comparing keyword, semantic and hybrid search. The dataset includes the evidence passage for each one, so students can check whether retrieval found it.\nChange one setting (chunk size, number of passages, hybrid search on or off) and compare recall@k and answer accuracy.",
     "crumbs": [
       "Home",
       "Module 2 · Working with LLMs",
-      "6 · Retrieval-augmented generation"
+      "6 · Retrieval: your documents (RAG)"
     ]
   },
   {
     "objectID": "sessions/06-retrieval-augmented-generation/README.html#data",
     "href": "sessions/06-retrieval-augmented-generation/README.html#data",
-    "title": "Session 6 · Retrieval-augmented generation (RAG)",
+    "title": "Session 6 · Retrieval: giving the model your documents (RAG)",
     "section": "",
     "text": "Dataset\nWhy it fits\nLicense\n\n\n\n\nPatronusAI/financebench\n150 questions about public companies’ SEC filings, each with the correct answer and the evidence passage. The PDFs are in the FinanceBench GitHub repository\nCC BY-NC 4.0 (fine for teaching, not for commercial use)",
     "crumbs": [
       "Home",
       "Module 2 · Working with LLMs",
-      "6 · Retrieval-augmented generation"
+      "6 · Retrieval: your documents (RAG)"
     ]
   },
   {
     "objectID": "sessions/06-retrieval-augmented-generation/README.html#readings-and-resources",
     "href": "sessions/06-retrieval-augmented-generation/README.html#readings-and-resources",
-    "title": "Session 6 · Retrieval-augmented generation (RAG)",
+    "title": "Session 6 · Retrieval: giving the model your documents (RAG)",
     "section": "",
     "text": "Stanford CS329T syllabus: public slides on building and evaluating RAG.\nStanford CS329Z, lecture 3 (RAG and agentic RAG).\nHF Agents Course, unit 3 (agentic RAG).\nChroma: getting started.",
     "crumbs": [
       "Home",
       "Module 2 · Working with LLMs",
-      "6 · Retrieval-augmented generation"
+      "6 · Retrieval: your documents (RAG)"
     ]
   },
   {
     "objectID": "sessions/06-retrieval-augmented-generation/README.html#suggested-pre-work",
     "href": "sessions/06-retrieval-augmented-generation/README.html#suggested-pre-work",
-    "title": "Session 6 · Retrieval-augmented generation (RAG)",
+    "title": "Session 6 · Retrieval: giving the model your documents (RAG)",
     "section": "",
     "text": "DataCamp: Retrieval Augmented Generation (RAG) with LangChain (3 h).",
     "crumbs": [
       "Home",
       "Module 2 · Working with LLMs",
-      "6 · Retrieval-augmented generation"
+      "6 · Retrieval: your documents (RAG)"
     ]
   },
   {
     "objectID": "sessions/06-retrieval-augmented-generation/README.html#suggested-project-checkpoint",
     "href": "sessions/06-retrieval-augmented-generation/README.html#suggested-project-checkpoint",
-    "title": "Session 6 · Retrieval-augmented generation (RAG)",
+    "title": "Session 6 · Retrieval: giving the model your documents (RAG)",
     "section": "",
     "text": "M3 is due at the end of this week: context engineering and RAG over the team’s own documents, reporting recall@k on their test set. See the project guide.\n\n← Session 5 · Overview · Session 7 →",
     "crumbs": [
       "Home",
       "Module 2 · Working with LLMs",
-      "6 · Retrieval-augmented generation"
+      "6 · Retrieval: your documents (RAG)"
     ]
   },
   {
@@ -1221,7 +1221,7 @@
     "href": "docs/design-decisions.html#what-the-2026-benchmarks-show",
     "title": "Design decisions",
     "section": "What the 2026 benchmarks show",
-    "text": "What the 2026 benchmarks show\nAcross the courses reviewed in benchmarks (Stanford CME 295, CS224N, CS329T, CS329Z, Berkeley Agentic AI, NYU Stern) three shifts stand out:\n\nRAG is now one part of context engineering, not the center of the course. CME 295 covers RAG, tool calling, MCP and harnesses in a single agents lecture.\nStudents build things by hand before using a framework. CS329Z builds RAG, tool use and the agent loop from scratch before teaching DSPy and LangGraph.\nEvaluation is a recurring habit, not a single lecture. CS329Z gives it three to four lectures, and CS329T is built around it.",
+    "text": "What the 2026 benchmarks show\nAcross the courses reviewed in benchmarks (Stanford CME 295, CS224N, CS329T, CS329Z, Berkeley Agentic AI, NYU Stern) three shifts stand out:\n\nRAG is no longer the center of an LLM course. It is taught as one way to fill the model’s context with company documents. CME 295 covers RAG, tool calling, MCP and harnesses in a single agents lecture; this curriculum gives it one session of twelve.\nStudents build things by hand before using a framework. CS329Z builds RAG, tool use and the agent loop from scratch before teaching DSPy and LangGraph.\nEvaluation is a recurring habit, not a single lecture. CS329Z gives it three to four lectures, and CS329T is built around it.",
     "crumbs": [
       "Home",
       "Design and evidence",
@@ -1281,7 +1281,7 @@
     "href": "README.html",
     "title": "Large Language Models for Business Analytics",
     "section": "",
-    "text": "What this is. A suggested design for a hypothetical graduate course on large language models for business analytics students. It is a proposal, not an official syllabus. It includes a session-by-session plan with linked material, the industry evidence behind each choice, a running project, a notebook for every hands-on session and a runnable agent lab.\nRead it as a website: danielregaladoumiami.github.io/llm-analytics-curriculum, rebuilt automatically from this repository.\n\n\n\n\n\n\nFormat: 12 sessions of 2 hours (2 per week for 6 weeks), plus final presentations.\nAudience: business analytics master’s students, not computer science or engineering. They know Python, statistics and introductory machine learning.\nApproach: understand the model, engineer the system, evaluate the solution. Each team applies every session to its own project, using notebooks they read, run and change.\nCost: free tools first (Hugging Face free tier, Colab, Ollama) plus one hosted LLM provider. See what is free.\n\n\n\n\n\nIf you are reviewing the design: read design decisions, then evidence.\nIf you are preparing a session: open its page, starting with session 1. Each one lists learning objectives, key topics, a suggested in-class plan, the hands-on notebook, data, resources, and the suggested homework or project checkpoint. What is free is explained once, in Hugging Face and data. Every link has been checked.\nIf you are budgeting the course: read Hugging Face and data.\nIf you want to see what a lab feels like: open any session’s notebook in Colab, or run the session 7 lab, which works offline in mock mode.\n\n\n\n\nPrep effort: 🟢 reuse common material · 🟡 update · 🔴 new preparation\n\n\n\nWeek\n#\nSession\nModule\nPrep\nSuggested project checkpoint\n\n\n\n\n1\n1\nIntroduction to LLMs and the ecosystem\n1 · Foundations\n🟢\n\n\n\n1\n2\nHow LLMs are built: the transformer, training and reasoning\n1 · Foundations\n🟡\nM1 proposal + dataset on HF Hub · HW1 released\n\n\n2\n3\nLLM APIs, model ecosystem and structured outputs\n2 · Working with LLMs\n🟡\n\n\n\n2\n4\nEvaluation foundations: how to know if it works\n2 · Working with LLMs\n🔴\nM2 baseline + test set + scorecard · HW1 due\n\n\n3\n5\nPrompt and context engineering\n2 · Working with LLMs\n🟡\n\n\n\n3\n6\nRetrieval-augmented generation\n2 · Working with LLMs\n🟢\nM3 context + RAG\n\n\n4\n7\nTool calling, the agent loop and MCP · lab\n3 · Agent Engineering\n🔴\n\n\n\n4\n8\nAgent harness engineering\n3 · Agent Engineering\n🔴\nM4 agent with tools + harness\n\n\n5\n9\nAgentic workflows and loop engineering\n3 · Agent Engineering\n🔴\n\n\n\n5\n10\nBuilding and deploying AI applications\n4 · Application Engineering\n🟡\nM5 workflow + deployed app\n\n\n6\n11\nEvaluating LLM apps and agents: judges, observability and reliability\n4 · Application Engineering\n🟡\n\n\n\n6\n12\nEnterprise AI: governance, security and low code\n4 · Application Engineering\n🟡\nM6 evaluation report + governance note\n\n\n7\n13\nFinal project presentations\n\n\nFinal\n\n\n\n\n\n\nThe order follows one rule: each session uses what the one before it built, and nothing is changed before it can be measured.\n\n\n\n\n\n\n\n\nSessions\nStep\nWhy here\n\n\n\n\n1 and 2\nUnderstand the model\nOne intuition-first foundations block. Business students need a mental model of how an LLM is built, not the math, and only about 1 in 10 teams ever post-trains a model, so the theory fits in two sessions instead of three.\n\n\n3 and 4\nMake the model produce data, then measure it\nStructured outputs turn text into a table. Evaluation comes right after, in week 2, so that every change from week 3 on is tested with numbers instead of impressions.\n\n\n5 to 9\nAdd one capability at a time\nContext, then retrieval, then tools, then the harness, then workflows. Each one is compared against the baseline on the same test set.\n\n\n10 and 11\nShip, then evaluate the whole system\nLLM judges, agent trajectories and monitoring only make sense once there is a deployed app.\n\n\n12\nClose with the organization\nSecurity, governance and build vs. buy, once students know what can go wrong.\n\n\n\nThe project milestones follow the same order: M2 (end of week 2) is the baseline, test set and scorecard that every later milestone reuses. The full reasoning, with the benchmarks and the industry data behind it, is in design decisions.\n\n\n\n.\n├── README.md                     ← you are here\n├── _quarto.yml                   the website version of this repository (Quarto)\n├── docs/\n│   ├── design-decisions.md       why this order and these topics\n│   ├── hugging-face-and-data.md  what is free, and the dataset used in each session\n│   ├── evidence.md               industry data and a worth-it rating per session\n│   ├── project.md                running project and weekly milestones\n│   ├── tool-stack.md             one tool per job\n│   ├── grading.md                suggested assessment\n│   ├── logistics.md              checklist before the semester\n│   └── benchmarks.md             comparable courses (Stanford, Berkeley, NYU Stern, HF...)\n├── sessions/\n│   ├── 01-intro-to-llms/ … 13-final-presentations/\n│   │   ├── README.md             topics, hands-on, sources, pre-work, milestone\n│   │   └── notebook.ipynb        the hands-on notebook (session 2 also has homework 1A and 1B; session 10 has an app template)\n├── labs/\n│   └── session-07-agent-from-scratch/   the session 7 lab (agent + MCP, offline mock mode)\n└── project/\n    ├── proposal-template.md\n    └── milestone-template.md\n\nLinks checked December 2026. Free tiers, versions and prices change quickly, so re-check tool-stack and logistics before the semester.\n\n\n\nThis repository uses two licenses:\n\nCourse content (this README and the sessions/, docs/ and project/ folders) is licensed under CC BY 4.0. See LICENSE. You may reuse and adapt it, including commercially, as long as you give credit and link back to this repository.\nCode and everything else in the labs/ folder is licensed under the MIT License. See labs/LICENSE. You may use it in any project, as long as you keep the copyright notice.",
+    "text": "What this is. A suggested design for a hypothetical graduate course on large language models for business analytics students. It is a proposal, not an official syllabus. It includes a session-by-session plan with linked material, the industry evidence behind each choice, a running project, a notebook for every hands-on session and a runnable agent lab.\nRead it as a website: danielregaladoumiami.github.io/llm-analytics-curriculum, rebuilt automatically from this repository.\n\n\n\n\n\n\nFormat: 12 sessions of 2 hours (2 per week for 6 weeks), plus final presentations.\nAudience: business analytics master’s students, not computer science or engineering. They know Python, statistics and introductory machine learning.\nApproach: understand the model, engineer the system, evaluate the solution. Each team applies every session to its own project, using notebooks they read, run and change.\nCost: free tools first (Hugging Face free tier, Colab, Ollama) plus one hosted LLM provider. See what is free.\n\n\n\n\n\nIf you are reviewing the design: read design decisions, then evidence.\nIf you are preparing a session: open its page, starting with session 1. Each one lists learning objectives, key topics, a suggested in-class plan, the hands-on notebook, data, resources, and the suggested homework or project checkpoint. What is free is explained once, in Hugging Face and data. Every link has been checked.\nIf you are budgeting the course: read Hugging Face and data.\nIf you want to see what a lab feels like: open any session’s notebook in Colab, or run the session 7 lab, which works offline in mock mode.\n\n\n\n\nPrep effort: 🟢 reuse common material · 🟡 update · 🔴 new preparation\n\n\n\nWeek\n#\nSession\nModule\nPrep\nSuggested project checkpoint\n\n\n\n\n1\n1\nIntroduction to LLMs and the ecosystem\n1 · Foundations\n🟢\n\n\n\n1\n2\nHow LLMs are built: the transformer, training and reasoning\n1 · Foundations\n🟡\nM1 proposal + dataset on HF Hub · HW1 released\n\n\n2\n3\nLLM APIs, model ecosystem and structured outputs\n2 · Working with LLMs\n🟡\n\n\n\n2\n4\nEvaluation foundations: how to know if it works\n2 · Working with LLMs\n🔴\nM2 baseline + test set + scorecard · HW1 due\n\n\n3\n5\nPrompt and context engineering\n2 · Working with LLMs\n🟡\n\n\n\n3\n6\nRetrieval: giving the model your documents (RAG)\n2 · Working with LLMs\n🟢\nM3 context + RAG\n\n\n4\n7\nTool calling, the agent loop and MCP · lab\n3 · Agent Engineering\n🔴\n\n\n\n4\n8\nAgent harness engineering\n3 · Agent Engineering\n🔴\nM4 agent with tools + harness\n\n\n5\n9\nAgentic workflows and loop engineering\n3 · Agent Engineering\n🔴\n\n\n\n5\n10\nBuilding and deploying AI applications\n4 · Application Engineering\n🟡\nM5 workflow + deployed app\n\n\n6\n11\nEvaluating LLM apps and agents: judges, observability and reliability\n4 · Application Engineering\n🟡\n\n\n\n6\n12\nEnterprise AI: governance, security and low code\n4 · Application Engineering\n🟡\nM6 evaluation report + governance note\n\n\n7\n13\nFinal project presentations\n\n\nFinal\n\n\n\n\n\n\nThe order follows one rule: each session uses what the one before it built, and nothing is changed before it can be measured.\n\n\n\n\n\n\n\n\nSessions\nStep\nWhy here\n\n\n\n\n1 and 2\nUnderstand the model\nOne intuition-first foundations block. Business students need a mental model of how an LLM is built, not the math, and only about 1 in 10 teams ever post-trains a model, so the theory fits in two sessions instead of three.\n\n\n3 and 4\nMake the model produce data, then measure it\nStructured outputs turn text into a table. Evaluation comes right after, in week 2, so that every change from week 3 on is tested with numbers instead of impressions.\n\n\n5 to 9\nAdd one capability at a time\nContext, then retrieval, then tools, then the harness, then workflows. Each one is compared against the baseline on the same test set.\n\n\n10 and 11\nShip, then evaluate the whole system\nLLM judges, agent trajectories and monitoring only make sense once there is a deployed app.\n\n\n12\nClose with the organization\nSecurity, governance and build vs. buy, once students know what can go wrong.\n\n\n\nThe project milestones follow the same order: M2 (end of week 2) is the baseline, test set and scorecard that every later milestone reuses. The full reasoning, with the benchmarks and the industry data behind it, is in design decisions.\n\n\n\n.\n├── README.md                     ← you are here\n├── _quarto.yml                   the website version of this repository (Quarto)\n├── docs/\n│   ├── design-decisions.md       why this order and these topics\n│   ├── hugging-face-and-data.md  what is free, and the dataset used in each session\n│   ├── evidence.md               industry data and a worth-it rating per session\n│   ├── project.md                running project and weekly milestones\n│   ├── tool-stack.md             one tool per job\n│   ├── grading.md                suggested assessment\n│   ├── logistics.md              checklist before the semester\n│   └── benchmarks.md             comparable courses (Stanford, Berkeley, NYU Stern, HF...)\n├── sessions/\n│   ├── 01-intro-to-llms/ … 13-final-presentations/\n│   │   ├── README.md             topics, hands-on, sources, pre-work, milestone\n│   │   └── notebook.ipynb        the hands-on notebook (session 2 also has homework 1A and 1B; session 10 has an app template)\n├── labs/\n│   └── session-07-agent-from-scratch/   the session 7 lab (agent + MCP, offline mock mode)\n└── project/\n    ├── proposal-template.md\n    └── milestone-template.md\n\nLinks checked December 2026. Free tiers, versions and prices change quickly, so re-check tool-stack and logistics before the semester.\n\n\n\nThis repository uses two licenses:\n\nCourse content (this README and the sessions/, docs/ and project/ folders) is licensed under CC BY 4.0. See LICENSE. You may reuse and adapt it, including commercially, as long as you give credit and link back to this repository.\nCode and everything else in the labs/ folder is licensed under the MIT License. See labs/LICENSE. You may use it in any project, as long as you keep the copyright notice.",
     "crumbs": [
       "Home",
       "Schedule"
@@ -1314,7 +1314,7 @@
     "href": "README.html#schedule",
     "title": "Large Language Models for Business Analytics",
     "section": "",
-    "text": "Prep effort: 🟢 reuse common material · 🟡 update · 🔴 new preparation\n\n\n\nWeek\n#\nSession\nModule\nPrep\nSuggested project checkpoint\n\n\n\n\n1\n1\nIntroduction to LLMs and the ecosystem\n1 · Foundations\n🟢\n\n\n\n1\n2\nHow LLMs are built: the transformer, training and reasoning\n1 · Foundations\n🟡\nM1 proposal + dataset on HF Hub · HW1 released\n\n\n2\n3\nLLM APIs, model ecosystem and structured outputs\n2 · Working with LLMs\n🟡\n\n\n\n2\n4\nEvaluation foundations: how to know if it works\n2 · Working with LLMs\n🔴\nM2 baseline + test set + scorecard · HW1 due\n\n\n3\n5\nPrompt and context engineering\n2 · Working with LLMs\n🟡\n\n\n\n3\n6\nRetrieval-augmented generation\n2 · Working with LLMs\n🟢\nM3 context + RAG\n\n\n4\n7\nTool calling, the agent loop and MCP · lab\n3 · Agent Engineering\n🔴\n\n\n\n4\n8\nAgent harness engineering\n3 · Agent Engineering\n🔴\nM4 agent with tools + harness\n\n\n5\n9\nAgentic workflows and loop engineering\n3 · Agent Engineering\n🔴\n\n\n\n5\n10\nBuilding and deploying AI applications\n4 · Application Engineering\n🟡\nM5 workflow + deployed app\n\n\n6\n11\nEvaluating LLM apps and agents: judges, observability and reliability\n4 · Application Engineering\n🟡\n\n\n\n6\n12\nEnterprise AI: governance, security and low code\n4 · Application Engineering\n🟡\nM6 evaluation report + governance note\n\n\n7\n13\nFinal project presentations\n\n\nFinal",
+    "text": "Prep effort: 🟢 reuse common material · 🟡 update · 🔴 new preparation\n\n\n\nWeek\n#\nSession\nModule\nPrep\nSuggested project checkpoint\n\n\n\n\n1\n1\nIntroduction to LLMs and the ecosystem\n1 · Foundations\n🟢\n\n\n\n1\n2\nHow LLMs are built: the transformer, training and reasoning\n1 · Foundations\n🟡\nM1 proposal + dataset on HF Hub · HW1 released\n\n\n2\n3\nLLM APIs, model ecosystem and structured outputs\n2 · Working with LLMs\n🟡\n\n\n\n2\n4\nEvaluation foundations: how to know if it works\n2 · Working with LLMs\n🔴\nM2 baseline + test set + scorecard · HW1 due\n\n\n3\n5\nPrompt and context engineering\n2 · Working with LLMs\n🟡\n\n\n\n3\n6\nRetrieval: giving the model your documents (RAG)\n2 · Working with LLMs\n🟢\nM3 context + RAG\n\n\n4\n7\nTool calling, the agent loop and MCP · lab\n3 · Agent Engineering\n🔴\n\n\n\n4\n8\nAgent harness engineering\n3 · Agent Engineering\n🔴\nM4 agent with tools + harness\n\n\n5\n9\nAgentic workflows and loop engineering\n3 · Agent Engineering\n🔴\n\n\n\n5\n10\nBuilding and deploying AI applications\n4 · Application Engineering\n🟡\nM5 workflow + deployed app\n\n\n6\n11\nEvaluating LLM apps and agents: judges, observability and reliability\n4 · Application Engineering\n🟡\n\n\n\n6\n12\nEnterprise AI: governance, security and low code\n4 · Application Engineering\n🟡\nM6 evaluation report + governance note\n\n\n7\n13\nFinal project presentations\n\n\nFinal",
     "crumbs": [
       "Home",
       "Schedule"
@@ -1368,7 +1368,7 @@
     "href": "index.html#the-course-week-by-week",
     "title": "Large Language Models for Business Analytics",
     "section": "The course, week by week",
-    "text": "The course, week by week\nFour modules, in this order: each one uses what the one before it built. Teams apply every session to their own project, and hand in one milestone a week.\n\n\nWeek 1\n\nFoundations\nUnderstand the model.\n\nIntroduction to LLMs\nHow LLMs are built\n\nMilestone M1: project proposal and dataset. Homework 1 starts.\n\n\n\nWeeks 2 and 3\n\nWorking with LLMs\nTurn model output into data, and measure it.\n\nAPIs and structured outputs\nEvaluation foundations\nPrompt and context engineering\nRetrieval-augmented generation\n\nMilestones M2: baseline and test set. M3: retrieval over the team’s documents.\n\n\n\nWeeks 4 and 5\n\nAgent engineering\nGive the model tools, and make it reliable.\n\nTool calling, the agent loop and MCP\nAgent harness engineering\nWorkflows and loops\n\nMilestone M4: an agent with tools and a harness.\n\n\n\nWeeks 5 to 7\n\nApplication engineering\nShip it, evaluate it, govern it.\n\nBuilding and deploying apps\nEvaluating apps and agents\nEnterprise AI and governance\nFinal presentations\n\nMilestones M5: a deployed app. M6: evaluation report and governance note.",
+    "text": "The course, week by week\nFour modules, in this order: each one uses what the one before it built. Teams apply every session to their own project, and hand in one milestone a week.\n\n\nWeek 1\n\nFoundations\nUnderstand the model.\n\nIntroduction to LLMs\nHow LLMs are built\n\nMilestone M1: project proposal and dataset. Homework 1 starts.\n\n\n\nWeeks 2 and 3\n\nWorking with LLMs\nTurn model output into data, and measure it.\n\nAPIs and structured outputs\nEvaluation foundations\nPrompt and context engineering\nRetrieval: your documents (RAG)\n\nMilestones M2: baseline and test set. M3: retrieval over the team’s documents.\n\n\n\nWeeks 4 and 5\n\nAgent engineering\nGive the model tools, and make it reliable.\n\nTool calling, the agent loop and MCP\nAgent harness engineering\nWorkflows and loops\n\nMilestone M4: an agent with tools and a harness.\n\n\n\nWeeks 5 to 7\n\nApplication engineering\nShip it, evaluate it, govern it.\n\nBuilding and deploying apps\nEvaluating apps and agents\nEnterprise AI and governance\nFinal presentations\n\nMilestones M5: a deployed app. M6: evaluation report and governance note.",
     "crumbs": [
       "Home"
     ]
@@ -2266,77 +2266,77 @@
   {
     "objectID": "sessions/06-retrieval-augmented-generation/notebook.html",
     "href": "sessions/06-retrieval-augmented-generation/notebook.html",
-    "title": "Session 6 · Retrieval-augmented generation (RAG) over annual reports",
+    "title": "Session 6 · Retrieval: giving the model your documents (RAG)",
     "section": "",
     "text": "Large Language Models for Business Analytics · Open in Colab\nThe case. An analyst asks questions about the annual reports (10-K) of AMD, American Express and Boeing. The model has not memorized these reports, and a 10-K is too long to paste into every question. RAG finds the few passages that matter and asks the model to answer only from them, with citations.\nThe data. FinanceBench (CC BY-NC 4.0): real questions about these reports, each with the reference answer and the page where the evidence is. That lets us measure whether retrieval found the right page.\nYou will: parse the PDFs, split them into chunks, embed them into a vector store (Chroma), compare keyword, semantic and hybrid search with recall@k, and generate answers with citations.\n%pip install -q -U datasets openai chromadb pypdf sentence-transformers scikit-learn"
   },
   {
     "objectID": "sessions/06-retrieval-augmented-generation/notebook.html#setup-connect-to-a-model",
     "href": "sessions/06-retrieval-augmented-generation/notebook.html#setup-connect-to-a-model",
-    "title": "Session 6 · Retrieval-augmented generation (RAG) over annual reports",
+    "title": "Session 6 · Retrieval: giving the model your documents (RAG)",
     "section": "Setup: connect to a model",
     "text": "Setup: connect to a model\nPick one option. Switching between them is a one-line change, because every model in this course is called with the same request format (the “OpenAI-compatible” format).\n\nOption A, free: a local model with Ollama. Install it, then run ollama pull llama3.2 once in a terminal. Your data never leaves your laptop.\nOption B, the course’s hosted provider: store your API key as an environment variable called OPENAI_API_KEY (in Colab: the key icon on the left, Secrets). Never paste a key into a notebook. Ollama does not run in Colab, so Colab users take option B.\n\n\nfrom openai import OpenAI\n\n# Option A: local model with Ollama (free)\nclient = OpenAI(base_url=\"http://localhost:11434/v1\", api_key=\"ollama\")   # Ollama ignores the key, but the library needs one\nMODEL = \"llama3.2\"\n\n# Option B: hosted provider. Uncomment the lines below\n# import os; from google.colab import userdata; os.environ[\"OPENAI_API_KEY\"] = userdata.get(\"OPENAI_API_KEY\")   # Colab only\n# client = OpenAI()          # reads OPENAI_API_KEY\n# MODEL = \"gpt-5-mini\"       # any model from your provider's list\n\nPRICE_IN, PRICE_OUT = 0.25, 2.00   # US$ per million tokens: example values, use your provider's prices"
   },
   {
     "objectID": "sessions/06-retrieval-augmented-generation/notebook.html#questions-and-documents",
     "href": "sessions/06-retrieval-augmented-generation/notebook.html#questions-and-documents",
-    "title": "Session 6 · Retrieval-augmented generation (RAG) over annual reports",
+    "title": "Session 6 · Retrieval: giving the model your documents (RAG)",
     "section": "1. Questions and documents",
     "text": "1. Questions and documents\n21 questions about three 10-K reports. The PDFs come from the FinanceBench repository on GitHub.\n\nimport os\nimport urllib.request\nfrom datasets import load_dataset\n\nDOCS = [\"AMD_2022_10K\", \"AMERICANEXPRESS_2022_10K\", \"BOEING_2022_10K\"]\n\nfinancebench = load_dataset(\"PatronusAI/financebench\", split=\"train\").to_pandas()\nquestions = financebench[financebench[\"doc_name\"].isin(DOCS)].reset_index(drop=True)\nquestions[\"evidence_pages\"] = questions[\"evidence\"].map(lambda evidence: {e[\"evidence_page_num\"] for e in evidence})\n\nfor doc in DOCS:\n    if not os.path.exists(f\"{doc}.pdf\"):\n        urllib.request.urlretrieve(f\"https://github.com/patronus-ai/financebench/raw/main/pdfs/{doc}.pdf\", f\"{doc}.pdf\")\n\nprint(len(questions), \"questions\")\nquestions[[\"doc_name\", \"question\", \"answer\"]].head()"
   },
   {
     "objectID": "sessions/06-retrieval-augmented-generation/notebook.html#parse-the-pdfs-page-by-page",
     "href": "sessions/06-retrieval-augmented-generation/notebook.html#parse-the-pdfs-page-by-page",
-    "title": "Session 6 · Retrieval-augmented generation (RAG) over annual reports",
+    "title": "Session 6 · Retrieval: giving the model your documents (RAG)",
     "section": "2. Parse the PDFs, page by page",
     "text": "2. Parse the PDFs, page by page\nWe keep the page number of every piece of text: it is what makes citations and evaluation possible. Tables come out as messy text, one of the classic RAG problems.\n\nfrom pypdf import PdfReader\n\npages = [{\"doc\": doc, \"page\": number, \"text\": page.extract_text() or \"\"}\n         for doc in DOCS for number, page in enumerate(PdfReader(f\"{doc}.pdf\").pages)]\nprint(len(pages), \"pages\")\nprint(pages[60][\"text\"][:500])"
   },
   {
     "objectID": "sessions/06-retrieval-augmented-generation/notebook.html#chunking",
     "href": "sessions/06-retrieval-augmented-generation/notebook.html#chunking",
-    "title": "Session 6 · Retrieval-augmented generation (RAG) over annual reports",
+    "title": "Session 6 · Retrieval: giving the model your documents (RAG)",
     "section": "3. Chunking",
     "text": "3. Chunking\nA page is too long to compare with a short question, so we cut it into chunks of about 1,000 characters. Consecutive chunks overlap by 200 characters, so that a sentence cut in half still appears whole in one of them.\n\nimport pandas as pd\n\nCHUNK_SIZE, OVERLAP = 1000, 200   # Your turn: try 500/100 or 2000/400\n\ndef split(text):\n    return [text[start:start + CHUNK_SIZE] for start in range(0, len(text), CHUNK_SIZE - OVERLAP)]\n\nchunks = pd.DataFrame([{\"doc\": p[\"doc\"], \"page\": p[\"page\"], \"text\": piece} for p in pages for piece in split(p[\"text\"])])\nprint(len(chunks), \"chunks\")"
   },
   {
     "objectID": "sessions/06-retrieval-augmented-generation/notebook.html#embeddings-and-a-vector-store",
     "href": "sessions/06-retrieval-augmented-generation/notebook.html#embeddings-and-a-vector-store",
-    "title": "Session 6 · Retrieval-augmented generation (RAG) over annual reports",
+    "title": "Session 6 · Retrieval: giving the model your documents (RAG)",
     "section": "4. Embeddings and a vector store",
     "text": "4. Embeddings and a vector store\nEach chunk becomes an embedding (session 1) and goes into Chroma, a free vector database that runs inside the notebook. We store the document and page as metadata, so we can filter by company: a real system would also filter by what each user is allowed to see.\n\nimport chromadb\nfrom sentence_transformers import SentenceTransformer\n\nembedder = SentenceTransformer(\"sentence-transformers/all-MiniLM-L6-v2\")\nvectors = embedder.encode(chunks[\"text\"].tolist(), normalize_embeddings=True, show_progress_bar=True)\n\ncollection = chromadb.EphemeralClient().get_or_create_collection(f\"reports_{CHUNK_SIZE}_{OVERLAP}\")   # one collection per chunk setting\ncollection.upsert(ids=[str(i) for i in chunks.index], embeddings=vectors, documents=chunks[\"text\"].tolist(),\n               metadatas=chunks[[\"doc\", \"page\"]].to_dict(\"records\"))\ncollection.count()"
   },
   {
     "objectID": "sessions/06-retrieval-augmented-generation/notebook.html#three-ways-to-search",
     "href": "sessions/06-retrieval-augmented-generation/notebook.html#three-ways-to-search",
-    "title": "Session 6 · Retrieval-augmented generation (RAG) over annual reports",
+    "title": "Session 6 · Retrieval: giving the model your documents (RAG)",
     "section": "5. Three ways to search",
     "text": "5. Three ways to search\n\nKeyword search (TF-IDF, a cousin of what search engines used for decades): great for exact terms like “capital expenditure” or a product name.\nSemantic search (embeddings): finds passages with the same meaning in other words.\nHybrid search: combines both rankings. Each method votes for its top chunks, and chunks ranked high by either method rise to the top (reciprocal rank fusion).\n\nAll three return the row numbers of the best chunks for one document.\n\nimport numpy as np\nfrom sklearn.feature_extraction.text import TfidfVectorizer\n\ntfidf = TfidfVectorizer(stop_words=\"english\")\ntfidf_matrix = tfidf.fit_transform(chunks[\"text\"])\n\ndef keyword_search(question, doc, k):\n    scores = (tfidf_matrix @ tfidf.transform([question]).T).toarray().ravel()\n    scores[(chunks[\"doc\"] != doc).to_numpy()] = -1   # only this company's report\n    return list(np.argsort(-scores)[:k])\n\ndef semantic_search(question, doc, k):\n    found = collection.query(query_embeddings=[embedder.encode(question, normalize_embeddings=True)], n_results=k, where={\"doc\": doc})\n    return [int(i) for i in found[\"ids\"][0]]\n\ndef hybrid_search(question, doc, k):\n    votes = {}\n    for ranking in [semantic_search(question, doc, 20), keyword_search(question, doc, 20)]:\n        for rank, i in enumerate(ranking):\n            votes[i] = votes.get(i, 0) + 1 / (60 + rank)   # reciprocal rank fusion: high ranks count more\n    return sorted(votes, key=votes.get, reverse=True)[:k]\n\nquestion = questions.loc[0]\nprint(question[\"question\"])\nchunks.loc[hybrid_search(question[\"question\"], question[\"doc_name\"], 3), [\"page\", \"text\"]]"
   },
   {
     "objectID": "sessions/06-retrieval-augmented-generation/notebook.html#did-retrieval-find-the-evidence-recallk",
     "href": "sessions/06-retrieval-augmented-generation/notebook.html#did-retrieval-find-the-evidence-recallk",
-    "title": "Session 6 · Retrieval-augmented generation (RAG) over annual reports",
+    "title": "Session 6 · Retrieval: giving the model your documents (RAG)",
     "section": "6. Did retrieval find the evidence? Recall@k",
     "text": "6. Did retrieval find the evidence? Recall@k\nFor each question, recall@k asks: is the page with the evidence among the top k chunks? If retrieval misses, even a perfect model cannot answer correctly. Always measure retrieval separately from the answer.\nDo not be surprised by low numbers: these are hard questions, and much of the evidence sits in tables that PDFs turn into messy text. That is exactly what you would face with real company documents.\n\ndef recall_at_k(search, k):\n    hits = [bool(set(chunks.loc[search(q, doc, k), \"page\"]) & pages_needed)\n            for q, doc, pages_needed in zip(questions[\"question\"], questions[\"doc_name\"], questions[\"evidence_pages\"])]\n    return np.mean(hits)\n\npd.DataFrame({f\"recall@{k}\": {search.__name__: recall_at_k(search, k) for search in [keyword_search, semantic_search, hybrid_search]}\n              for k in [1, 3, 5, 10]}).style.format(\"{:.0%}\")"
   },
   {
     "objectID": "sessions/06-retrieval-augmented-generation/notebook.html#generate-answers-with-citations",
     "href": "sessions/06-retrieval-augmented-generation/notebook.html#generate-answers-with-citations",
-    "title": "Session 6 · Retrieval-augmented generation (RAG) over annual reports",
+    "title": "Session 6 · Retrieval: giving the model your documents (RAG)",
     "section": "7. Generate answers, with citations",
     "text": "7. Generate answers, with citations\nWe send the top chunks with their page numbers and ask the model to answer only from them and to cite pages. Allowing “I don’t know” reduces made-up answers.\n\nfrom tqdm.auto import tqdm\n\nRAG_INSTRUCTIONS = (\"Answer the question using only the passages below. Cite the pages you used, like [page 12]. \"\n                    \"If the passages do not contain the answer, say you don't know.\")\n\ndef rag_answer(question, doc, search=hybrid_search, k=5):\n    passages = \"\\n\\n\".join(f\"[page {chunks.page[i] + 1}] {chunks.text[i]}\" for i in search(question, doc, k))\n    reply = client.chat.completions.create(model=MODEL, messages=[\n        {\"role\": \"system\", \"content\": RAG_INSTRUCTIONS},\n        {\"role\": \"user\", \"content\": f\"Passages:\\n{passages}\\n\\nQuestion: {question}\"},\n    ])\n    return reply.choices[0].message.content\n\nquestions[\"rag_answer\"] = [rag_answer(q, doc) for q, doc in tqdm(list(zip(questions[\"question\"], questions[\"doc_name\"])))]\n\npd.set_option(\"display.max_colwidth\", None)\nquestions[[\"question\", \"answer\", \"rag_answer\"]]\n\nYour turn: grade the answers. Read each answer next to the reference. Is it correct, and is the cited page right? Write True or False for each question, in order. (In session 11 you will automate this with an LLM judge, and check the judge against your own labels.)\n\nmy_grades = []   # Your turn: for example [True, False, True, ...], one per question\n\nif my_grades:\n    print(f\"Answer accuracy: {np.mean(my_grades):.0%} on {len(my_grades)} questions\")"
   },
   {
     "objectID": "sessions/06-retrieval-augmented-generation/notebook.html#your-turn-change-one-setting",
     "href": "sessions/06-retrieval-augmented-generation/notebook.html#your-turn-change-one-setting",
-    "title": "Session 6 · Retrieval-augmented generation (RAG) over annual reports",
+    "title": "Session 6 · Retrieval: giving the model your documents (RAG)",
     "section": "8. Your turn: change one setting",
     "text": "8. Your turn: change one setting\nChange one thing, rerun from that section down, and compare recall@k and your grades:\n\nCHUNK_SIZE and OVERLAP in section 3;\nk, the number of passages sent to the model, in rag_answer;\nthe search method: semantic_search instead of hybrid_search.\n\nDiscuss: each 10-K has more than 100 pages. Why not send the whole report to the model every time (long context)? Think of cost per question, speed, and the “lost in the middle” problem from session 5."
   },
   {
     "objectID": "sessions/06-retrieval-augmented-generation/notebook.html#what-you-learned",
     "href": "sessions/06-retrieval-augmented-generation/notebook.html#what-you-learned",
-    "title": "Session 6 · Retrieval-augmented generation (RAG) over annual reports",
+    "title": "Session 6 · Retrieval: giving the model your documents (RAG)",
     "section": "What you learned",
     "text": "What you learned\n\nRAG = retrieve the right passages, then generate an answer grounded in them, with citations.\nChunking, the search method and k change what the model sees, and therefore the answer.\nMeasure the two parts separately: recall@k for retrieval, correctness for the answer.\n\nFor your project (M3, due this week): RAG over your own documents, reporting recall@k on your test set."
   },

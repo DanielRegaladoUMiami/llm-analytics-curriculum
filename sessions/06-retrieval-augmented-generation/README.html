@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-8fd52ee8326849adc226a11ad548b4e9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-42476b98f5bdeffb8e5e07a613ecf7e3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -135,7 +135,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../sessions/03-apis-and-structured-outputs/README.html">Module 2 · Working with LLMs</a></li><li class="breadcrumb-item"><a href="../../sessions/06-retrieval-augmented-generation/README.html">6 · Retrieval-augmented generation</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../sessions/03-apis-and-structured-outputs/README.html">Module 2 · Working with LLMs</a></li><li class="breadcrumb-item"><a href="../../sessions/06-retrieval-augmented-generation/README.html">6 · Retrieval: your documents (RAG)</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -212,7 +212,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../sessions/06-retrieval-augmented-generation/README.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">6 · Retrieval-augmented generation</span></a>
+ <span class="menu-text">6 · Retrieval: your documents (RAG)</span></a>
   </div>
 </li>
       </ul>
@@ -349,7 +349,7 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#session-6-retrieval-augmented-generation-rag" id="toc-session-6-retrieval-augmented-generation-rag" class="nav-link active" data-scroll-target="#session-6-retrieval-augmented-generation-rag">Session 6 · Retrieval-augmented generation (RAG)</a>
+  <li><a href="#session-6-retrieval-giving-the-model-your-documents-rag" id="toc-session-6-retrieval-giving-the-model-your-documents-rag" class="nav-link active" data-scroll-target="#session-6-retrieval-giving-the-model-your-documents-rag">Session 6 · Retrieval: giving the model your documents (RAG)</a>
   <ul class="collapse">
   <li><a href="#why-this-session-comes-here" id="toc-why-this-session-comes-here" class="nav-link" data-scroll-target="#why-this-session-comes-here">Why this session comes here</a></li>
   <li><a href="#key-topics" id="toc-key-topics" class="nav-link" data-scroll-target="#key-topics">Key topics</a></li>
@@ -364,13 +364,13 @@ ul.task-list li input[type="checkbox"] {
 <div class="toc-actions"><ul><li><a href="https://github.com/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/06-retrieval-augmented-generation/README.md" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../sessions/03-apis-and-structured-outputs/README.html">Module 2 · Working with LLMs</a></li><li class="breadcrumb-item"><a href="../../sessions/06-retrieval-augmented-generation/README.html">6 · Retrieval-augmented generation</a></li></ol></nav></header>
+<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../sessions/03-apis-and-structured-outputs/README.html">Module 2 · Working with LLMs</a></li><li class="breadcrumb-item"><a href="../../sessions/06-retrieval-augmented-generation/README.html">6 · Retrieval: your documents (RAG)</a></li></ol></nav></header>
 
 
 
 
-<section id="session-6-retrieval-augmented-generation-rag" class="level1">
-<h1>Session 6 · Retrieval-augmented generation (RAG)</h1>
+<section id="session-6-retrieval-giving-the-model-your-documents-rag" class="level1">
+<h1>Session 6 · Retrieval: giving the model your documents (RAG)</h1>
 <p><em>Module 2 · Working with LLMs: engineer and measure the inputs and outputs</em> · 2 hours</p>
 <p><a href="../../sessions/05-prompt-and-context-engineering/README.html">← Session 5</a> · <a href="../../README.html">Overview</a> · <a href="../../sessions/07-tool-calling-agent-loop-mcp/README.html">Session 7 →</a></p>
 <hr>
