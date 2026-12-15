@@ -70,8 +70,9 @@ It is also **the most valuable session for the job market**: 87% of teams run ev
 | 1:20 to 1:55 | Hands-on (below) |
 | 1:55 to 2:00 | Final report briefing |
 
-## Suggested hands-on (notebook to be built: students read, run and change it; no coding from scratch)
-1. Score the session 6 RAG assistant on FinanceBench questions, with exact checks and with an LLM judge.
+## Hands-on: [the notebook](notebook.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/11-evaluation-in-production/notebook.ipynb)
+Students read, run and change it; no coding from scratch.
+1. Answer 30 FinanceBench questions from their evidence passages, and score the answers with an LLM judge.
 2. Hand-label 20 answers and measure how often the judge agrees with the humans.
 3. Score the session 8 agent's trajectories on Acme Outdoor questions: right tools, right order, steps used.
 4. Change one prompt and run a regression test: compare before and after with the paired bootstrap from session 4.

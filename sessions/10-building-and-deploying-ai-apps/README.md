@@ -47,10 +47,11 @@ Teams need a working, shared app before they can evaluate it end to end (session
 | 1:00 to 1:50 | Hands-on (below) |
 | 1:50 to 2:00 | Project checkpoint briefing |
 
-## Suggested hands-on (template to be built: read, run, change)
-1. Start from a template app (Gradio, with a Streamlit version).
+## Hands-on: [the app template](app/README.md)
+Students read, run and change it; no coding from scratch.
+1. Start from the [template app](app/README.md): one `answer()` function behind a Gradio and a Streamlit interface, with a request log and thumbs up or down.
 2. Plug in the team's own workflow or agent from previous milestones.
-3. Publish it on a ZeroGPU Space or on Streamlit Community Cloud.
+3. Publish it on Streamlit Community Cloud (apps that call an API) or on a ZeroGPU Space (apps that run a Hub model).
 4. Fill in a one-page cost estimate for 1,000 users a month.
 
 ## Data

@@ -47,9 +47,10 @@ The bare loop from session 7 works in a demo but breaks in real use. The "harnes
 | 1:10 to 1:50 | Hands-on (below) |
 | 1:50 to 2:00 | Project checkpoint briefing |
 
-## Suggested hands-on (notebook to be built: students read, run and change it; no coding from scratch)
+## Hands-on: [the notebook](notebook.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/08-agent-harness-engineering/notebook.ipynb)
+Students read, run and change it; no coding from scratch.
 1. Open the session 7 agent next to its LangGraph version. Map each part of the plain-Python loop to the framework.
-2. Add, one at a time: persistent state, a read-only permission check, a retry on tool errors, and tracing.
+2. Add, one at a time: tracing, persistent state, a read-only permission check, a retry on tool errors, and a step budget.
 3. Break it on purpose (a tool that fails, a confusing question) and use the trace to explain what happened.
 
 ## Data

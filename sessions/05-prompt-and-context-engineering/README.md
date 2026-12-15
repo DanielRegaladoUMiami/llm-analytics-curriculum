@@ -43,10 +43,11 @@ Once the output is structured (session 3) and the team can measure it (session 4
 | 1:20 to 1:55 | Hands-on (below) |
 | 1:55 to 2:00 | Wrap-up |
 
-## Suggested hands-on (prompt playground plus a notebook to be built: read, run, change)
+## Hands-on: [the notebook](notebook.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/05-prompt-and-context-engineering/notebook.ipynb)
+A prompt playground first, then the notebook. Students read, run and change it; no coding from scratch.
 1. In the [Claude Console Workbench](https://support.claude.com/en/articles/8606378-how-to-use-the-workbench) or the [OpenAI Playground](https://platform.openai.com/playground), iterate a system prompt that labels financial news headlines as positive, negative or neutral. No code.
-2. In the notebook, run three versions (zero-shot, few-shot with 5 examples, few-shot with 15) on 300 labeled headlines.
-3. Compare accuracy (with confidence intervals), tokens used and cost. Decide which prompt goes to "production" and defend it with the numbers.
+2. In the notebook, run three versions (zero-shot, few-shot with 3 examples, few-shot with 15) on a 200-headline dev set, then write a fourth version.
+3. Compare accuracy (with confidence intervals), tokens used and cost. Decide which prompt goes to "production", run it once on a 300-headline test set, and defend it with the numbers.
 
 ## Data
 | Dataset | Why it fits | License |

@@ -68,8 +68,9 @@ Students should see how the model works before an API hides it. This one session
 | 1:25 to 1:50 | Hands-on (below) |
 | 1:50 to 2:00 | Decision ladder on three business cases, and homework 1 briefing |
 
-## Suggested hands-on (notebook to be built: students read, run and change it; no coding from scratch)
-1. Run Raschka's simplified self-attention on a short business sentence and plot the attention weights as a heat map. Change the sentence and see how the weights shift.
+## Hands-on: [the notebook](notebook.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/02-how-llms-are-built/notebook.ipynb)
+Students read, run and change it; no coding from scratch.
+1. Compute attention by hand on three toy word vectors, then plot GPT-2's real attention weights for a business sentence as a heat map. Change the layer, the head and the sentence.
 2. Ask the same five questions to a small **base** model and its **instruct** version from the Hub. Compare the answers and explain the difference with post-training.
 
 ## Data
@@ -98,15 +99,15 @@ Downloading small models, running them in free [Google Colab](https://research.g
 ## Suggested homework 1 (released today, due end of week 2)
 **Two guided notebooks, not coding from scratch.** The same for everyone.
 
-**1A · A small GPT.** Students run a small GPT built from Raschka's code (chapters 4 and 5) and train it briefly on the sample text, then:
+**1A · A small GPT** ([notebook](homework-1a-small-gpt.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/02-how-llms-are-built/homework-1a-small-gpt.ipynb)). Students run a small GPT built from Raschka's code (chapters 4 and 5) and train it briefly on the sample text, then:
 - change two settings (for example, number of layers and training steps) and report what happens to quality and training time;
 - write one paragraph explaining each component of the model **in business language**, as if to a manager.
 
 The book's code runs on a regular laptop; no GPU is needed.
 
-**1B · Prompting vs. fine-tuning on a business task.** Using a notebook based on the smol course:
+**1B · Prompting vs. fine-tuning on a business task** ([notebook](homework-1b-prompting-vs-fine-tuning.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/02-how-llms-are-built/homework-1b-prompting-vs-fine-tuning.ipynb)):
 - classify 200 banking77 queries by prompting a small model;
-- fine-tune a small model on a few thousand labeled queries;
+- fine-tune a small model (DistilBERT) on 3,000 labeled queries;
 - compare accuracy (with a confidence interval, from session 4), time and estimated cost, and recommend one option in a half-page memo.
 
 ## Suggested project checkpoint

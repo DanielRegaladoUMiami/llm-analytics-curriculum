@@ -46,9 +46,10 @@ RAG is context engineering for information that does not fit in the window, or t
 | 1:05 to 1:50 | Hands-on (below) |
 | 1:50 to 2:00 | Project checkpoint briefing |
 
-## Suggested hands-on (notebook to be built: students read, run and change it; no coding from scratch)
-1. Index the annual reports (10-K) of two or three companies from FinanceBench.
-2. Ask 20 of FinanceBench's questions. The dataset includes the **evidence passage** for each one, so students can check whether retrieval found it.
+## Hands-on: [the notebook](notebook.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/06-retrieval-augmented-generation/notebook.ipynb)
+Students read, run and change it; no coding from scratch.
+1. Index the 2022 annual reports (10-K) of AMD, American Express and Boeing from FinanceBench.
+2. Ask FinanceBench's 21 questions about them, comparing keyword, semantic and hybrid search. The dataset includes the **evidence passage** for each one, so students can check whether retrieval found it.
 3. Change one setting (chunk size, number of passages, hybrid search on or off) and compare recall@k and answer accuracy.
 
 ## Data

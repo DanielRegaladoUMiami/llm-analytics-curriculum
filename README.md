@@ -1,7 +1,7 @@
 # Large Language Models for Business Analytics
 ### A suggested 12-session graduate curriculum
 
-> **What this is.** A suggested design for a hypothetical graduate course on large language models for business analytics students. It is a proposal, not an official syllabus. It includes a session-by-session plan with linked material, the industry evidence behind each choice, a running project and one runnable sample lab.
+> **What this is.** A suggested design for a hypothetical graduate course on large language models for business analytics students. It is a proposal, not an official syllabus. It includes a session-by-session plan with linked material, the industry evidence behind each choice, a running project, a notebook for every hands-on session and a runnable agent lab.
 
 ---
 
@@ -63,7 +63,7 @@ The project milestones follow the same order: M2 (end of week 2) is the baseline
 ├── sessions/
 │   ├── 01-intro-to-llms/ … 13-final-presentations/
 │   │   ├── README.md             topics, hands-on, sources, pre-work, milestone
-│   │   └── notebook.ipynb        the hands-on notebook (sessions 1, 3 and 4 so far)
+│   │   └── notebook.ipynb        the hands-on notebook (session 2 also has homework 1A and 1B; session 10 has an app template)
 ├── labs/
 │   └── session-07-agent-from-scratch/   runnable sample lab (agent + MCP, offline mock mode)
 └── project/
@@ -76,7 +76,7 @@ The project milestones follow the same order: M2 (end of week 2) is the baseline
 - **If you are reviewing the design:** read [design decisions](docs/design-decisions.md), then [evidence](docs/evidence.md).
 - **If you are preparing a session:** open its folder under [`sessions/`](sessions/). Each one lists learning objectives, key topics, a suggested in-class plan, data, free-tier notes, resources, and the suggested homework or project checkpoint. Every link has been checked.
 - **If you are budgeting the course:** read [Hugging Face and data](docs/hugging-face-and-data.md).
-- **If you want to see what a lab feels like:** run the [session 7 sample lab](labs/session-07-agent-from-scratch/README.md). It works offline in mock mode.
+- **If you want to see what a lab feels like:** open any session's notebook in Colab, or run the [session 7 lab](labs/session-07-agent-from-scratch/README.md), which works offline in mock mode.
 
 ---
 

@@ -49,8 +49,9 @@ With a reliable agent in hand, the question becomes how to organize the work. **
 | 1:05 to 1:50 | Hands-on mini experiment (below) |
 | 1:50 to 2:00 | Debrief: when is the agent worth it? |
 
-## Suggested hands-on: a mini experiment (notebook to be built: read, run, change)
-Handle 100 customer support messages three ways:
+## Hands-on: [a mini experiment, in the notebook](notebook.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/09-agentic-workflows-and-loops/notebook.ipynb)
+Students read, run and change it; no coding from scratch.
+Handle 50 customer support messages (100 if time allows) three ways:
 1. **A fixed workflow**: classify → route → draft a reply from a template.
 2. **A single agent** with the same tools.
 3. **An evaluator-optimizer loop**: draft, critique against a checklist, revise.

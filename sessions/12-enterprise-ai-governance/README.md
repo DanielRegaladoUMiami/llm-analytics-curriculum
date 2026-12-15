@@ -54,9 +54,10 @@ It closes the course with the organization: what changes when the app meets real
 | 0:45 to 1:15 | Hands-on red-teaming (below) |
 | 1:15 to 2:00 | Copilot Studio demo, then build vs. buy discussion |
 
-## Suggested hands-on (notebook to be built: read, run, change)
+## Hands-on: [the notebook](notebook.ipynb) · [open in Colab](https://colab.research.google.com/github/DanielRegaladoUMiami/llm-analytics-curriculum/blob/main/sessions/12-enterprise-ai-governance/notebook.ipynb)
+Students read, run and change it; no coding from scratch.
 1. Run a set of known prompt-injection attempts against a simple assistant and measure how many get through.
-2. Add one defense (an input check, a stricter system prompt, or a read-only tool) and measure again.
+2. Add defenses one at a time (a stricter system prompt, an input check, an output filter) and measure again, including how many normal messages each one blocks.
 3. Red-team the team's own app for 15 minutes and record what broke.
 
 ## Data
