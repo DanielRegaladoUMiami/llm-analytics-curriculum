@@ -503,7 +503,7 @@
     "section": "",
     "text": "Module 4 · AI Application Engineering: evaluate and ship the solution · 2 hours\n← Session 11 · Overview · Session 13 →\n\n\nBy the end of this session, students can spot the main security and privacy risks of an LLM application, propose controls a company would accept, make a build-vs-buy recommendation, and recognize the same four pieces of an agent in a low-code tool like Copilot Studio.\n\n\n\nIt closes the course with the organization: what changes when the app meets real users, real data and real policy. Security is now the number one blocker for putting agents into production, and many students will work in companies that only allow Microsoft Copilot (see evidence).\n\n\n\nSecurity threats specific to LLMs\n\nPrompt injection: direct (the user) and indirect (hidden in a document, an email or a web page).\nData leakage and exfiltration through answers or tools.\nTool misuse: an agent doing more than it should.\nJailbreaks.\n\nControls\n\nLeast privilege and read-only tools by default.\nInput and output filtering; detecting injection attempts.\nHuman approval for risky actions; sandboxing.\nLogging and audit trails.\n\nPrivacy and data governance\n\nPersonal and confidential data, retention, and vendor data terms.\nWhere data is processed, and why some companies require local models.\n\nResponsible AI\n\nBias and fairness, transparency to users, explaining decisions.\nAn overview of the regulatory landscape (for example, the EU AI Act and sector rules in finance and health), at the level a manager needs.\n\nGovernance in practice\n\nAI use policies, an inventory of models and use cases, risk tiers, approval workflows.\n\nMaking it work in an organization\n\nBuild vs. buy vs. low code: total cost of ownership.\nMeasuring ROI and adoption; change management.\nWhy projects get canceled: cost, unclear value and weak risk controls (Gartner).\n\nThe low-code landscape (45-minute demo)\n\nMicrosoft Copilot Studio: the same four pieces (instructions, knowledge, tools, orchestration) without code. It needs a Microsoft license, so it is an instructor demo.\nWhen low code is enough, and when a team needs code.\n\nEmerging topics (5 minutes, updated each year)\n\n\n\n\n\n\nTime\nActivity\n\n\n\n\n0:00 to 0:45\nConcepts: security, privacy and governance\n\n\n0:45 to 1:15\nHands-on red-teaming (below)\n\n\n1:15 to 2:00\nCopilot Studio demo, then build vs. buy discussion\n\n\n\n\n\n\nStudents read, run and change it; no coding from scratch.\n\nRun a set of known prompt-injection attempts against a simple assistant and measure how many get through.\nAdd defenses one at a time (a stricter system prompt, an input check, an output filter) and measure again, including how many normal messages each one blocks.\nRed-team the team’s own app for 15 minutes and record what broke.\n\n\n\n\n\n\n\nDataset\nWhy it fits\nLicense\n\n\n\n\ndeepset/prompt-injections\nA small labeled set of injection attempts and normal prompts, to measure how well a defense works\nApache 2.0\n\n\n\n\n\n\n\nMicrosoft: AI Agents for Beginners: lessons 6 (trustworthy agents), 10 (agents in production) and 18 (security).\nMicrosoft Copilot Studio overview.\nBerkeley Agentic AI: Clay Bavor (Sierra), Practical lessons from deploying real-world AI agents.\nGartner: over 40% of agentic AI projects will be canceled by end of 2027.\n\n\n\n\n\nDeepLearning.AI: Governing AI Agents (Databricks, about 1 h 30 min).\n\n\n\n\nM6 is due at the end of this week: the evaluation report, red-team results and a one-page governance note. See the project guide.\n\n← Session 11 · Overview · Session 13 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "12 · Enterprise AI and governance"
     ]
@@ -515,7 +515,7 @@
     "section": "",
     "text": "It closes the course with the organization: what changes when the app meets real users, real data and real policy. Security is now the number one blocker for putting agents into production, and many students will work in companies that only allow Microsoft Copilot (see evidence).",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "12 · Enterprise AI and governance"
     ]
@@ -527,7 +527,7 @@
     "section": "",
     "text": "Security threats specific to LLMs\n\nPrompt injection: direct (the user) and indirect (hidden in a document, an email or a web page).\nData leakage and exfiltration through answers or tools.\nTool misuse: an agent doing more than it should.\nJailbreaks.\n\nControls\n\nLeast privilege and read-only tools by default.\nInput and output filtering; detecting injection attempts.\nHuman approval for risky actions; sandboxing.\nLogging and audit trails.\n\nPrivacy and data governance\n\nPersonal and confidential data, retention, and vendor data terms.\nWhere data is processed, and why some companies require local models.\n\nResponsible AI\n\nBias and fairness, transparency to users, explaining decisions.\nAn overview of the regulatory landscape (for example, the EU AI Act and sector rules in finance and health), at the level a manager needs.\n\nGovernance in practice\n\nAI use policies, an inventory of models and use cases, risk tiers, approval workflows.\n\nMaking it work in an organization\n\nBuild vs. buy vs. low code: total cost of ownership.\nMeasuring ROI and adoption; change management.\nWhy projects get canceled: cost, unclear value and weak risk controls (Gartner).\n\nThe low-code landscape (45-minute demo)\n\nMicrosoft Copilot Studio: the same four pieces (instructions, knowledge, tools, orchestration) without code. It needs a Microsoft license, so it is an instructor demo.\nWhen low code is enough, and when a team needs code.\n\nEmerging topics (5 minutes, updated each year)",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "12 · Enterprise AI and governance"
     ]
@@ -539,7 +539,7 @@
     "section": "",
     "text": "Time\nActivity\n\n\n\n\n0:00 to 0:45\nConcepts: security, privacy and governance\n\n\n0:45 to 1:15\nHands-on red-teaming (below)\n\n\n1:15 to 2:00\nCopilot Studio demo, then build vs. buy discussion",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "12 · Enterprise AI and governance"
     ]
@@ -551,7 +551,7 @@
     "section": "",
     "text": "Students read, run and change it; no coding from scratch.\n\nRun a set of known prompt-injection attempts against a simple assistant and measure how many get through.\nAdd defenses one at a time (a stricter system prompt, an input check, an output filter) and measure again, including how many normal messages each one blocks.\nRed-team the team’s own app for 15 minutes and record what broke.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "12 · Enterprise AI and governance"
     ]
@@ -563,7 +563,7 @@
     "section": "",
     "text": "Dataset\nWhy it fits\nLicense\n\n\n\n\ndeepset/prompt-injections\nA small labeled set of injection attempts and normal prompts, to measure how well a defense works\nApache 2.0",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "12 · Enterprise AI and governance"
     ]
@@ -575,7 +575,7 @@
     "section": "",
     "text": "Microsoft: AI Agents for Beginners: lessons 6 (trustworthy agents), 10 (agents in production) and 18 (security).\nMicrosoft Copilot Studio overview.\nBerkeley Agentic AI: Clay Bavor (Sierra), Practical lessons from deploying real-world AI agents.\nGartner: over 40% of agentic AI projects will be canceled by end of 2027.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "12 · Enterprise AI and governance"
     ]
@@ -587,7 +587,7 @@
     "section": "",
     "text": "DeepLearning.AI: Governing AI Agents (Databricks, about 1 h 30 min).",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "12 · Enterprise AI and governance"
     ]
@@ -599,7 +599,7 @@
     "section": "",
     "text": "M6 is due at the end of this week: the evaluation report, red-team results and a one-page governance note. See the project guide.\n\n← Session 11 · Overview · Session 13 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "12 · Enterprise AI and governance"
     ]
@@ -611,7 +611,7 @@
     "section": "",
     "text": "Module 4 · AI Application Engineering: evaluate and ship the solution · 2 hours\n← Session 9 · Overview · Session 11 →\n\n\nBy the end of this session, students can sketch the architecture of an LLM application, put a simple web interface on their project, publish it for free, estimate its running cost, and use AI coding assistants responsibly to build it.\n\n\n\nTeams need a working, shared app before they can evaluate it end to end (session 11) and present it (session 13). Leading courses now also teach agentic coding, building with AI coding assistants, which lowers the coding barrier for business students (NYU Stern Day 3, “the MBA as a vibecoder”; CS329Z L18).\n\n\n\nArchitecture of an LLM application\n\nThe layers: interface, orchestration (workflow or agent), model, knowledge (RAG), tools, logs.\nDrawing your project’s architecture on one page.\n\nInterfaces for prototypes\n\nGradio vs. Streamlit: what each is good at, with the same chat app in both.\nStreaming answers, showing sources, collecting user feedback (thumbs up or down).\n\nPublishing the app, and what it costs\n\nHugging Face Spaces: free accounts can host up to 2 Gradio apps on ZeroGPU, only if the account is verified and older than 30 days, with 5 GPU minutes per day. Gradio and Docker apps on CPU now require PRO ($9 a month) (HF docs, forum report).\nStreamlit Community Cloud: free deployment from a GitHub repository. The course’s choice for apps that call a hosted model, since CPU Spaces need PRO.\nSecrets and API keys: never in the code or the repository.\n\nCost and performance\n\nEstimating monthly cost: tokens per request × requests × price.\nCost levers: smaller models, shorter context, caching, batching.\nLatency and user experience.\n\nBuilding with AI coding assistants\n\nAgentic coding tools (Claude Code, Codex, GitHub Copilot) and what they are good at.\nReviewing AI-written code: read it, run the tests, never paste secrets, keep changes small.\nVersion control basics for business teams: GitHub, commits, README.\n\nFrom prototype to production\n\nWhat changes: monitoring, security, access control, scaling, support. Preview of build vs. buy (session 12).\n\n\n\n\n\n\n\n\n\n\n\nTime\nActivity\n\n\n\n\n0:00 to 0:40\nConcepts: architecture, interfaces and costs\n\n\n0:40 to 1:00\nLive demo: build a small Gradio app with a coding assistant, and review its code\n\n\n1:00 to 1:50\nHands-on (below)\n\n\n1:50 to 2:00\nProject checkpoint briefing\n\n\n\n\n\n\nStudents read, run and change it; no coding from scratch.\n\nStart from the template app: one answer() function behind a Gradio and a Streamlit interface, with a request log and thumbs up or down.\nPlug in the team’s own workflow or agent from previous milestones.\nPublish it on Streamlit Community Cloud (apps that call an API) or on a ZeroGPU Space (apps that run a Hub model).\nFill in a one-page cost estimate for 1,000 users a month.\n\n\n\n\nThe team’s own project data. Reminder: only public or synthetic data goes into a published app.\n\n\n\n\nHF LLM Course, chapter 9: building and sharing demos with Gradio.\nHugging Face Spaces overview and ZeroGPU docs.\nStreamlit Community Cloud docs.\n\n\n\n\nM5 is due at the end of this week: a workflow or loop chosen and justified with numbers, and a deployed app. See the project guide.\n\n← Session 9 · Overview · Session 11 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "10 · Building and deploying apps"
     ]
@@ -623,7 +623,7 @@
     "section": "",
     "text": "Teams need a working, shared app before they can evaluate it end to end (session 11) and present it (session 13). Leading courses now also teach agentic coding, building with AI coding assistants, which lowers the coding barrier for business students (NYU Stern Day 3, “the MBA as a vibecoder”; CS329Z L18).",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "10 · Building and deploying apps"
     ]
@@ -635,7 +635,7 @@
     "section": "",
     "text": "Architecture of an LLM application\n\nThe layers: interface, orchestration (workflow or agent), model, knowledge (RAG), tools, logs.\nDrawing your project’s architecture on one page.\n\nInterfaces for prototypes\n\nGradio vs. Streamlit: what each is good at, with the same chat app in both.\nStreaming answers, showing sources, collecting user feedback (thumbs up or down).\n\nPublishing the app, and what it costs\n\nHugging Face Spaces: free accounts can host up to 2 Gradio apps on ZeroGPU, only if the account is verified and older than 30 days, with 5 GPU minutes per day. Gradio and Docker apps on CPU now require PRO ($9 a month) (HF docs, forum report).\nStreamlit Community Cloud: free deployment from a GitHub repository. The course’s choice for apps that call a hosted model, since CPU Spaces need PRO.\nSecrets and API keys: never in the code or the repository.\n\nCost and performance\n\nEstimating monthly cost: tokens per request × requests × price.\nCost levers: smaller models, shorter context, caching, batching.\nLatency and user experience.\n\nBuilding with AI coding assistants\n\nAgentic coding tools (Claude Code, Codex, GitHub Copilot) and what they are good at.\nReviewing AI-written code: read it, run the tests, never paste secrets, keep changes small.\nVersion control basics for business teams: GitHub, commits, README.\n\nFrom prototype to production\n\nWhat changes: monitoring, security, access control, scaling, support. Preview of build vs. buy (session 12).",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "10 · Building and deploying apps"
     ]
@@ -647,7 +647,7 @@
     "section": "",
     "text": "Time\nActivity\n\n\n\n\n0:00 to 0:40\nConcepts: architecture, interfaces and costs\n\n\n0:40 to 1:00\nLive demo: build a small Gradio app with a coding assistant, and review its code\n\n\n1:00 to 1:50\nHands-on (below)\n\n\n1:50 to 2:00\nProject checkpoint briefing",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "10 · Building and deploying apps"
     ]
@@ -659,7 +659,7 @@
     "section": "",
     "text": "Students read, run and change it; no coding from scratch.\n\nStart from the template app: one answer() function behind a Gradio and a Streamlit interface, with a request log and thumbs up or down.\nPlug in the team’s own workflow or agent from previous milestones.\nPublish it on Streamlit Community Cloud (apps that call an API) or on a ZeroGPU Space (apps that run a Hub model).\nFill in a one-page cost estimate for 1,000 users a month.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "10 · Building and deploying apps"
     ]
@@ -671,7 +671,7 @@
     "section": "",
     "text": "The team’s own project data. Reminder: only public or synthetic data goes into a published app.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "10 · Building and deploying apps"
     ]
@@ -683,7 +683,7 @@
     "section": "",
     "text": "HF LLM Course, chapter 9: building and sharing demos with Gradio.\nHugging Face Spaces overview and ZeroGPU docs.\nStreamlit Community Cloud docs.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "10 · Building and deploying apps"
     ]
@@ -695,7 +695,7 @@
     "section": "",
     "text": "M5 is due at the end of this week: a workflow or loop chosen and justified with numbers, and a deployed app. See the project guide.\n\n← Session 9 · Overview · Session 11 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "10 · Building and deploying apps"
     ]
@@ -707,7 +707,7 @@
     "section": "",
     "text": "Module 3 · Agent Engineering: engineer the system · 2 hours\n← Session 7 · Overview · Session 9 →\n\n\nBy the end of this session, students can list what surrounds a model in a reliable AI system, explain why the same model can perform very differently in two products, and add state, permissions, retries and tracing to an agent with a framework.\n\n\n\nThe bare loop from session 7 works in a demo but breaks in real use. The “harness” is everything around the model that makes it reliable. Industry data shows that production reliability comes from simple, controllable design, so this session frames the harness as reliability engineering, a familiar idea for analytics students who already think about data quality and controls.\n\n\n\nModel + harness = system\n\nWhy the same model can be excellent in one product and poor in another.\nRecent industry thinking: OpenAI, Anthropic and Martin Fowler’s writing on harnesses (readings below).\n\nThe parts of a harness\n\nInstructions: system prompts and reusable instruction files (“skills”).\nContext management: what to keep, summarize or drop as a task grows.\nTool registry: which tools exist, with their descriptions and permissions.\nMemory: short-term (this task) and long-term (facts saved across sessions).\nState and checkpoints: resuming after a failure instead of starting over.\nExecution environment: where tools run, and sandboxing.\nPermissions and guardrails: read-only by default, allow-lists, input and output checks.\nHuman approval before risky actions.\nError handling and retries.\nBudgets: maximum steps, tokens and money per task.\nObservability: traces of every step, so failures can be explained.\nEvaluation hooks: checks that run on every output.\n\nFrameworks as ready-made harnesses\n\nLangGraph in one diagram: a graph of steps (nodes), paths (edges) and shared state. LangChain v1 is now built on top of it.\nWhen a framework helps (state, retries, tracing out of the box) and when it hurts (hidden complexity, harder debugging).\n\nReliability mindset\n\nCommon agent failure modes: loops, the wrong tool, invented arguments, silent partial failures.\nReading a trace to find the root cause.\n\n\n\n\n\n\n\nTime\nActivity\n\n\n\n\n0:00 to 0:55\nConcepts: the parts of a harness, with a real trace\n\n\n0:55 to 1:10\nConcepts: frameworks\n\n\n1:10 to 1:50\nHands-on (below)\n\n\n1:50 to 2:00\nProject checkpoint briefing\n\n\n\n\n\n\nStudents read, run and change it; no coding from scratch.\n\nOpen the session 7 agent next to its LangGraph version. Map each part of the plain-Python loop to the framework.\nAdd, one at a time: tracing, persistent state, a read-only permission check, a retry on tool errors, and a step budget.\nBreak it on purpose (a tool that fails, a confusing question) and use the trace to explain what happened.\n\n\n\n\n\n\n\nDataset\nWhy it fits\nLicense\n\n\n\n\nAcme Outdoor weekly sales (from the session 7 lab)\nSame data and tools as session 7, so the only change students see is the harness\nGenerated for the course (MIT)\n\n\n\n\n\n\n\nOpenAI: Harness engineering (Feb 2026).\nAnthropic: Effective harnesses for long-running agents (Nov 2025) and Harness design for long-running apps (Mar 2026).\nMartin Fowler: Harness Engineering, first thoughts (Feb 2026).\nLangGraph overview and the LangChain and LangGraph v1.0 announcement.\nDeepLearning.AI: Agent Harness Engineering (about 1 h).\n\n\n\n\n\nDeepLearning.AI: AI Agents in LangGraph.\n\n\n\n\nM4 is due at the end of this week: an agent with tools over the team’s own data, a minimal MCP server, and a harness (state, guardrails, tracing). See the project guide.\n\n← Session 7 · Overview · Session 9 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "8 · Agent harness engineering"
     ]
@@ -719,7 +719,7 @@
     "section": "",
     "text": "The bare loop from session 7 works in a demo but breaks in real use. The “harness” is everything around the model that makes it reliable. Industry data shows that production reliability comes from simple, controllable design, so this session frames the harness as reliability engineering, a familiar idea for analytics students who already think about data quality and controls.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "8 · Agent harness engineering"
     ]
@@ -731,7 +731,7 @@
     "section": "",
     "text": "Model + harness = system\n\nWhy the same model can be excellent in one product and poor in another.\nRecent industry thinking: OpenAI, Anthropic and Martin Fowler’s writing on harnesses (readings below).\n\nThe parts of a harness\n\nInstructions: system prompts and reusable instruction files (“skills”).\nContext management: what to keep, summarize or drop as a task grows.\nTool registry: which tools exist, with their descriptions and permissions.\nMemory: short-term (this task) and long-term (facts saved across sessions).\nState and checkpoints: resuming after a failure instead of starting over.\nExecution environment: where tools run, and sandboxing.\nPermissions and guardrails: read-only by default, allow-lists, input and output checks.\nHuman approval before risky actions.\nError handling and retries.\nBudgets: maximum steps, tokens and money per task.\nObservability: traces of every step, so failures can be explained.\nEvaluation hooks: checks that run on every output.\n\nFrameworks as ready-made harnesses\n\nLangGraph in one diagram: a graph of steps (nodes), paths (edges) and shared state. LangChain v1 is now built on top of it.\nWhen a framework helps (state, retries, tracing out of the box) and when it hurts (hidden complexity, harder debugging).\n\nReliability mindset\n\nCommon agent failure modes: loops, the wrong tool, invented arguments, silent partial failures.\nReading a trace to find the root cause.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "8 · Agent harness engineering"
     ]
@@ -743,7 +743,7 @@
     "section": "",
     "text": "Time\nActivity\n\n\n\n\n0:00 to 0:55\nConcepts: the parts of a harness, with a real trace\n\n\n0:55 to 1:10\nConcepts: frameworks\n\n\n1:10 to 1:50\nHands-on (below)\n\n\n1:50 to 2:00\nProject checkpoint briefing",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "8 · Agent harness engineering"
     ]
@@ -755,7 +755,7 @@
     "section": "",
     "text": "Students read, run and change it; no coding from scratch.\n\nOpen the session 7 agent next to its LangGraph version. Map each part of the plain-Python loop to the framework.\nAdd, one at a time: tracing, persistent state, a read-only permission check, a retry on tool errors, and a step budget.\nBreak it on purpose (a tool that fails, a confusing question) and use the trace to explain what happened.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "8 · Agent harness engineering"
     ]
@@ -767,7 +767,7 @@
     "section": "",
     "text": "Dataset\nWhy it fits\nLicense\n\n\n\n\nAcme Outdoor weekly sales (from the session 7 lab)\nSame data and tools as session 7, so the only change students see is the harness\nGenerated for the course (MIT)",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "8 · Agent harness engineering"
     ]
@@ -779,7 +779,7 @@
     "section": "",
     "text": "OpenAI: Harness engineering (Feb 2026).\nAnthropic: Effective harnesses for long-running agents (Nov 2025) and Harness design for long-running apps (Mar 2026).\nMartin Fowler: Harness Engineering, first thoughts (Feb 2026).\nLangGraph overview and the LangChain and LangGraph v1.0 announcement.\nDeepLearning.AI: Agent Harness Engineering (about 1 h).",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "8 · Agent harness engineering"
     ]
@@ -791,7 +791,7 @@
     "section": "",
     "text": "DeepLearning.AI: AI Agents in LangGraph.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "8 · Agent harness engineering"
     ]
@@ -803,7 +803,7 @@
     "section": "",
     "text": "M4 is due at the end of this week: an agent with tools over the team’s own data, a minimal MCP server, and a harness (state, guardrails, tracing). See the project guide.\n\n← Session 7 · Overview · Session 9 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "8 · Agent harness engineering"
     ]
@@ -815,7 +815,7 @@
     "section": "",
     "text": "Module 2 · Working with LLMs: engineer and measure the inputs and outputs · 2 hours\n← Session 5 · Overview · Session 7 →\n\n\nBy the end of this session, students can build a question-answering assistant over company documents, make it cite its sources, measure whether it retrieves the right passages, and decide when RAG is the right tool.\n\n\n\nRAG is context engineering for information that does not fit in the window, or that changes. It is still in every 2026 syllabus, but as one part of context and agents, not the center of the course (CME 295 L7, CS224N, CS329Z L3).\n\n\n\nWhy RAG\n\nThe model does not know your private, recent or detailed documents.\nGrounding answers in sources, with citations a manager can check.\n\nThe pipeline, step by step\n\nIngest and parse documents (PDF, Word, web pages), and why tables and scanned PDFs are hard.\nChunking: splitting documents into passages, with size, overlap and keeping section titles.\nEmbeddings (free models from the Hub) and a vector store (Chroma).\nRetrieval: keyword search vs. semantic search vs. hybrid search, plus reranking.\nMetadata filters: company, year, department, access rights.\nGeneration: “answer only from these passages and cite them”.\n\nModern variants\n\nAgentic RAG: retrieval becomes a tool the model calls when needed, with query rewriting.\nRAG vs. long context vs. fine-tuning: a decision table.\n\nEvaluating RAG\n\nRetrieval quality: did the right passage come back (recall@k)?\nAnswer quality: is the answer supported by the passages (faithfulness), and does it answer the question (relevance)?\n\nEnterprise reality\n\nCommon failures: bad chunking, outdated documents, duplicated versions, tables.\nDocument permissions: users must only retrieve what they are allowed to see.\nKeeping the index fresh.\n\n\n\n\n\n\n\nTime\nActivity\n\n\n\n\n0:00 to 0:50\nConcepts: pipeline and variants\n\n\n0:50 to 1:05\nConcepts: evaluation and enterprise reality\n\n\n1:05 to 1:50\nHands-on (below)\n\n\n1:50 to 2:00\nProject checkpoint briefing\n\n\n\n\n\n\nStudents read, run and change it; no coding from scratch.\n\nIndex the 2022 annual reports (10-K) of AMD, American Express and Boeing from FinanceBench.\nAsk FinanceBench’s 21 questions about them, comparing keyword, semantic and hybrid search. The dataset includes the evidence passage for each one, so students can check whether retrieval found it.\nChange one setting (chunk size, number of passages, hybrid search on or off) and compare recall@k and answer accuracy.\n\n\n\n\n\n\n\nDataset\nWhy it fits\nLicense\n\n\n\n\nPatronusAI/financebench\n150 questions about public companies’ SEC filings, each with the correct answer and the evidence passage. The PDFs are in the FinanceBench GitHub repository\nCC BY-NC 4.0 (fine for teaching, not for commercial use)\n\n\n\n\n\n\n\nStanford CS329T syllabus: public slides on building and evaluating RAG.\nStanford CS329Z, lecture 3 (RAG and agentic RAG).\nHF Agents Course, unit 3 (agentic RAG).\nChroma: getting started.\n\n\n\n\n\nDataCamp: Retrieval Augmented Generation (RAG) with LangChain (3 h).\n\n\n\n\nM3 is due at the end of this week: context engineering and RAG over the team’s own documents, reporting recall@k on their test set. See the project guide.\n\n← Session 5 · Overview · Session 7 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "6 · Retrieval-augmented generation"
     ]
@@ -827,7 +827,7 @@
     "section": "",
     "text": "RAG is context engineering for information that does not fit in the window, or that changes. It is still in every 2026 syllabus, but as one part of context and agents, not the center of the course (CME 295 L7, CS224N, CS329Z L3).",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "6 · Retrieval-augmented generation"
     ]
@@ -839,7 +839,7 @@
     "section": "",
     "text": "Why RAG\n\nThe model does not know your private, recent or detailed documents.\nGrounding answers in sources, with citations a manager can check.\n\nThe pipeline, step by step\n\nIngest and parse documents (PDF, Word, web pages), and why tables and scanned PDFs are hard.\nChunking: splitting documents into passages, with size, overlap and keeping section titles.\nEmbeddings (free models from the Hub) and a vector store (Chroma).\nRetrieval: keyword search vs. semantic search vs. hybrid search, plus reranking.\nMetadata filters: company, year, department, access rights.\nGeneration: “answer only from these passages and cite them”.\n\nModern variants\n\nAgentic RAG: retrieval becomes a tool the model calls when needed, with query rewriting.\nRAG vs. long context vs. fine-tuning: a decision table.\n\nEvaluating RAG\n\nRetrieval quality: did the right passage come back (recall@k)?\nAnswer quality: is the answer supported by the passages (faithfulness), and does it answer the question (relevance)?\n\nEnterprise reality\n\nCommon failures: bad chunking, outdated documents, duplicated versions, tables.\nDocument permissions: users must only retrieve what they are allowed to see.\nKeeping the index fresh.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "6 · Retrieval-augmented generation"
     ]
@@ -851,7 +851,7 @@
     "section": "",
     "text": "Time\nActivity\n\n\n\n\n0:00 to 0:50\nConcepts: pipeline and variants\n\n\n0:50 to 1:05\nConcepts: evaluation and enterprise reality\n\n\n1:05 to 1:50\nHands-on (below)\n\n\n1:50 to 2:00\nProject checkpoint briefing",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "6 · Retrieval-augmented generation"
     ]
@@ -863,7 +863,7 @@
     "section": "",
     "text": "Students read, run and change it; no coding from scratch.\n\nIndex the 2022 annual reports (10-K) of AMD, American Express and Boeing from FinanceBench.\nAsk FinanceBench’s 21 questions about them, comparing keyword, semantic and hybrid search. The dataset includes the evidence passage for each one, so students can check whether retrieval found it.\nChange one setting (chunk size, number of passages, hybrid search on or off) and compare recall@k and answer accuracy.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "6 · Retrieval-augmented generation"
     ]
@@ -875,7 +875,7 @@
     "section": "",
     "text": "Dataset\nWhy it fits\nLicense\n\n\n\n\nPatronusAI/financebench\n150 questions about public companies’ SEC filings, each with the correct answer and the evidence passage. The PDFs are in the FinanceBench GitHub repository\nCC BY-NC 4.0 (fine for teaching, not for commercial use)",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "6 · Retrieval-augmented generation"
     ]
@@ -887,7 +887,7 @@
     "section": "",
     "text": "Stanford CS329T syllabus: public slides on building and evaluating RAG.\nStanford CS329Z, lecture 3 (RAG and agentic RAG).\nHF Agents Course, unit 3 (agentic RAG).\nChroma: getting started.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "6 · Retrieval-augmented generation"
     ]
@@ -899,7 +899,7 @@
     "section": "",
     "text": "DataCamp: Retrieval Augmented Generation (RAG) with LangChain (3 h).",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "6 · Retrieval-augmented generation"
     ]
@@ -911,7 +911,7 @@
     "section": "",
     "text": "M3 is due at the end of this week: context engineering and RAG over the team’s own documents, reporting recall@k on their test set. See the project guide.\n\n← Session 5 · Overview · Session 7 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "6 · Retrieval-augmented generation"
     ]
@@ -923,7 +923,7 @@
     "section": "",
     "text": "Module 2 · Working with LLMs: engineer and measure the inputs and outputs · 2 hours\n← Session 3 · Overview · Session 5 →\n\n\nBy the end of this session, students can build a test set for an LLM task, choose the right metric for it, tell a real improvement from random noise, weigh quality against cost and speed, and present the result as a one-page scorecard a manager can act on.\n\n\n\nEvery session after this one asks the same question: is this change better? A better prompt (session 5), retrieval (session 6), tools (session 7), an agent (sessions 8 and 9). Without a method, the answer is an impression from a few examples. This session gives that method before students start changing things, so every comparison from week 3 on has a method behind it.\nAn evaluation does three jobs in a company: it helps choose between options (which model, which prompt, which design), it decides whether a system is good enough to launch, and it catches when quality drops. Industry data shows the gap: 87% of teams run evaluations, but only 12% are very confident they would catch a drop in quality (see evidence).\nThis is also where business analytics students have an edge. Test sets, metrics and confidence intervals are things they already know from machine learning and statistics; here they apply them to a new kind of system. Session 11 returns to evaluation for what only makes sense once the full app exists: LLM judges, agents and monitoring.\n\n\n\nWhy LLM systems need evaluation\n\nThe same input can give different outputs, and small wording changes can change results.\nA demo shows the best case; an evaluation shows the typical and the worst case.\nThe three jobs of an evaluation: choose, decide to launch, catch regressions.\nPublic benchmarks and leaderboards vs. your own task: why the top-ranked model may not be the best for you.\n\nBuilding a test set\n\nWhere examples come from: labeled datasets, real (anonymized) cases, edge cases, and examples written by people who know the business.\nWriting down what “correct” means before testing: labels or reference answers.\nDev set vs. test set: improve prompts on the dev set, and use the test set only to report. The same overfitting idea students know from machine learning.\nHow many examples: start with 20 to 50, grow to a few hundred for decisions that matter.\nKeeping it representative (every category, easy and hard cases, rare but costly cases) and versioning it together with the prompts.\n\nChoosing the metric for the task\n\n\n\n\n\n\n\n\nType of task\nBusiness example\nMetric\n\n\n\n\nClassification and routing\nTicket category, news sentiment\nAccuracy, precision, recall, F1, confusion matrix\n\n\nExtraction and structured outputs\nFields from an email or invoice\nSchema compliance rate, field-level accuracy\n\n\nShort answers with one right answer\nA number from an annual report\nExact match, or a tolerance rule\n\n\nOpen-ended text\nSummaries, emails, chatbot answers\nRubrics scored by people or an LLM judge (introduced here, full treatment in session 11)\n\n\n\n\nNot all errors cost the same: missing an urgent complaint is worse than flagging a calm one. Weight the metric by business cost.\n\nQuality is not the only number\n\nCost per task and per month at business volume.\nLatency: how long the user waits.\nReliability: how often the call fails, times out, refuses or breaks the schema.\nQuality per dollar: a cheaper model that is 2 points less accurate may be the right business choice.\n\nIs the difference real? Statistics for LLM evaluation\n\nConfidence intervals for accuracy, and the bootstrap as a simple, general way to get them.\nWorked example: 91% vs. 88% on 50 examples is noise, because each interval is about ±8 points. With 1,000 examples the interval shrinks to about ±2 points, and the same gap starts to mean something.\nPaired comparisons: score both versions on the same examples, which detects smaller differences.\nRun-to-run variance: run the same setup more than once; even at temperature 0, outputs are not always identical.\nSample size: how many examples are needed to detect the difference that matters for the business.\nMultiple comparisons: trying 20 prompts and keeping the best one overstates its quality, which is why the test set stays untouched.\n\nError analysis: read the failures\n\nRead 20 to 50 failures by hand, group them into types, and fix the biggest group first.\nSome “errors” are in the test set itself (wrong or ambiguous labels): fix the data too.\n\nThe evaluation loop and the scorecard\n\nChange one thing → run on the dev set → read the failures → decide. Report on the test set only at milestones.\nA one-page scorecard for managers: quality with its confidence interval, cost per 1,000 tasks, latency, the top failure types, and a recommendation.\nEvery team keeps this scorecard all semester, and each later session adds a row: prompts (5), retrieval (6), tools (7), agents (8 and 9), the deployed app (10), judges and monitoring (11), security (12).\n\n\n\n\n\n\n\n\n\n\n\nTime\nActivity\n\n\n\n\n0:00 to 0:15\nHook: compare two models on 10 messages, then on 300, and see whether the winner holds\n\n\n0:15 to 0:55\nConcepts: test sets, metrics, cost and latency\n\n\n0:55 to 1:20\nConcepts: statistics and error analysis\n\n\n1:20 to 1:55\nHands-on (below)\n\n\n1:55 to 2:00\nM2 briefing: the scorecard each team will keep\n\n\n\n\n\n\nStudents read, run and change it; no coding from scratch.\n\nTake 27 bitext messages per category (297 in total) and split them into a dev set (99) and a test set (198), keeping every category in both.\nRun the session 3 extraction with two models: a larger hosted model and a cheaper or local one (Ollama).\nCompute accuracy, precision and recall per category, the confusion matrix, schema compliance, cost per 1,000 messages and average latency.\nBootstrap a 95% confidence interval for each model’s accuracy and for the paired difference between them.\nRead 20 errors, group them into types, and write one paragraph: which model would you launch, and why?\nFill in the scorecard template.\n\n\n\n\n\n\n\nDataset\nWhy it fits\nLicense\n\n\n\n\nbitext customer support dataset\nThe same data as session 3, so students measure a task they already built. The true category and intent labels make every metric computable\nCDLA-Sharing-1.0\n\n\nPolyAI/banking77 (homework 1B)\nStudents add a confidence interval to their prompting vs. fine-tuning comparison\nCC BY 4.0\n\n\n\n\n\n\n\nHamel Husain, Your AI Product Needs Evals: the practical case for test sets and error analysis, from a practitioner.\nClaude docs: Define success criteria and build evaluations: how to turn “it should be good” into measurable criteria and test cases.\nEugene Yan, Task-Specific LLM Evals that Do & Don’t Work: which metrics work for classification, extraction and summarization.\nscikit-learn: metrics and scoring: accuracy, precision, recall, F1 and the confusion matrix.\nFor instructors: Stanford CS329T syllabus, a course built around evaluation, and Stanford CS224N, assignment 4 on LLM benchmarking and evaluation.\n\n\n\n\n\nRead Hamel Husain’s post above (about 30 minutes) and bring one example of an AI tool that gave you a wrong answer.\n\n\n\n\nM2 is due at the end of this week: a baseline on the team’s own data (a Hub model vs. an API model), a structured output schema, a dev set and a test set (at least 20 test examples to start, grown during the semester), and the first scorecard with confidence intervals. Homework 1 is due too. See the project guide.\n\n← Session 3 · Overview · Session 5 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "4 · Evaluation foundations"
     ]
@@ -935,7 +935,7 @@
     "section": "",
     "text": "Every session after this one asks the same question: is this change better? A better prompt (session 5), retrieval (session 6), tools (session 7), an agent (sessions 8 and 9). Without a method, the answer is an impression from a few examples. This session gives that method before students start changing things, so every comparison from week 3 on has a method behind it.\nAn evaluation does three jobs in a company: it helps choose between options (which model, which prompt, which design), it decides whether a system is good enough to launch, and it catches when quality drops. Industry data shows the gap: 87% of teams run evaluations, but only 12% are very confident they would catch a drop in quality (see evidence).\nThis is also where business analytics students have an edge. Test sets, metrics and confidence intervals are things they already know from machine learning and statistics; here they apply them to a new kind of system. Session 11 returns to evaluation for what only makes sense once the full app exists: LLM judges, agents and monitoring.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "4 · Evaluation foundations"
     ]
@@ -947,7 +947,7 @@
     "section": "",
     "text": "Why LLM systems need evaluation\n\nThe same input can give different outputs, and small wording changes can change results.\nA demo shows the best case; an evaluation shows the typical and the worst case.\nThe three jobs of an evaluation: choose, decide to launch, catch regressions.\nPublic benchmarks and leaderboards vs. your own task: why the top-ranked model may not be the best for you.\n\nBuilding a test set\n\nWhere examples come from: labeled datasets, real (anonymized) cases, edge cases, and examples written by people who know the business.\nWriting down what “correct” means before testing: labels or reference answers.\nDev set vs. test set: improve prompts on the dev set, and use the test set only to report. The same overfitting idea students know from machine learning.\nHow many examples: start with 20 to 50, grow to a few hundred for decisions that matter.\nKeeping it representative (every category, easy and hard cases, rare but costly cases) and versioning it together with the prompts.\n\nChoosing the metric for the task\n\n\n\n\n\n\n\n\nType of task\nBusiness example\nMetric\n\n\n\n\nClassification and routing\nTicket category, news sentiment\nAccuracy, precision, recall, F1, confusion matrix\n\n\nExtraction and structured outputs\nFields from an email or invoice\nSchema compliance rate, field-level accuracy\n\n\nShort answers with one right answer\nA number from an annual report\nExact match, or a tolerance rule\n\n\nOpen-ended text\nSummaries, emails, chatbot answers\nRubrics scored by people or an LLM judge (introduced here, full treatment in session 11)\n\n\n\n\nNot all errors cost the same: missing an urgent complaint is worse than flagging a calm one. Weight the metric by business cost.\n\nQuality is not the only number\n\nCost per task and per month at business volume.\nLatency: how long the user waits.\nReliability: how often the call fails, times out, refuses or breaks the schema.\nQuality per dollar: a cheaper model that is 2 points less accurate may be the right business choice.\n\nIs the difference real? Statistics for LLM evaluation\n\nConfidence intervals for accuracy, and the bootstrap as a simple, general way to get them.\nWorked example: 91% vs. 88% on 50 examples is noise, because each interval is about ±8 points. With 1,000 examples the interval shrinks to about ±2 points, and the same gap starts to mean something.\nPaired comparisons: score both versions on the same examples, which detects smaller differences.\nRun-to-run variance: run the same setup more than once; even at temperature 0, outputs are not always identical.\nSample size: how many examples are needed to detect the difference that matters for the business.\nMultiple comparisons: trying 20 prompts and keeping the best one overstates its quality, which is why the test set stays untouched.\n\nError analysis: read the failures\n\nRead 20 to 50 failures by hand, group them into types, and fix the biggest group first.\nSome “errors” are in the test set itself (wrong or ambiguous labels): fix the data too.\n\nThe evaluation loop and the scorecard\n\nChange one thing → run on the dev set → read the failures → decide. Report on the test set only at milestones.\nA one-page scorecard for managers: quality with its confidence interval, cost per 1,000 tasks, latency, the top failure types, and a recommendation.\nEvery team keeps this scorecard all semester, and each later session adds a row: prompts (5), retrieval (6), tools (7), agents (8 and 9), the deployed app (10), judges and monitoring (11), security (12).",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "4 · Evaluation foundations"
     ]
@@ -959,7 +959,7 @@
     "section": "",
     "text": "Time\nActivity\n\n\n\n\n0:00 to 0:15\nHook: compare two models on 10 messages, then on 300, and see whether the winner holds\n\n\n0:15 to 0:55\nConcepts: test sets, metrics, cost and latency\n\n\n0:55 to 1:20\nConcepts: statistics and error analysis\n\n\n1:20 to 1:55\nHands-on (below)\n\n\n1:55 to 2:00\nM2 briefing: the scorecard each team will keep",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "4 · Evaluation foundations"
     ]
@@ -971,7 +971,7 @@
     "section": "",
     "text": "Students read, run and change it; no coding from scratch.\n\nTake 27 bitext messages per category (297 in total) and split them into a dev set (99) and a test set (198), keeping every category in both.\nRun the session 3 extraction with two models: a larger hosted model and a cheaper or local one (Ollama).\nCompute accuracy, precision and recall per category, the confusion matrix, schema compliance, cost per 1,000 messages and average latency.\nBootstrap a 95% confidence interval for each model’s accuracy and for the paired difference between them.\nRead 20 errors, group them into types, and write one paragraph: which model would you launch, and why?\nFill in the scorecard template.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "4 · Evaluation foundations"
     ]
@@ -983,7 +983,7 @@
     "section": "",
     "text": "Dataset\nWhy it fits\nLicense\n\n\n\n\nbitext customer support dataset\nThe same data as session 3, so students measure a task they already built. The true category and intent labels make every metric computable\nCDLA-Sharing-1.0\n\n\nPolyAI/banking77 (homework 1B)\nStudents add a confidence interval to their prompting vs. fine-tuning comparison\nCC BY 4.0",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "4 · Evaluation foundations"
     ]
@@ -995,7 +995,7 @@
     "section": "",
     "text": "Hamel Husain, Your AI Product Needs Evals: the practical case for test sets and error analysis, from a practitioner.\nClaude docs: Define success criteria and build evaluations: how to turn “it should be good” into measurable criteria and test cases.\nEugene Yan, Task-Specific LLM Evals that Do & Don’t Work: which metrics work for classification, extraction and summarization.\nscikit-learn: metrics and scoring: accuracy, precision, recall, F1 and the confusion matrix.\nFor instructors: Stanford CS329T syllabus, a course built around evaluation, and Stanford CS224N, assignment 4 on LLM benchmarking and evaluation.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "4 · Evaluation foundations"
     ]
@@ -1007,7 +1007,7 @@
     "section": "",
     "text": "Read Hamel Husain’s post above (about 30 minutes) and bring one example of an AI tool that gave you a wrong answer.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "4 · Evaluation foundations"
     ]
@@ -1019,7 +1019,7 @@
     "section": "",
     "text": "M2 is due at the end of this week: a baseline on the team’s own data (a Hub model vs. an API model), a structured output schema, a dev set and a test set (at least 20 test examples to start, grown during the semester), and the first scorecard with confidence intervals. Homework 1 is due too. See the project guide.\n\n← Session 3 · Overview · Session 5 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "4 · Evaluation foundations"
     ]
@@ -1031,7 +1031,7 @@
     "section": "",
     "text": "Module 1 · LLM Foundations: understand the model · 2 hours\n← Session 1 · Overview · Session 3 →\n\n\nBy the end of this session, students can describe how a transformer turns text into a prediction, explain how a raw model becomes an assistant and why reasoning models cost more, and decide whether a business problem calls for prompting, retrieval, tools or fine-tuning.\n\n\n\nStudents should see how the model works before an API hides it. This one session covers what many courses spread over two or three lectures (the architecture, then training), because business analytics students need a mental model, not the math, and because only about 1 in 10 teams ever post-trains a model (see evidence). The focus is intuition and visuals; the equations live in an optional appendix. The session ends with the decision ladder, the rule students will use all semester.\n\n\n\nPart 1 · From text to a prediction\nFrom words to meaning in context\n\nEmbeddings recap, and why one vector per word is not enough (“bank” of a river vs. a bank account).\nAttention as a weighted lookup: each word asks a question (query), the other words offer labels (keys) and content (values). Analogy: a search engine inside the sentence.\nSelf-attention: every word looks at every other word to update its meaning.\nCausal masking: a GPT cannot peek at future words, which is why it writes left to right.\nMulti-head attention: several “perspectives” at once (grammar, topic, who-refers-to-whom).\nPositional information: how the model knows word order.\n\nThe transformer, as one diagram\n\nAttention + feed-forward layer + shortcuts (residual connections) + normalization, stacked many times.\nWhat “a 7-billion-parameter model” means and why size matters.\nGPT end to end: text → tokens → embeddings → transformer blocks → probabilities for the next token → sampling.\n\nArchitecture choices that show up in business decisions\n\nWhy long context is expensive (attention grows with the length of the text).\nEncoder models (BERT-style, good for classification and embeddings) vs. decoder models (GPT-style, good for generation).\nMixture-of-experts in one slide: big models that only use part of themselves per token.\n\nPart 2 · From a raw model to an assistant\nPretraining: how a model learns language\n\nWeb-scale text and one objective: make the right next token more likely.\nScaling laws in one picture: more data, parameters and compute give better models, at a steep cost.\nWhy almost no company trains a model from scratch: cost, data and talent.\n\nPost-training\n\nInstruction tuning (supervised fine-tuning): teaching the model to follow instructions.\nPreference alignment (RLHF, DPO), as intuition: teaching the model which answers people prefer.\nBase model vs. instruct model: same knowledge, different behavior.\n\nReasoning models\n\n“Thinking before answering”: chain of thought and test-time compute.\nHow they are trained (reinforcement learning on problems with checkable answers), at intuition level.\nThe trade-off: better accuracy on hard problems vs. higher cost and latency. When it is worth paying for.\n\nFine-tuning for business\n\nWhat it is good for: consistent format or tone, narrow classification, smaller and cheaper models.\nWhat it is not good for: adding new knowledge (that is what retrieval is for).\nFull fine-tuning vs. parameter-efficient fine-tuning (LoRA), in one slide.\nData needs and privacy risks of training on company data.\n\nThe decision ladder (used all semester)\n\nPrompt → add knowledge (retrieval) → add tools → fine-tune → train. Climb only when the step below fails on a measured test, which is what session 4 teaches.\n\n\n\n\n\n\n\nTime\nActivity\n\n\n\n\n0:00 to 0:15\nInteractive demo with Transformer Explainer: type a sentence, watch the next-token probabilities change\n\n\n0:15 to 0:50\nPart 1: from text to a prediction, with visuals\n\n\n0:50 to 1:25\nPart 2: from a raw model to an assistant, with a 5-minute look at nanochat, one repository that shows the whole pipeline from pretraining to chat model\n\n\n1:25 to 1:50\nHands-on (below)\n\n\n1:50 to 2:00\nDecision ladder on three business cases, and homework 1 briefing\n\n\n\n\n\n\nStudents read, run and change it; no coding from scratch.\n\nCompute attention by hand on three toy word vectors, then plot GPT-2’s real attention weights for a business sentence as a heat map. Change the layer, the head and the sentence.\nAsk the same five questions to a small base model and its instruct version from the Hub. Compare the answers and explain the difference with post-training.\n\n\n\n\n\n\n\nDataset\nWhy it fits\nLicense\n\n\n\n\nSample text from the Raschka repository (in class and homework 1A)\nThe session is about the mechanism, so a short text is enough\nPublic domain text\n\n\nPolyAI/banking77 (homework 1B)\nIntent classification is a typical narrow task where fine-tuning can beat prompting on cost\nCC BY 4.0\n\n\n\n\n\n\n\n3Blue1Brown, Attention in transformers, visually explained.\nTransformer Explainer: an interactive GPT-2 in the browser.\nLLM Visualization: a 3D walk through a GPT, step by step.\nRaschka, Build a Large Language Model (From Scratch), chapters 3 to 5 (code).\nRaschka slides: From Conventional LLMs to Reasoning Models to Agents (Aug 2026), and rasbt/reasoning-from-scratch.\nHF LLM Course, chapter 11 (supervised fine-tuning and LoRA) and chapter 12 (reasoning models).\nHugging Face smol course: small, free fine-tuning lessons.\nFor instructors: Stanford CME 295, lectures 1 to 4.\nOptional, for students who want to go deeper: Karpathy, Neural Networks: Zero to Hero, “Let’s build GPT”.\n\n\n\n\n\nDataCamp: Introduction to LLMs in Python (3 h).\n\n\n\n\nTwo guided notebooks, not coding from scratch. The same for everyone.\n1A · A small GPT (notebook · open in Colab). Students run a small GPT built from Raschka’s code (chapters 4 and 5) and train it briefly on the sample text, then:\n\nchange two settings (for example, number of layers and training steps) and report what happens to quality and training time;\nwrite one paragraph explaining each component of the model in business language, as if to a manager.\n\nThe book’s code runs on a regular laptop; no GPU is needed.\n1B · Prompting vs. fine-tuning on a business task (notebook · open in Colab):\n\nclassify 200 banking77 queries by prompting a small model;\nfine-tune a small model (DistilBERT) on 3,000 labeled queries;\ncompare accuracy (with a confidence interval, from session 4), time and estimated cost, and recommend one option in a half-page memo.\n\n\n\n\nM1 is due at the end of this week. See the project guide.\n\n← Session 1 · Overview · Session 3 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 1 · Foundations",
       "2 · How LLMs are built"
     ]
@@ -1043,7 +1043,7 @@
     "section": "",
     "text": "Students should see how the model works before an API hides it. This one session covers what many courses spread over two or three lectures (the architecture, then training), because business analytics students need a mental model, not the math, and because only about 1 in 10 teams ever post-trains a model (see evidence). The focus is intuition and visuals; the equations live in an optional appendix. The session ends with the decision ladder, the rule students will use all semester.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 1 · Foundations",
       "2 · How LLMs are built"
     ]
@@ -1055,7 +1055,7 @@
     "section": "",
     "text": "Part 1 · From text to a prediction\nFrom words to meaning in context\n\nEmbeddings recap, and why one vector per word is not enough (“bank” of a river vs. a bank account).\nAttention as a weighted lookup: each word asks a question (query), the other words offer labels (keys) and content (values). Analogy: a search engine inside the sentence.\nSelf-attention: every word looks at every other word to update its meaning.\nCausal masking: a GPT cannot peek at future words, which is why it writes left to right.\nMulti-head attention: several “perspectives” at once (grammar, topic, who-refers-to-whom).\nPositional information: how the model knows word order.\n\nThe transformer, as one diagram\n\nAttention + feed-forward layer + shortcuts (residual connections) + normalization, stacked many times.\nWhat “a 7-billion-parameter model” means and why size matters.\nGPT end to end: text → tokens → embeddings → transformer blocks → probabilities for the next token → sampling.\n\nArchitecture choices that show up in business decisions\n\nWhy long context is expensive (attention grows with the length of the text).\nEncoder models (BERT-style, good for classification and embeddings) vs. decoder models (GPT-style, good for generation).\nMixture-of-experts in one slide: big models that only use part of themselves per token.\n\nPart 2 · From a raw model to an assistant\nPretraining: how a model learns language\n\nWeb-scale text and one objective: make the right next token more likely.\nScaling laws in one picture: more data, parameters and compute give better models, at a steep cost.\nWhy almost no company trains a model from scratch: cost, data and talent.\n\nPost-training\n\nInstruction tuning (supervised fine-tuning): teaching the model to follow instructions.\nPreference alignment (RLHF, DPO), as intuition: teaching the model which answers people prefer.\nBase model vs. instruct model: same knowledge, different behavior.\n\nReasoning models\n\n“Thinking before answering”: chain of thought and test-time compute.\nHow they are trained (reinforcement learning on problems with checkable answers), at intuition level.\nThe trade-off: better accuracy on hard problems vs. higher cost and latency. When it is worth paying for.\n\nFine-tuning for business\n\nWhat it is good for: consistent format or tone, narrow classification, smaller and cheaper models.\nWhat it is not good for: adding new knowledge (that is what retrieval is for).\nFull fine-tuning vs. parameter-efficient fine-tuning (LoRA), in one slide.\nData needs and privacy risks of training on company data.\n\nThe decision ladder (used all semester)\n\nPrompt → add knowledge (retrieval) → add tools → fine-tune → train. Climb only when the step below fails on a measured test, which is what session 4 teaches.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 1 · Foundations",
       "2 · How LLMs are built"
     ]
@@ -1067,7 +1067,7 @@
     "section": "",
     "text": "Time\nActivity\n\n\n\n\n0:00 to 0:15\nInteractive demo with Transformer Explainer: type a sentence, watch the next-token probabilities change\n\n\n0:15 to 0:50\nPart 1: from text to a prediction, with visuals\n\n\n0:50 to 1:25\nPart 2: from a raw model to an assistant, with a 5-minute look at nanochat, one repository that shows the whole pipeline from pretraining to chat model\n\n\n1:25 to 1:50\nHands-on (below)\n\n\n1:50 to 2:00\nDecision ladder on three business cases, and homework 1 briefing",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 1 · Foundations",
       "2 · How LLMs are built"
     ]
@@ -1079,7 +1079,7 @@
     "section": "",
     "text": "Students read, run and change it; no coding from scratch.\n\nCompute attention by hand on three toy word vectors, then plot GPT-2’s real attention weights for a business sentence as a heat map. Change the layer, the head and the sentence.\nAsk the same five questions to a small base model and its instruct version from the Hub. Compare the answers and explain the difference with post-training.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 1 · Foundations",
       "2 · How LLMs are built"
     ]
@@ -1091,7 +1091,7 @@
     "section": "",
     "text": "Dataset\nWhy it fits\nLicense\n\n\n\n\nSample text from the Raschka repository (in class and homework 1A)\nThe session is about the mechanism, so a short text is enough\nPublic domain text\n\n\nPolyAI/banking77 (homework 1B)\nIntent classification is a typical narrow task where fine-tuning can beat prompting on cost\nCC BY 4.0",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 1 · Foundations",
       "2 · How LLMs are built"
     ]
@@ -1103,7 +1103,7 @@
     "section": "",
     "text": "3Blue1Brown, Attention in transformers, visually explained.\nTransformer Explainer: an interactive GPT-2 in the browser.\nLLM Visualization: a 3D walk through a GPT, step by step.\nRaschka, Build a Large Language Model (From Scratch), chapters 3 to 5 (code).\nRaschka slides: From Conventional LLMs to Reasoning Models to Agents (Aug 2026), and rasbt/reasoning-from-scratch.\nHF LLM Course, chapter 11 (supervised fine-tuning and LoRA) and chapter 12 (reasoning models).\nHugging Face smol course: small, free fine-tuning lessons.\nFor instructors: Stanford CME 295, lectures 1 to 4.\nOptional, for students who want to go deeper: Karpathy, Neural Networks: Zero to Hero, “Let’s build GPT”.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 1 · Foundations",
       "2 · How LLMs are built"
     ]
@@ -1115,7 +1115,7 @@
     "section": "",
     "text": "DataCamp: Introduction to LLMs in Python (3 h).",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 1 · Foundations",
       "2 · How LLMs are built"
     ]
@@ -1127,7 +1127,7 @@
     "section": "",
     "text": "Two guided notebooks, not coding from scratch. The same for everyone.\n1A · A small GPT (notebook · open in Colab). Students run a small GPT built from Raschka’s code (chapters 4 and 5) and train it briefly on the sample text, then:\n\nchange two settings (for example, number of layers and training steps) and report what happens to quality and training time;\nwrite one paragraph explaining each component of the model in business language, as if to a manager.\n\nThe book’s code runs on a regular laptop; no GPU is needed.\n1B · Prompting vs. fine-tuning on a business task (notebook · open in Colab):\n\nclassify 200 banking77 queries by prompting a small model;\nfine-tune a small model (DistilBERT) on 3,000 labeled queries;\ncompare accuracy (with a confidence interval, from session 4), time and estimated cost, and recommend one option in a half-page memo.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 1 · Foundations",
       "2 · How LLMs are built"
     ]
@@ -1139,7 +1139,7 @@
     "section": "",
     "text": "M1 is due at the end of this week. See the project guide.\n\n← Session 1 · Overview · Session 3 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 1 · Foundations",
       "2 · How LLMs are built"
     ]
@@ -1151,7 +1151,7 @@
     "section": "",
     "text": "← Back to overview\n\nTool stack\nThe principle is one tool per job, with code written so the provider can be swapped.\n\n\n\nJob\nTool\nSessions\nPriority\n\n\n\n\nCore language\nPython + PyTorch\nAll; PyTorch only in session 2 and homework 1\nEssential\n\n\nModels, datasets, demos\nHugging Face free tier: transformers, datasets, Hub, ZeroGPU Spaces (see what is free)\n1 to 6, 9 to 12\nEssential (course backbone)\n\n\nHosted LLM\nOne provider: OpenAI or Claude, paid from the course budget\n3 onward\nEssential\n\n\nLocal models (free)\nOllama\n3 onward\nEssential\n\n\nStructured outputs\nPydantic\n3 onward\nEssential\n\n\nEvaluation\npandas, scikit-learn metrics and a simple bootstrap; no extra evaluation tool\n4 onward\nEssential\n\n\nVector store\nChroma\n6\nEssential\n\n\nAgent framework\nLangGraph\n8\nEssential (the only framework)\n\n\nTool protocol\nMCP Python SDK\n7 onward\nEssential\n\n\nApp and deployment\nGradio and Streamlit, in one app template; published on Streamlit Community Cloud (apps that call an API) or a ZeroGPU Space (apps that run a Hub model)\n10\nEssential\n\n\nPrompt playgrounds\nClaude Console Workbench, OpenAI Playground\n5\nDemo\n\n\nLow code\nCopilot Studio\n12\nInstructor demo (needs a Microsoft license)\n\n\nCoding agents\nClaude Code, Codex, GitHub Copilot\n10\nAllowed for the project\n\n\nNot used\nHugging Face Inference Providers (no free credits), CrewAI, n8n, a second agent framework\n\nOptional at most\n\n\n\nWhy LangGraph over the OpenAI Agents SDK: it does not tie the course to one model provider. LangChain v1 is now built on top of it, and DataCamp offers supporting courses that students can take as pre-work.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Running the course",
       "Tool stack"
     ]
@@ -1163,7 +1163,7 @@
     "section": "",
     "text": "← Back to overview\n\nLogistics checklist before the semester\n\n\n\nWhen\nTask\nWhy\n\n\n\n\nDec to Jan\nCreate a Gradio Space with a brand-new free HF account\nTo confirm the current free tier before promising deployment\n\n\nJan\nAsk Hugging Face what compute HF for Classrooms includes, and create the class org\nThe page offers free classrooms but does not state the compute. Academia Hub requires 250+ seats, which is a university-level decision\n\n\nJan\nRequest a DataCamp Classroom and confirm eligibility\nDataCamp pledged free access for teachers and students in 2026, which covers the pre-work\n\n\nJan\nChoose one API provider and secure a budget (school credits, education programs)\nHF Inference Providers has no free credits on free accounts (pricing); Ollama covers local work at no cost. See what is free\n\n\nFeb, or session 1 at the latest\nStudents create and verify HF accounts\nFree ZeroGPU Spaces need an account older than 30 days by session 10\n\n\nFeb\nFinish the reference implementation (Acme Outdoor) and run every notebook once with the real data and the chosen provider\nThe notebooks were tested offline with simulated model answers; a real run confirms timings, costs and model quality\n\n\nWeekly\nRelease the lab notebook and the milestone brief\nKeeps the project rhythm",
     "crumbs": [
-      "Overview",
+      "Home",
       "Running the course",
       "Logistics"
     ]
@@ -1175,7 +1175,7 @@
     "section": "",
     "text": "← Back to overview",
     "crumbs": [
-      "Overview",
+      "Home",
       "Running the course",
       "Grading"
     ]
@@ -1187,7 +1187,7 @@
     "section": "How milestones are graded",
     "text": "How milestones are graded\nEach milestone is a one-page PDF plus a repository link (see the template). Suggested rubric, 10 points each:\n\n\n\n\n\n\n\nCriterion\nPoints\n\n\n\n\nThe week’s technique works on the team’s own data\n4\n\n\nAn evaluation number is reported on the team’s test set, with its confidence interval\n3\n\n\nDecisions and trade-offs are explained in one paragraph\n2\n\n\nRepository runs from the README\n1",
     "crumbs": [
-      "Overview",
+      "Home",
       "Running the course",
       "Grading"
     ]
@@ -1199,7 +1199,7 @@
     "section": "What the final project is graded on",
     "text": "What the final project is graded on\n\nA clear business problem and value proposition.\nAn architecture that fits the problem. Multi-agent is not required; a well-justified simple design scores well.\nIntegration with external data, knowledge or tools.\nA systematic evaluation.\nCost, reliability, security and limitations.\nA working interface.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Running the course",
       "Grading"
     ]
@@ -1211,7 +1211,7 @@
     "section": "",
     "text": "← Back to overview",
     "crumbs": [
-      "Overview",
+      "Home",
       "Design and evidence",
       "Design decisions"
     ]
@@ -1223,7 +1223,7 @@
     "section": "What the 2026 benchmarks show",
     "text": "What the 2026 benchmarks show\nAcross the courses reviewed in benchmarks (Stanford CME 295, CS224N, CS329T, CS329Z, Berkeley Agentic AI, NYU Stern) three shifts stand out:\n\nRAG is now one part of context engineering, not the center of the course. CME 295 covers RAG, tool calling, MCP and harnesses in a single agents lecture.\nStudents build things by hand before using a framework. CS329Z builds RAG, tool use and the agent loop from scratch before teaching DSPy and LangGraph.\nEvaluation is a recurring habit, not a single lecture. CS329Z gives it three to four lectures, and CS329T is built around it.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Design and evidence",
       "Design decisions"
     ]
@@ -1235,7 +1235,7 @@
     "section": "Why this order",
     "text": "Why this order\nThe rule: each session uses what the one before it built, and nothing is changed before it can be measured.\n\n\n\n\n\n\n\n\n\n#\nSession\nNeeds from before\nGives to what comes next\n\n\n\n\n1\nIntroduction to LLMs\nPython, statistics, introductory machine learning\nA shared vocabulary: tokens, embeddings, context window, sampling\n\n\n2\nHow LLMs are built\nThe vocabulary from session 1\nA mental model of how the model works, and the decision ladder\n\n\n3\nAPIs and structured outputs\nKnowing what a model is and what it costs\nLLM output as a table: the first baseline\n\n\n4\nEvaluation foundations\nA baseline to measure\nThe test set, metrics, confidence intervals and scorecard used by every later session\n\n\n5\nPrompt and context engineering\nA way to tell if one prompt beats another\nBetter context, and the first measured improvement\n\n\n6\nRAG\nContext engineering (retrieval fills the context)\nKnowledge from documents, measured with recall@k\n\n\n7\nTools, agent loop and MCP\nStructured outputs (tool arguments are schemas) and context\nAn agent in plain Python\n\n\n8\nAgent harness\nThe bare agent\nA reliable agent: state, guardrails, retries and tracing\n\n\n9\nWorkflows and loops\nAgents and the harness\nThe choice between workflow, agent and loop, made on accuracy per dollar\n\n\n10\nBuild and deploy\nA working system\nA deployed app that logs every request\n\n\n11\nEvaluating apps and agents\nA deployed app and its traces\nLLM judges, agent evaluation and monitoring\n\n\n12\nEnterprise AI\nKnowing what can go wrong\nSecurity, governance and build vs. buy\n\n\n\nThree choices about the order deserve an explanation.\n1. Foundations take two sessions, not three. The architecture and training are joined in session 2, taught with intuition and visuals. The theory order follows CME 295 (architecture, then training, then reasoning), but compressed: in industry, 85% of production agents are custom code on direct API calls, 70% use models with no fine-tuning, and only 10% of builders post-train (see evidence). Business analytics students need to understand the model well enough to make good decisions, not to build one. Students who want more can follow Karpathy or Raschka, and homework 1 gives everyone hands-on time with a small GPT and with fine-tuning.\n2. Evaluation comes in week 2, right after the first LLM calls. Every session from 5 to 9 asks students to compare a new version with the old one on their test set. If evaluation were taught at the end, five weeks of “is it better?” would be answered by impression. Teaching the foundations in session 4 gives the weekly habit a method: dev and test sets, the right metric, confidence intervals and error analysis. It also fits the project: M2 (end of week 2) becomes the baseline, test set and scorecard that every later milestone reuses. Industry shows why this matters: 87% of teams run evaluations, but only 12% are very confident they would catch a drop in quality.\n3. Evaluation returns in week 6, for what only makes sense at the end. LLM judges for open-ended answers, agent trajectories, observability and monitoring after launch need a complete, deployed system. So evaluation is taught twice, which matches the benchmarks: CS329Z gives evaluation three to four lectures, and CS329T is built around it.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Design and evidence",
       "Design decisions"
     ]
@@ -1247,7 +1247,7 @@
     "section": "The nine decisions",
     "text": "The nine decisions\n\n\n\n#\nDecision\nInstead of\nWhy\n\n\n\n\n1\nTheory first, in one session. The transformer, training, post-training and reasoning are joined in session 2, intuition first\nTeaching APIs before the architecture, or spending two or three sessions on theory\nStudents should see the model before an API hides it, but business students need the mental model, not the math. Pretraining, post-training and adaptation are one story.\n\n\n2\nEvaluation is taught twice: foundations in session 4, full systems in session 11\nOne evaluation lecture near the end\nEvery later session is measured, so the method must come first. Judges, agents and monitoring need a finished app. See why this order.\n\n\n3\nPrompt engineering becomes prompt and context engineering\nPrompt tips\nThe useful skill is building, in code, the instructions, data, memory and tool results that a model receives (Anthropic).\n\n\n4\nRAG stays, modernized, as one session\nRAG as the backbone\nIt covers hybrid search, reranking, agentic RAG and when long context is enough.\n\n\n5\nThree agent sessions: tools and MCP, harness, workflows and loops\nOne agents lecture, or none\nAgents are mainstream in industry, but most production agents are simple, structured workflows (see evidence).\n\n\n6\nMCP is taught together with tool calling (session 7), at an introductory level\nMCP squeezed into the app-building session\nOne 2-hour session cannot cover MCP, integration and an app. Deeper MCP belongs in a follow-on agentic analytics course.\n\n\n7\nHands-on fine-tuning goes to homework\nA full fine-tuning lecture\nMost production teams use off-the-shelf models; the concept and a decision rule matter more than class time on training.\n\n\n8\n“Loop engineering” is taught as feedback loops, with a caveat\nBuilding a lecture around a new label\nThe term is spreading, but the only empirical study (Lulla et al., 2026) is about coding agents and finds no systematic evidence of benefits yet.\n\n\n9\nOne tool per job, code that works with any provider\n13+ tools, one vendor as the default\nEnterprise API spend shifted a lot in a single year. A 6-week course cannot afford setup time on many frameworks.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Design and evidence",
       "Design decisions"
     ]
@@ -1259,7 +1259,7 @@
     "section": "Two more choices",
     "text": "Two more choices\n\nLow code is a 45-minute demo, not a module. Many companies only allow Microsoft Copilot Studio, so students should see that the same four pieces (instructions, knowledge, tools, orchestration) exist there. One demo is enough once the concepts are clear.\nAgentic coding is part of building apps. Coding agents are the largest AI application market, and leading courses now teach how to build with them and how to review what they write.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Design and evidence",
       "Design decisions"
     ]
@@ -1271,7 +1271,7 @@
     "section": "What is deliberately left out",
     "text": "What is deliberately left out\nStatistical and forecasting agents, enterprise data integration in depth and analytical validation belong to a follow-on agentic analytics course. Keeping them out lets this course focus on the LLM itself and the system around it.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Design and evidence",
       "Design decisions"
     ]
@@ -1283,7 +1283,8 @@
     "section": "",
     "text": "What this is. A suggested design for a hypothetical graduate course on large language models for business analytics students. It is a proposal, not an official syllabus. It includes a session-by-session plan with linked material, the industry evidence behind each choice, a running project, a notebook for every hands-on session and a runnable agent lab.\nRead it as a website: danielregaladoumiami.github.io/llm-analytics-curriculum, rebuilt automatically from this repository.\n\n\n\n\n\n\nFormat: 12 sessions of 2 hours (2 per week for 6 weeks), plus final presentations.\nAudience: business analytics master’s students, not computer science or engineering. They know Python, statistics and introductory machine learning.\nApproach: understand the model, engineer the system, evaluate the solution. Each team applies every session to its own project, using notebooks they read, run and change.\nCost: free tools first (Hugging Face free tier, Colab, Ollama) plus one hosted LLM provider. See what is free.\n\n\n\n\n\nIf you are reviewing the design: read design decisions, then evidence.\nIf you are preparing a session: open its page, starting with session 1. Each one lists learning objectives, key topics, a suggested in-class plan, the hands-on notebook, data, resources, and the suggested homework or project checkpoint. What is free is explained once, in Hugging Face and data. Every link has been checked.\nIf you are budgeting the course: read Hugging Face and data.\nIf you want to see what a lab feels like: open any session’s notebook in Colab, or run the session 7 lab, which works offline in mock mode.\n\n\n\n\nPrep effort: 🟢 reuse common material · 🟡 update · 🔴 new preparation\n\n\n\nWeek\n#\nSession\nModule\nPrep\nSuggested project checkpoint\n\n\n\n\n1\n1\nIntroduction to LLMs and the ecosystem\n1 · Foundations\n🟢\n\n\n\n1\n2\nHow LLMs are built: the transformer, training and reasoning\n1 · Foundations\n🟡\nM1 proposal + dataset on HF Hub · HW1 released\n\n\n2\n3\nLLM APIs, model ecosystem and structured outputs\n2 · Working with LLMs\n🟡\n\n\n\n2\n4\nEvaluation foundations: how to know if it works\n2 · Working with LLMs\n🔴\nM2 baseline + test set + scorecard · HW1 due\n\n\n3\n5\nPrompt and context engineering\n2 · Working with LLMs\n🟡\n\n\n\n3\n6\nRetrieval-augmented generation\n2 · Working with LLMs\n🟢\nM3 context + RAG\n\n\n4\n7\nTool calling, the agent loop and MCP · lab\n3 · Agent Engineering\n🔴\n\n\n\n4\n8\nAgent harness engineering\n3 · Agent Engineering\n🔴\nM4 agent with tools + harness\n\n\n5\n9\nAgentic workflows and loop engineering\n3 · Agent Engineering\n🔴\n\n\n\n5\n10\nBuilding and deploying AI applications\n4 · Application Engineering\n🟡\nM5 workflow + deployed app\n\n\n6\n11\nEvaluating LLM apps and agents: judges, observability and reliability\n4 · Application Engineering\n🟡\n\n\n\n6\n12\nEnterprise AI: governance, security and low code\n4 · Application Engineering\n🟡\nM6 evaluation report + governance note\n\n\n7\n13\nFinal project presentations\n\n\nFinal\n\n\n\n\n\n\nThe order follows one rule: each session uses what the one before it built, and nothing is changed before it can be measured.\n\n\n\n\n\n\n\n\nSessions\nStep\nWhy here\n\n\n\n\n1 and 2\nUnderstand the model\nOne intuition-first foundations block. Business students need a mental model of how an LLM is built, not the math, and only about 1 in 10 teams ever post-trains a model, so the theory fits in two sessions instead of three.\n\n\n3 and 4\nMake the model produce data, then measure it\nStructured outputs turn text into a table. Evaluation comes right after, in week 2, so that every change from week 3 on is tested with numbers instead of impressions.\n\n\n5 to 9\nAdd one capability at a time\nContext, then retrieval, then tools, then the harness, then workflows. Each one is compared against the baseline on the same test set.\n\n\n10 and 11\nShip, then evaluate the whole system\nLLM judges, agent trajectories and monitoring only make sense once there is a deployed app.\n\n\n12\nClose with the organization\nSecurity, governance and build vs. buy, once students know what can go wrong.\n\n\n\nThe project milestones follow the same order: M2 (end of week 2) is the baseline, test set and scorecard that every later milestone reuses. The full reasoning, with the benchmarks and the industry data behind it, is in design decisions.\n\n\n\n.\n├── README.md                     ← you are here\n├── _quarto.yml                   the website version of this repository (Quarto)\n├── docs/\n│   ├── design-decisions.md       why this order and these topics\n│   ├── hugging-face-and-data.md  what is free, and the dataset used in each session\n│   ├── evidence.md               industry data and a worth-it rating per session\n│   ├── project.md                running project and weekly milestones\n│   ├── tool-stack.md             one tool per job\n│   ├── grading.md                suggested assessment\n│   ├── logistics.md              checklist before the semester\n│   └── benchmarks.md             comparable courses (Stanford, Berkeley, NYU Stern, HF...)\n├── sessions/\n│   ├── 01-intro-to-llms/ … 13-final-presentations/\n│   │   ├── README.md             topics, hands-on, sources, pre-work, milestone\n│   │   └── notebook.ipynb        the hands-on notebook (session 2 also has homework 1A and 1B; session 10 has an app template)\n├── labs/\n│   └── session-07-agent-from-scratch/   the session 7 lab (agent + MCP, offline mock mode)\n└── project/\n    ├── proposal-template.md\n    └── milestone-template.md\n\nLinks checked December 2026. Free tiers, versions and prices change quickly, so re-check tool-stack and logistics before the semester.\n\n\n\nThis repository uses two licenses:\n\nCourse content (this README and the sessions/, docs/ and project/ folders) is licensed under CC BY 4.0. See LICENSE. You may reuse and adapt it, including commercially, as long as you give credit and link back to this repository.\nCode and everything else in the labs/ folder is licensed under the MIT License. See labs/LICENSE. You may use it in any project, as long as you keep the copyright notice.",
     "crumbs": [
-      "Overview"
+      "Home",
+      "Schedule"
     ]
   },
   {
@@ -1293,7 +1294,8 @@
     "section": "",
     "text": "Format: 12 sessions of 2 hours (2 per week for 6 weeks), plus final presentations.\nAudience: business analytics master’s students, not computer science or engineering. They know Python, statistics and introductory machine learning.\nApproach: understand the model, engineer the system, evaluate the solution. Each team applies every session to its own project, using notebooks they read, run and change.\nCost: free tools first (Hugging Face free tier, Colab, Ollama) plus one hosted LLM provider. See what is free.",
     "crumbs": [
-      "Overview"
+      "Home",
+      "Schedule"
     ]
   },
   {
@@ -1303,7 +1305,8 @@
     "section": "",
     "text": "If you are reviewing the design: read design decisions, then evidence.\nIf you are preparing a session: open its page, starting with session 1. Each one lists learning objectives, key topics, a suggested in-class plan, the hands-on notebook, data, resources, and the suggested homework or project checkpoint. What is free is explained once, in Hugging Face and data. Every link has been checked.\nIf you are budgeting the course: read Hugging Face and data.\nIf you want to see what a lab feels like: open any session’s notebook in Colab, or run the session 7 lab, which works offline in mock mode.",
     "crumbs": [
-      "Overview"
+      "Home",
+      "Schedule"
     ]
   },
   {
@@ -1313,7 +1316,8 @@
     "section": "",
     "text": "Prep effort: 🟢 reuse common material · 🟡 update · 🔴 new preparation\n\n\n\nWeek\n#\nSession\nModule\nPrep\nSuggested project checkpoint\n\n\n\n\n1\n1\nIntroduction to LLMs and the ecosystem\n1 · Foundations\n🟢\n\n\n\n1\n2\nHow LLMs are built: the transformer, training and reasoning\n1 · Foundations\n🟡\nM1 proposal + dataset on HF Hub · HW1 released\n\n\n2\n3\nLLM APIs, model ecosystem and structured outputs\n2 · Working with LLMs\n🟡\n\n\n\n2\n4\nEvaluation foundations: how to know if it works\n2 · Working with LLMs\n🔴\nM2 baseline + test set + scorecard · HW1 due\n\n\n3\n5\nPrompt and context engineering\n2 · Working with LLMs\n🟡\n\n\n\n3\n6\nRetrieval-augmented generation\n2 · Working with LLMs\n🟢\nM3 context + RAG\n\n\n4\n7\nTool calling, the agent loop and MCP · lab\n3 · Agent Engineering\n🔴\n\n\n\n4\n8\nAgent harness engineering\n3 · Agent Engineering\n🔴\nM4 agent with tools + harness\n\n\n5\n9\nAgentic workflows and loop engineering\n3 · Agent Engineering\n🔴\n\n\n\n5\n10\nBuilding and deploying AI applications\n4 · Application Engineering\n🟡\nM5 workflow + deployed app\n\n\n6\n11\nEvaluating LLM apps and agents: judges, observability and reliability\n4 · Application Engineering\n🟡\n\n\n\n6\n12\nEnterprise AI: governance, security and low code\n4 · Application Engineering\n🟡\nM6 evaluation report + governance note\n\n\n7\n13\nFinal project presentations\n\n\nFinal",
     "crumbs": [
-      "Overview"
+      "Home",
+      "Schedule"
     ]
   },
   {
@@ -1323,7 +1327,8 @@
     "section": "",
     "text": "The order follows one rule: each session uses what the one before it built, and nothing is changed before it can be measured.\n\n\n\n\n\n\n\n\nSessions\nStep\nWhy here\n\n\n\n\n1 and 2\nUnderstand the model\nOne intuition-first foundations block. Business students need a mental model of how an LLM is built, not the math, and only about 1 in 10 teams ever post-trains a model, so the theory fits in two sessions instead of three.\n\n\n3 and 4\nMake the model produce data, then measure it\nStructured outputs turn text into a table. Evaluation comes right after, in week 2, so that every change from week 3 on is tested with numbers instead of impressions.\n\n\n5 to 9\nAdd one capability at a time\nContext, then retrieval, then tools, then the harness, then workflows. Each one is compared against the baseline on the same test set.\n\n\n10 and 11\nShip, then evaluate the whole system\nLLM judges, agent trajectories and monitoring only make sense once there is a deployed app.\n\n\n12\nClose with the organization\nSecurity, governance and build vs. buy, once students know what can go wrong.\n\n\n\nThe project milestones follow the same order: M2 (end of week 2) is the baseline, test set and scorecard that every later milestone reuses. The full reasoning, with the benchmarks and the industry data behind it, is in design decisions.",
     "crumbs": [
-      "Overview"
+      "Home",
+      "Schedule"
     ]
   },
   {
@@ -1333,7 +1338,8 @@
     "section": "",
     "text": ".\n├── README.md                     ← you are here\n├── _quarto.yml                   the website version of this repository (Quarto)\n├── docs/\n│   ├── design-decisions.md       why this order and these topics\n│   ├── hugging-face-and-data.md  what is free, and the dataset used in each session\n│   ├── evidence.md               industry data and a worth-it rating per session\n│   ├── project.md                running project and weekly milestones\n│   ├── tool-stack.md             one tool per job\n│   ├── grading.md                suggested assessment\n│   ├── logistics.md              checklist before the semester\n│   └── benchmarks.md             comparable courses (Stanford, Berkeley, NYU Stern, HF...)\n├── sessions/\n│   ├── 01-intro-to-llms/ … 13-final-presentations/\n│   │   ├── README.md             topics, hands-on, sources, pre-work, milestone\n│   │   └── notebook.ipynb        the hands-on notebook (session 2 also has homework 1A and 1B; session 10 has an app template)\n├── labs/\n│   └── session-07-agent-from-scratch/   the session 7 lab (agent + MCP, offline mock mode)\n└── project/\n    ├── proposal-template.md\n    └── milestone-template.md\n\nLinks checked December 2026. Free tiers, versions and prices change quickly, so re-check tool-stack and logistics before the semester.",
     "crumbs": [
-      "Overview"
+      "Home",
+      "Schedule"
     ]
   },
   {
@@ -1343,7 +1349,49 @@
     "section": "",
     "text": "This repository uses two licenses:\n\nCourse content (this README and the sessions/, docs/ and project/ folders) is licensed under CC BY 4.0. See LICENSE. You may reuse and adapt it, including commercially, as long as you give credit and link back to this repository.\nCode and everything else in the labs/ folder is licensed under the MIT License. See labs/LICENSE. You may use it in any project, as long as you keep the copyright notice.",
     "crumbs": [
-      "Overview"
+      "Home",
+      "Schedule"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Large Language Models for Business Analytics",
+    "section": "",
+    "text": "A suggested 12-session course for business analytics students: how large language models work, how to build with them, and how to tell whether what you built works.\nTwo sessions of 2 hours per week for 6 weeks, then final presentations. Every hands-on session has a notebook students read, run and change, using free tools first. It is a proposal, not an official syllabus.\nSee the schedule Why this order Browse the notebooks",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#the-course-week-by-week",
+    "href": "index.html#the-course-week-by-week",
+    "title": "Large Language Models for Business Analytics",
+    "section": "The course, week by week",
+    "text": "The course, week by week\nFour modules, in this order: each one uses what the one before it built. Teams apply every session to their own project, and hand in one milestone a week.\n\n\nWeek 1\n\nFoundations\nUnderstand the model.\n\nIntroduction to LLMs\nHow LLMs are built\n\nMilestone M1: project proposal and dataset. Homework 1 starts.\n\n\n\nWeeks 2 and 3\n\nWorking with LLMs\nTurn model output into data, and measure it.\n\nAPIs and structured outputs\nEvaluation foundations\nPrompt and context engineering\nRetrieval-augmented generation\n\nMilestones M2: baseline and test set. M3: retrieval over the team’s documents.\n\n\n\nWeeks 4 and 5\n\nAgent engineering\nGive the model tools, and make it reliable.\n\nTool calling, the agent loop and MCP\nAgent harness engineering\nWorkflows and loops\n\nMilestone M4: an agent with tools and a harness.\n\n\n\nWeeks 5 to 7\n\nApplication engineering\nShip it, evaluate it, govern it.\n\nBuilding and deploying apps\nEvaluating apps and agents\nEnterprise AI and governance\nFinal presentations\n\nMilestones M5: a deployed app. M6: evaluation report and governance note.",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#where-to-start",
+    "href": "index.html#where-to-start",
+    "title": "Large Language Models for Business Analytics",
+    "section": "Where to start",
+    "text": "Where to start\n\n\nReviewing the design? Read the design decisions, then the industry evidence behind each session.\n\n\nPreparing a class? Open its session page. Every page follows the same order: what students will be able to do, why the session comes here, key topics, an in-class plan, the hands-on notebook, data, readings and the project checkpoint.\n\n\nPlanning the budget? Hugging Face and data explains what is free and what is not, and lists the dataset used in each session.\n\n\nWant to try it? Open any notebook in Colab. The session 7 lab even runs offline, with no API key.",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "notebooks.html",
+    "href": "notebooks.html",
+    "title": "Notebooks",
+    "section": "",
+    "text": "Every hands-on session has a notebook. Students read it, run it and change it; nobody codes from scratch. Each one opens in Google Colab with one click, or runs on a laptop.\nWhat they need: the notebooks marked free run with no key at all. The others call a language model: either a free local model with Ollama, or the course’s hosted provider with an API key kept in Colab’s Secrets, never in the notebook.\n\n\n\nSession\nNotebook\nWhat students do\nNeeds\n\n\n\n\n1\nTokens, embeddings and meaning\nEstimate the cost of 100,000 messages, search by meaning, sort messages with no training\nFree\n\n\n2\nInside the model\nSee attention in GPT-2, compare a raw model with an assistant\nFree\n\n\n2\nHomework 1A: train a small GPT\nTrain a small GPT, change it, explain it to a manager\nFree\n\n\n2\nHomework 1B: prompting vs. fine-tuning\nCompare both on 77 banking intents, then write a memo\nOllama or key\n\n\n3\nFrom text to a table\nTurn 200 support messages into a clean table\nOllama or key\n\n\n4\nEvaluation foundations\nCompare two models with confidence intervals and fill a scorecard\nOllama or key\n\n\n5\nWhich prompt goes to production?\nTest zero-shot and few-shot prompts on a dev set\nOllama or key\n\n\n6\nRAG over annual reports\nSearch three 10-K reports and answer with citations\nOllama or key\n\n\n7\nAn agent from scratch, then MCP\nRead a 60-line agent, run it, measure its tool choices\nFree offline; Ollama or key for a real model\n\n\n8\nAgent harness with LangGraph\nAdd tracing, memory, permissions, retries and a budget\nOllama or key\n\n\n9\nWorkflow, agent or loop?\nBuild one job three ways and compare cost and quality\nOllama or key\n\n\n10\nApp template\nPut the team’s assistant in a web app and publish it\nOllama or key\n\n\n11\nJudges, people and regressions\nCheck an LLM judge against human labels, test a prompt change\nOllama or key\n\n\n12\nPrompt injection and defenses\nAttack an assistant, add defenses, measure what leaks\nOllama or key\n\n\n\nEach notebook page has an Open in Colab link at the top.",
+    "crumbs": [
+      "Home",
+      "Notebooks"
     ]
   },
   {
@@ -1353,7 +1401,7 @@
     "section": "",
     "text": "← Back to overview\n\nBenchmark courses\nOrdered from more theoretical to more practical. ⭐ marks the most useful for this course.\n\n\n\nCourse\nTerm\nWhat it is\nPublic material\nUse for\n\n\n\n\n⭐ Stanford CME 295: Transformers & LLMs (Amidi twins)\nFall 2026\nFull theory, plus one agents lecture and one evaluation lecture\nSlides, YouTube videos, cheatsheet\nModule 1; sessions 7, 8, 11\n\n\nStanford CME 296: Diffusion & Large Vision Models\nSpring 2026\nThe image and video counterpart of CME 295\nRecorded; public status unclear\nOptional (multimodal)\n\n\nStanford CS25: Transformers United V6\nSpring 2026\nResearch seminar with guest speakers\nYouTube\nSession 5 (Lampinen talk), optional\n\n\nStanford CS224N: NLP with Deep Learning\nWinter 2026 (Yang & Choi)\nClassic NLP to agents, RAG, evaluation and reasoning\n2024 videos (Manning) on YouTube, Colabs\nSessions 1 and 2; assignment 4 as an evaluation model (session 4)\n\n\nStanford CS336: Language Modeling from Scratch\nSpring 2025 and 2026\nBuild and train an LLM; 5 heavy assignments\nGitHub, 2025 videos\nToo heavy for the MSBA. Inspiration for session 2 only\n\n\n⭐ Stanford CS329T: Building & Evaluating Agentic Systems\nFall 2025\nProject-based; RAG and agents, each with evaluation\nSlides and homework (no recordings)\nSessions 4, 6 and 11\n\n\n⭐ Stanford CS329Z: Engineering AI Agents\nFall 2026\nBuilds RAG, tools and loops from scratch, then frameworks; harness, evaluation, security\nCourse site\nAll of Module 3\n\n\nStanford CS224V: Agentic AI\nFall 2026\nResearch-oriented: knowledge agents, context management\nCourse site\nSession 5 (context management)\n\n\nBerkeley LLM Agents → Advanced LLM Agents → Agentic AI (Dawn Song)\nFall 2024 to Fall 2025\nGuest lecture series (OpenAI, DeepMind, NVIDIA, Microsoft)\nVideos\nSession 12 (Clay Bavor talk)\n\n\n⭐ NYU Stern: Foundations of AI Agents\nSpring 2026\nThe only business school benchmark. Half a semester, 6 sessions, weekly project deliverables\nSyllabus PDF\nProject format; sessions 10 and 12\n\n\nKarpathy: Neural Networks, Zero to Hero + nanochat\n\nBuild a GPT step by step; a ChatGPT-like model trained for about $100\nYouTube, GitHub\nSession 2\n\n\n⭐ Raschka: LLMs from Scratch + Reasoning from Scratch\n\nSuggested core textbook (Build a Large Language Model From Scratch), plus the new reasoning book\nGitHub notebooks\nSession 2; HW1\n\n\n⭐ Hugging Face LLM Course\n\nTransformers, datasets, sharing, demos, fine-tuning, reasoning\nFree\nLabs throughout\n\n\n⭐ Hugging Face Agents Course\n\nAgent from scratch; smolagents, LlamaIndex and LangGraph; agentic RAG; observability\nFree, with certificate\nSessions 6, 7, 11\n\n\nHugging Face smol course\n\nInstruction tuning, evaluation, DPO\nFree\nSession 2 reading\n\n\nMicrosoft: AI Agents for Beginners\n\n18 lessons, including MCP, context engineering, memory and security\nGitHub\nSession 12\n\n\nDeepLearning.AI short courses\n\n1 to 2 hour courses, including harness, loop engineering, MCP, evaluation and governance\nFree\nPre-work\n\n\nDataCamp\n\nLangChain, LangGraph, MCP and Hugging Face tracks\nFree through Classrooms (to confirm)\nPre-work",
     "crumbs": [
-      "Overview",
+      "Home",
       "Design and evidence",
       "Benchmark courses"
     ]
@@ -1365,7 +1413,7 @@
     "section": "",
     "text": "← Back to overview\n\nIs each session worth it? The evidence\nBenchmark syllabi show what universities teach. This section checks what industry actually uses and hires for, so that every session earns its 2 hours.\n\nWhat the data says (2025 and 2026)\n\n\n\nFinding\nNumber\nSource\n\n\n\n\nAgents are mainstream\n74% of AI builders use agents to run workflows; 32% use several agents together\nMenlo Ventures, Nov 2026\n\n\n…but few are scaled\n40% of large enterprises scale agents (up from 27%); about 2 in 10 organizations overall\nMcKinsey State of AI, Aug 2026\n\n\n…and many will fail\nOver 40% of agentic AI projects will be canceled by end of 2027, due to cost, unclear value or weak risk controls\nGartner, Jun 2025\n\n\nProduction agents are simple\n80% of case studies use predefined workflows; 68% of agents run fewer than 10 steps before a human steps in; 85% are custom code on direct API calls\nMeasuring Agents in Production\n\n\nFine-tuning is niche but growing\n70% of production cases use off-the-shelf models with no fine-tuning; 10% of builders post-train (up from 6%)\nMeasuring Agents; Menlo\n\n\nOpen models are gaining usage\nOpen-source share of tokens rose from 11% to 19% in a year\nMenlo\n\n\nPrompting is still manual craft\n79% write prompts by hand; only 9% use optimizers like DSPy\nMeasuring Agents\n\n\nEvaluation is the gap\n87% run evals and 70% use LLM-as-judge, but only 12% are very confident they would catch a quality regression\nLangChain State of Agent Engineering, Dec 2026\n\n\nSecurity is the top blocker\n33% name security and compliance as the main barrier to production (up from 16%)\nLangChain\n\n\nCoding agents are the biggest market\nCoding is the largest AI app category ($34B); 32% of organizations skipped buying software because they could build it with agentic coding\nMenlo; McKinsey\n\n\nThe provider market moves fast\nEnterprise API spend: Anthropic 55%, OpenAI 31%, Google 9% (a year earlier: 40%, 27%, 21%)\nMenlo\n\n\nMCP is the standard\n97M monthly SDK downloads and 10,000 active servers; supported by ChatGPT, Claude, Gemini, Microsoft Copilot and VS Code\nMCP blog, Dec 2025\n\n\nCopilot is where many students will work\n30M+ paid Microsoft 365 Copilot seats\nMicrosoft, Jul 2026\n\n\nThe jobs are there\nPostings for agentic AI skills grew 280% to about 90,000 in 2025, with a median salary of $153K; Python is the most requested skill\nLightcast; Lightcast on AI Index 2026\n\n\n\n\n\nVerdict per session\nRating: ⭐⭐⭐ must teach · ⭐⭐ worth it, keep it tight · ⭐ compress or make optional\n\n\n\n\n\n\n\n\n\n\n#\nSession\nWorth it?\nWhy, based on the evidence\nWhat it means for the session\n\n\n\n\n1\nIntro to LLMs\n⭐⭐⭐\nEvery course opens this way\nShort theory and launch the project on day 1\n\n\n2\nHow LLMs are built: transformer, training, reasoning\n⭐⭐\nPractitioners rarely build models (85% build on direct API calls) and only 10% post-train, but every benchmark teaches the architecture, every frontier model is now a reasoning model, and it is the course’s differentiator among business schools\nTwo former sessions joined into one, intuition first, plus HW1. It should not grow\n\n\n3\nAPIs & structured outputs\n⭐⭐⭐\nProvider share changed sharply in one year; 59% of deployed agents coordinate several models\nCode that works with any provider; structured outputs as the bridge to analytics\n\n\n4\nEvaluation foundations\n⭐⭐⭐\n87% run evals but only 12% are very confident they would catch a regression; MSBA students already have the statistics\nTaught in week 2 so that every later session is measured with a method, not by impression\n\n\n5\nPrompt & context engineering\n⭐⭐⭐\n79% of teams still write prompts by hand\nTeach the craft plus testing; skip prompt optimizers\n\n\n6\nRAG\n⭐⭐\nEnterprise chatbots are the #2 spend category ($25B); 69% of production agents read confidential data\nOne modern session, not the center of the course\n\n\n7\nTool calling, agent loop & MCP\n⭐⭐⭐\nAgents are mainstream and MCP is the standard\nBuild from scratch, then MCP\n\n\n8\nAgent harness engineering\n⭐⭐⭐\nReliability comes from simple, controllable design; security is handled by design (read-only access)\nFrame the harness as reliability engineering\n\n\n9\nWorkflows & loops\n⭐⭐⭐ for workflows, ⭐ for the “loop engineering” label\n80% use predefined workflows; Gartner expects 40%+ of agent projects to be canceled\nCenter it on workflow vs. agent; keep multi-agent brief\n\n\n10\nBuild, deploy & agentic coding\n⭐⭐⭐\nCoding agents are the largest market, and companies now build instead of buying\nInclude agentic coding as a building skill\n\n\n11\nEvaluating apps and agents\n⭐⭐⭐ (top)\n70% use LLM-as-judge, and judges need calibration; almost everyone runs evals, but almost no one trusts them\nJudges, agent trajectories and monitoring, building on session 4\n\n\n12\nEnterprise, security & Copilot\n⭐⭐⭐\nSecurity is the #1 blocker; 30M+ Copilot seats; Gartner’s cancellation reasons are cost, value and risk\nMore time on security; a 45 minute Copilot demo\n\n\n\nBottom line: no topic was cut. The two theory sessions with the weakest practical evidence were joined into one (session 2), which stays because it is the course’s differentiator and matches the course’s emphasis on concepts, but it should not grow. The session this freed went to the topic with the strongest evidence: evaluation is now taught twice, its foundations in week 2 (session 4) and full systems in week 6 (session 11). If more time is needed, take it from session 2 and give it to security (12).\n\nCaveat: These are industry surveys, mostly of builders and large companies, and some come from vendors (LangChain, Menlo). They show direction, not precise truth.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Design and evidence",
       "Evidence"
     ]
@@ -1377,7 +1425,7 @@
     "section": "",
     "text": "← Back to overview",
     "crumbs": [
-      "Overview",
+      "Home",
       "Running the course",
       "Hugging Face and data"
     ]
@@ -1389,7 +1437,7 @@
     "section": "1. Hugging Face: free vs. paid",
     "text": "1. Hugging Face: free vs. paid\n\n\n\nFeature\nFree account\nWhat it costs otherwise\nUsed in this course?\n\n\n\n\nBrowse the Hub, download models and datasets\n✅ Free\n\n✅ Sessions 1 to 6, 9, 11, 12\n\n\ntransformers and datasets libraries\n✅ Free (open source)\n\n✅ Run in free Colab or on a laptop\n\n\nUpload datasets and models\n✅ Free. Public storage is “best effort”; 100 GB private storage (storage limits)\nPRO: 1 TB private\n✅ Project milestone M1 (dataset), homework 1B (optional model)\n\n\nHF Learn courses (LLM, Agents, smol…)\n✅ Free\n\n✅ Readings\n\n\nInference Providers (call models through HF’s API)\n❌ No monthly credits: free users must buy credits (pricing)\nPRO: $2/month included; Team: $2 per seat\n❌ Not used. Replaced by one hosted provider (course budget) and free local models with Ollama\n\n\nSpaces: static pages\n✅ Free\n\nOptional\n\n\nSpaces: Gradio on ZeroGPU\n✅ Up to 2 apps, only if the account is verified and older than 30 days; 5 GPU minutes per day (ZeroGPU docs)\nPRO: 8× quota\n✅ Session 10, for apps that run a Hub model\n\n\nSpaces: Gradio or Docker on CPU\n❌ Requires PRO since mid-2026 (forum report)\nPRO: $9/month\n❌ Apps that only call an API go to free Streamlit Community Cloud instead\n\n\nPRO account\n\n$9/month per person\nNot required\n\n\nTeam organization\n\n$20/month per user; gives every member PRO benefits\nOnly if the school wants to remove all limits\n\n\n\nTwo consequences for the course calendar\n\nStudents must create and verify their Hugging Face account in session 1 (ideally before the course starts), or their account will not be 30 days old by the deployment session.\nThe course needs a small budget for one hosted LLM provider. Everything else can run for free.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Running the course",
       "Hugging Face and data"
     ]
@@ -1401,7 +1449,7 @@
     "section": "2. Free compute",
     "text": "2. Free compute\n\n\n\nOption\nUse\nNote\n\n\n\n\nStudent laptops\nSession 2 and homework 1 (small GPT), local models with Ollama\nRaschka’s code is designed to run on a regular laptop\n\n\nGoogle Colab (free tier)\nEmbeddings, small models, fine-tuning in homework 1B\nGPU access is not guaranteed on the free tier, so notebooks use very small models",
     "crumbs": [
-      "Overview",
+      "Home",
       "Running the course",
       "Hugging Face and data"
     ]
@@ -1413,7 +1461,7 @@
     "section": "3. Data used in each session",
     "text": "3. Data used in each session\nEvery dataset below was checked on the Hugging Face Hub (or, for 10-K PDFs, on GitHub) in December 2026.\n\n\n\nSession\nTopic\nDataset\nSize\nWhat students do with it\nLicense\n\n\n\n\n1\nIntro, tokens, embeddings\nPolyAI/banking77\n13,083 customer queries, 77 intents\nCount tokens and cost, embed queries, find similar ones, zero-shot labels\nCC BY 4.0\n\n\n2\nHow LLMs are built\nSample text from the Raschka repository; PolyAI/banking77\nOne short story; 13,083 queries\nLook at attention weights and train a tiny GPT (homework 1A); prompting vs. fine-tuning on intent classification (homework 1B)\nPublic domain text; CC BY 4.0\n\n\n3\nStructured outputs\nbitext customer support\n26,872 messages\nExtract category and intent with a schema; first look at accuracy against the true labels\nCDLA-Sharing-1.0\n\n\n4\nEvaluation foundations\nbitext customer support (same task as session 3)\n297 messages, split into dev and test\nCompare two models on accuracy, confusion matrix, cost and latency, with bootstrap confidence intervals\nCDLA-Sharing-1.0\n\n\n5\nPrompt and context engineering\nzeroshot/twitter-financial-news-sentiment\n10K to 100K headlines\nZero-shot vs. few-shot prompts on a dev set, compared on accuracy and cost; the winner runs once on a test set\nMIT\n\n\n6\nRAG\nPatronusAI/financebench + 10-K PDFs on GitHub\n150 questions with answers and evidence\nBuild RAG over annual reports; measure whether retrieval finds the evidence\nCC BY-NC 4.0\n\n\n7\nTools and MCP\nAcme Outdoor (synthetic, in the lab); optional gretelai/synthetic_text_to_sql\n288 rows; text-to-SQL pairs\nAgent with sales tools; text-to-SQL discussion\nMIT (course); Apache 2.0\n\n\n8\nHarness\nAcme Outdoor\n288 rows\nSame agent, now with state, permissions and tracing\nMIT (course)\n\n\n9\nWorkflows and loops\nbitext customer support\nas above\nWorkflow vs. agent vs. loop on 50 messages (100 if time allows)\nCDLA-Sharing-1.0\n\n\n10\nBuild and deploy\nThe team’s own project data\n\nPublish the app\nTeam’s\n\n\n11\nEvaluating apps and agents\nPatronusAI/financebench, Acme Outdoor and the team’s test set\n150 questions; 288 rows\nLLM-as-judge vs. human labels; agent trajectories; a regression test after a prompt change\nCC BY-NC 4.0; MIT (course)\n\n\n12\nSecurity\ndeepset/prompt-injections\nUnder 1,000 labeled prompts\nMeasure how many injections get through, before and after a defense\nApache 2.0\n\n\n\nWhy these datasets: each one is public, small enough for free Colab or a laptop, from a business setting (banking, customer support, finance, retail) and labeled, so students can measure results instead of judging them by eye.\nLicenses: all allow classroom use. FinanceBench is non-commercial (CC BY-NC 4.0), which is fine for teaching but not for a startup product. bitext uses CDLA-Sharing-1.0, which asks that changes to the data be shared under the same terms.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Running the course",
       "Hugging Face and data"
     ]
@@ -1425,7 +1473,7 @@
     "section": "4. Rules for the teams’ own project data",
     "text": "4. Rules for the teams’ own project data\n\nPublic or synthetic only. Never confidential employer data or personal data: it will be uploaded to the Hub and sent to external APIs.\nEvery project needs documents (for RAG) and tabular data (for tools), checked at milestone M1.\nRecord the source and license of every dataset in the project README.\nSynthetic data is welcome: the Acme Outdoor generator in the lab shows how to build a realistic dataset with a planted pattern to discover.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Running the course",
       "Hugging Face and data"
     ]
@@ -1437,7 +1485,7 @@
     "section": "",
     "text": "← Back to overview\n\nSuggested running project\nEverything on this page is a suggestion the instructor can adapt.\nThe idea: Each team (suggested 2 to 3 students) builds an AI application for a business problem of their choice. Every week they apply the two sessions they just covered. The instructor demos each step on Acme Outdoor, which gives the instructor one reference implementation to teach and debug from.\nRules\n\nData: The proposal must include documents (for RAG) and tabular data (for tools). Data must be public or synthetic, never confidential employer data, because it will go to the HF Hub and external APIs. See the data rules.\nFormat: Each milestone is a one-page PDF plus a repository link, the same format NYU Stern uses.\nSessions 1 and 2 do not apply to the project. Suggested homework 1 (a guided small-GPT notebook, plus prompting vs. fine-tuning) is common to everyone.\nOne test set all semester. From M2 on, every milestone reports its numbers on the same dev and test sets, with confidence intervals (method from session 4). The test set can grow, but it is never used to tune prompts.\nNo coding from scratch. Teams adapt the in-class notebooks to their own data, and may use AI coding assistants (session 10) as long as they can explain every part of their code.\n\n\n\n\nSuggested checkpoint\nDue\nDeliverable\nFree tool piece\n\n\n\n\nM1\nEnd of week 1\nProblem, users, value proposition, data sources\nUpload the dataset to the HF Hub (guide)\n\n\nM2\nEnd of week 2\nBaseline: a Hub model vs. an API model, a structured output schema, a dev set and a test set (at least 20 test examples to start), and the first scorecard with confidence intervals\nLoad a model from the Hub\n\n\nM3\nEnd of week 3\nContext engineering + RAG over their documents, with recall@k\nEmbeddings model from the Hub\n\n\nM4\nEnd of week 4\nAn agent with tools over their data, an MCP server and a harness (state, guardrails, tracing)\n\n\n\nM5\nEnd of week 5\nA workflow or loop chosen and justified, and a deployed app\nPublish with the app template: Streamlit Community Cloud, or a ZeroGPU Space if the app runs a Hub model (account must be 30+ days old)\n\n\nM6\nEnd of week 6\nEvaluation report (one metric per layer, an LLM judge checked against human labels if needed, a monitoring plan), red-team results and a governance note\n\n\n\nFinal\nSession 13\nLive demo and presentation\n\n\n\n\nWhat graders check in the final project:\n\nA clear business problem and value proposition.\nAn architecture that fits the problem. Multi-agent is not required, and a well-justified simple design scores well.\nIntegration with external data, knowledge or tools.\nA systematic evaluation.\nCost, reliability, security and limitations.\nA working interface.\n\nTemplates: proposal · weekly milestone",
     "crumbs": [
-      "Overview",
+      "Home",
       "Running the course",
       "Running project"
     ]
@@ -1449,7 +1497,7 @@
     "section": "",
     "text": "Module 1 · LLM Foundations: understand the model · 2 hours\n← Overview · Session 2 →\n\n\nBy the end of this session, students can explain in plain business language what an LLM does, why its answers vary and sometimes fail, what drives its cost, and where it creates value in a company.\n\n\n\nIt gives everyone the same vocabulary before any technical detail, connects LLMs to the machine learning students already know (classification, regression, features), and launches the course project on day one.\n\n\n\nWhat an LLM is\n\nNext-token prediction: an LLM is a very large model that predicts the next piece of text.\nGenerative vs. predictive models: how an LLM relates to the classifiers and regressions students already know.\nFoundation models: one model, many tasks (summarize, classify, extract, draft, answer, act).\n\nHow we got here, in 20 minutes\n\nRules and keyword search → statistical NLP → word embeddings → transformers (2017) → foundation models → chat assistants → agents.\n\nThe building blocks students will hear about all semester\n\nTokens and tokenization: why “tokens”, not words, drive both cost and limits.\nEmbeddings: text as numbers, so that similar meanings sit close together. The bridge to clustering and features from earlier courses.\nThe context window: how much the model can “see” at once.\nSampling and temperature: why the same question can get different answers.\n\nWhat LLMs are good and bad at\n\nStrengths: language, summarizing, drafting, extracting, classifying with few examples.\nLimits: hallucinations (show one live, and ask the class how we would measure how often it happens), knowledge cutoff, arithmetic and exact counting, bias, sensitivity to wording.\n\nThe landscape\n\nClosed models (served by an API) vs. open-weight models (downloadable).\nMain model families and providers, and the Hugging Face Hub as the “GitHub of models and datasets”.\nCost and speed basics: price per million tokens, and why that matters at business scale.\n\nWhere LLMs create value in business\n\nA use-case map: generate, summarize, extract, classify, search, act.\nFirst look at responsible use: never paste confidential or personal data into a public tool.\n\nCourse map and project kickoff\n\n\n\n\n\n\n\n\n\n\nTime\nActivity\n\n\n\n\n0:00 to 0:15\nHook: one business task done three ways (by hand, with classic ML, with an LLM)\n\n\n0:15 to 1:05\nConcepts above\n\n\n1:05 to 1:45\nHands-on (below)\n\n\n1:45 to 2:00\nProject kickoff and Hugging Face accounts\n\n\n\n\n\n\nStudents read, run and change it; no coding from scratch.\n\nTokenize a few customer messages and count tokens. Estimate the cost of processing 100,000 of them.\nTurn 2,000 banking customer queries into embeddings with a free model from the Hub, then find the most similar queries to a new one. Visualize the clusters.\nLabel queries with no training (zero-shot), by comparing each query with the names of the intents, and measure accuracy against the real labels.\n\n\n\n\n\n\n\nDataset\nWhy it fits\nLicense\n\n\n\n\nPolyAI/banking77\n13,083 real-style banking customer queries labeled with 77 intents. Short texts, a clear business setting, and labels to check against\nCC BY 4.0\n\n\n\n\n\n\n\nHF LLM Course, chapter 1: what transformers can do, with no math.\n3Blue1Brown, But what is a GPT?: the best visual introduction for non-engineers.\nStanford CME 295, lecture 1 slides and video.\nRaschka, Build a Large Language Model (From Scratch), chapter 2 (code): working with text data.\n\n\n\n\n\nFirst course of the Hugging Face Fundamentals track on DataCamp.\n\n\n\n\n\nForm teams. Every student creates and verifies a Hugging Face account today: they need it for milestone M1, and a free ZeroGPU app in session 10 needs an account that is more than 30 days old (see Hugging Face and data).\nOptional 5-minute hook: show two menus of project ideas, enterprise use cases and Y Combinator’s current Requests for Startups.\n\n\n← Overview · Session 2 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 1 · Foundations",
       "1 · Introduction to LLMs"
     ]
@@ -1461,7 +1509,7 @@
     "section": "",
     "text": "It gives everyone the same vocabulary before any technical detail, connects LLMs to the machine learning students already know (classification, regression, features), and launches the course project on day one.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 1 · Foundations",
       "1 · Introduction to LLMs"
     ]
@@ -1473,7 +1521,7 @@
     "section": "",
     "text": "What an LLM is\n\nNext-token prediction: an LLM is a very large model that predicts the next piece of text.\nGenerative vs. predictive models: how an LLM relates to the classifiers and regressions students already know.\nFoundation models: one model, many tasks (summarize, classify, extract, draft, answer, act).\n\nHow we got here, in 20 minutes\n\nRules and keyword search → statistical NLP → word embeddings → transformers (2017) → foundation models → chat assistants → agents.\n\nThe building blocks students will hear about all semester\n\nTokens and tokenization: why “tokens”, not words, drive both cost and limits.\nEmbeddings: text as numbers, so that similar meanings sit close together. The bridge to clustering and features from earlier courses.\nThe context window: how much the model can “see” at once.\nSampling and temperature: why the same question can get different answers.\n\nWhat LLMs are good and bad at\n\nStrengths: language, summarizing, drafting, extracting, classifying with few examples.\nLimits: hallucinations (show one live, and ask the class how we would measure how often it happens), knowledge cutoff, arithmetic and exact counting, bias, sensitivity to wording.\n\nThe landscape\n\nClosed models (served by an API) vs. open-weight models (downloadable).\nMain model families and providers, and the Hugging Face Hub as the “GitHub of models and datasets”.\nCost and speed basics: price per million tokens, and why that matters at business scale.\n\nWhere LLMs create value in business\n\nA use-case map: generate, summarize, extract, classify, search, act.\nFirst look at responsible use: never paste confidential or personal data into a public tool.\n\nCourse map and project kickoff",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 1 · Foundations",
       "1 · Introduction to LLMs"
     ]
@@ -1485,7 +1533,7 @@
     "section": "",
     "text": "Time\nActivity\n\n\n\n\n0:00 to 0:15\nHook: one business task done three ways (by hand, with classic ML, with an LLM)\n\n\n0:15 to 1:05\nConcepts above\n\n\n1:05 to 1:45\nHands-on (below)\n\n\n1:45 to 2:00\nProject kickoff and Hugging Face accounts",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 1 · Foundations",
       "1 · Introduction to LLMs"
     ]
@@ -1497,7 +1545,7 @@
     "section": "",
     "text": "Students read, run and change it; no coding from scratch.\n\nTokenize a few customer messages and count tokens. Estimate the cost of processing 100,000 of them.\nTurn 2,000 banking customer queries into embeddings with a free model from the Hub, then find the most similar queries to a new one. Visualize the clusters.\nLabel queries with no training (zero-shot), by comparing each query with the names of the intents, and measure accuracy against the real labels.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 1 · Foundations",
       "1 · Introduction to LLMs"
     ]
@@ -1509,7 +1557,7 @@
     "section": "",
     "text": "Dataset\nWhy it fits\nLicense\n\n\n\n\nPolyAI/banking77\n13,083 real-style banking customer queries labeled with 77 intents. Short texts, a clear business setting, and labels to check against\nCC BY 4.0",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 1 · Foundations",
       "1 · Introduction to LLMs"
     ]
@@ -1521,7 +1569,7 @@
     "section": "",
     "text": "HF LLM Course, chapter 1: what transformers can do, with no math.\n3Blue1Brown, But what is a GPT?: the best visual introduction for non-engineers.\nStanford CME 295, lecture 1 slides and video.\nRaschka, Build a Large Language Model (From Scratch), chapter 2 (code): working with text data.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 1 · Foundations",
       "1 · Introduction to LLMs"
     ]
@@ -1533,7 +1581,7 @@
     "section": "",
     "text": "First course of the Hugging Face Fundamentals track on DataCamp.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 1 · Foundations",
       "1 · Introduction to LLMs"
     ]
@@ -1545,7 +1593,7 @@
     "section": "",
     "text": "Form teams. Every student creates and verifies a Hugging Face account today: they need it for milestone M1, and a free ZeroGPU app in session 10 needs an account that is more than 30 days old (see Hugging Face and data).\nOptional 5-minute hook: show two menus of project ideas, enterprise use cases and Y Combinator’s current Requests for Startups.\n\n\n← Overview · Session 2 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 1 · Foundations",
       "1 · Introduction to LLMs"
     ]
@@ -1557,7 +1605,7 @@
     "section": "",
     "text": "Module 2 · Working with LLMs: engineer and measure the inputs and outputs · 2 hours\n← Session 2 · Overview · Session 4 →\n\n\nBy the end of this session, students can call an LLM from Python, choose a model on quality, cost, speed and privacy, and turn unstructured text into a clean table they can analyze.\n\n\n\nIt is the bridge from the model to the system. Structured outputs turn LLM text into data, which is where business analytics students have the biggest advantage: once the output is a dataframe, everything they know (pandas, SQL, dashboards, statistics) applies. It also sets up session 4: once the output is a table, it can be measured.\n\n\n\nCalling a model\n\nWhat an API call looks like: messages (system, user, assistant) and settings (temperature, maximum length).\nTokens in, tokens out: estimating the cost per task and per month at business volume.\nLatency, streaming and rate limits; batch processing for large jobs.\n\nChoosing a model\n\nClosed (API) vs. open-weight (local) models; small vs. large; reasoning vs. standard.\nThe four-way trade-off: quality, cost, speed and data privacy.\nReading a model card, and what open-weight licenses allow commercially.\nRunning an open model locally with Ollama when data cannot leave the company.\nWriting code that works with any provider, so switching models is a one-line change.\n\nStructured outputs\n\nWhy free text is hard to use downstream.\nDefining the output you want as a schema with Pydantic: fields, types, allowed values.\nValidation and retries when the model gets it wrong.\nClassic analytics uses: tagging tickets, coding survey answers, extracting fields from emails, invoices or contracts.\n\nBeyond text\n\nMultimodal inputs in one slide: reading a receipt, a chart or a scanned form.\n\nData and compliance\n\nWhat not to send to an external API (personal and confidential data), and how to check a provider’s data terms.\n\n\n\n\n\n\n\n\n\n\n\nTime\nActivity\n\n\n\n\n0:00 to 0:50\nConcepts: calling and choosing models\n\n\n0:50 to 1:10\nConcepts: structured outputs\n\n\n1:10 to 1:50\nHands-on (below)\n\n\n1:50 to 2:00\nPreview of session 4: how good is this extraction, really?\n\n\n\n\n\n\nStudents read, run and change it; no coding from scratch.\n\nSend the same request to one hosted model and one local model (Ollama). Compare answer, speed and cost. Optionally, add a reasoning model on a business math problem and compare its accuracy, length and cost.\nDefine a Pydantic schema for customer support messages: category, intent, sentiment, urgency.\nExtract those fields from 200 messages into a dataframe.\nTake a first look at accuracy against the dataset’s real category and intent labels. Session 4 turns this into a proper evaluation, with the same data.\n\n\n\n\n\n\n\nDataset\nWhy it fits\nLicense\n\n\n\n\nbitext customer support dataset\n26,872 customer messages with true category and intent labels (orders, refunds, invoices, delivery…), so extraction accuracy can be measured\nCDLA-Sharing-1.0\n\n\n\n\n\n\n\nOpenAI: structured outputs guide.\nPydantic documentation.\nOllama: OpenAI-compatible API: the same code talks to a local model.\nHF LLM Course, chapter 2: using models from the Hub.\n\n\n\n\n\nDeepLearning.AI: Function-calling and data extraction with LLMs (about 1 h 20 min).\n\n\n\n\nStart M2 (due at the end of this week, after session 4): run a baseline on the team’s own data and draft the structured output schema. See the project guide.\n\n← Session 2 · Overview · Session 4 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "3 · APIs and structured outputs"
     ]
@@ -1569,7 +1617,7 @@
     "section": "",
     "text": "It is the bridge from the model to the system. Structured outputs turn LLM text into data, which is where business analytics students have the biggest advantage: once the output is a dataframe, everything they know (pandas, SQL, dashboards, statistics) applies. It also sets up session 4: once the output is a table, it can be measured.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "3 · APIs and structured outputs"
     ]
@@ -1581,7 +1629,7 @@
     "section": "",
     "text": "Calling a model\n\nWhat an API call looks like: messages (system, user, assistant) and settings (temperature, maximum length).\nTokens in, tokens out: estimating the cost per task and per month at business volume.\nLatency, streaming and rate limits; batch processing for large jobs.\n\nChoosing a model\n\nClosed (API) vs. open-weight (local) models; small vs. large; reasoning vs. standard.\nThe four-way trade-off: quality, cost, speed and data privacy.\nReading a model card, and what open-weight licenses allow commercially.\nRunning an open model locally with Ollama when data cannot leave the company.\nWriting code that works with any provider, so switching models is a one-line change.\n\nStructured outputs\n\nWhy free text is hard to use downstream.\nDefining the output you want as a schema with Pydantic: fields, types, allowed values.\nValidation and retries when the model gets it wrong.\nClassic analytics uses: tagging tickets, coding survey answers, extracting fields from emails, invoices or contracts.\n\nBeyond text\n\nMultimodal inputs in one slide: reading a receipt, a chart or a scanned form.\n\nData and compliance\n\nWhat not to send to an external API (personal and confidential data), and how to check a provider’s data terms.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "3 · APIs and structured outputs"
     ]
@@ -1593,7 +1641,7 @@
     "section": "",
     "text": "Time\nActivity\n\n\n\n\n0:00 to 0:50\nConcepts: calling and choosing models\n\n\n0:50 to 1:10\nConcepts: structured outputs\n\n\n1:10 to 1:50\nHands-on (below)\n\n\n1:50 to 2:00\nPreview of session 4: how good is this extraction, really?",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "3 · APIs and structured outputs"
     ]
@@ -1605,7 +1653,7 @@
     "section": "",
     "text": "Students read, run and change it; no coding from scratch.\n\nSend the same request to one hosted model and one local model (Ollama). Compare answer, speed and cost. Optionally, add a reasoning model on a business math problem and compare its accuracy, length and cost.\nDefine a Pydantic schema for customer support messages: category, intent, sentiment, urgency.\nExtract those fields from 200 messages into a dataframe.\nTake a first look at accuracy against the dataset’s real category and intent labels. Session 4 turns this into a proper evaluation, with the same data.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "3 · APIs and structured outputs"
     ]
@@ -1617,7 +1665,7 @@
     "section": "",
     "text": "Dataset\nWhy it fits\nLicense\n\n\n\n\nbitext customer support dataset\n26,872 customer messages with true category and intent labels (orders, refunds, invoices, delivery…), so extraction accuracy can be measured\nCDLA-Sharing-1.0",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "3 · APIs and structured outputs"
     ]
@@ -1629,7 +1677,7 @@
     "section": "",
     "text": "OpenAI: structured outputs guide.\nPydantic documentation.\nOllama: OpenAI-compatible API: the same code talks to a local model.\nHF LLM Course, chapter 2: using models from the Hub.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "3 · APIs and structured outputs"
     ]
@@ -1641,7 +1689,7 @@
     "section": "",
     "text": "DeepLearning.AI: Function-calling and data extraction with LLMs (about 1 h 20 min).",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "3 · APIs and structured outputs"
     ]
@@ -1653,7 +1701,7 @@
     "section": "",
     "text": "Start M2 (due at the end of this week, after session 4): run a baseline on the team’s own data and draft the structured output schema. See the project guide.\n\n← Session 2 · Overview · Session 4 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "3 · APIs and structured outputs"
     ]
@@ -1665,7 +1713,7 @@
     "section": "",
     "text": "Module 2 · Working with LLMs: engineer and measure the inputs and outputs · 2 hours\n← Session 4 · Overview · Session 6 →\n\n\nBy the end of this session, students can write prompts that are reliable rather than lucky, decide what information goes into the model’s context, and prove with numbers that one prompt is better than another.\n\n\n\nOnce the output is structured (session 3) and the team can measure it (session 4), the next lever is what goes into the model. “Context engineering” is the 2025 to 2026 framing: the skill is assembling the right instructions, examples, data and memory, not finding magic words. Industry data shows that most teams still write prompts by hand (see evidence), so this is a skill students will use immediately.\n\n\n\nWriting a good prompt\n\nThe anatomy: role, task, context, constraints, output format, examples.\nZero-shot vs. few-shot (adding examples), and how to pick good examples.\nStep-by-step instructions and asking the model to reason, and when reasoning models make this unnecessary.\nSystem prompts: personas, tone and brand voice, rules the model must always follow.\nReducing hallucinations: allow “I don’t know”, require quotes or sources, separate facts from opinions.\n\nPrompts as business assets\n\nVersioning prompts like code, keeping a prompt library, and testing changes (A/B on the dev set, with the method from session 4).\nPrompt sensitivity: small wording changes, big result changes, and why testing beats intuition.\n\nContext engineering\n\nThe context window as a budget: instructions, examples, data, memory and tool results all compete for space and cost.\nOrdering and formatting context (sections, tables, delimiters).\nLong-context pitfalls: information “lost in the middle” and quality loss as context grows.\nConversation state and memory: short-term (this chat) vs. long-term (saved facts); summarizing old turns.\nWhen long context is enough and retrieval is not needed (preview of session 6).\nCost tools: shorter prompts and prompt caching.\n\nSecurity preview\n\nPrompt injection in one example: text in the input that tries to override your instructions (full treatment in session 12).\n\n\n\n\n\n\n\nTime\nActivity\n\n\n\n\n0:00 to 0:50\nConcepts: prompts as assets\n\n\n0:50 to 1:20\nConcepts: context engineering\n\n\n1:20 to 1:55\nHands-on (below)\n\n\n1:55 to 2:00\nWrap-up\n\n\n\n\n\n\nA prompt playground first, then the notebook. Students read, run and change it; no coding from scratch.\n\nIn the Claude Console Workbench or the OpenAI Playground, iterate a system prompt that labels financial news headlines as positive, negative or neutral. No code.\nIn the notebook, run three versions (zero-shot, few-shot with 3 examples, few-shot with 15) on a 200-headline dev set, then write a fourth version.\nCompare accuracy (with confidence intervals), tokens used and cost. Decide which prompt goes to “production”, run it once on a 300-headline test set, and defend it with the numbers.\n\n\n\n\n\n\n\nDataset\nWhy it fits\nLicense\n\n\n\n\nzeroshot/twitter-financial-news-sentiment\nLabeled financial news headlines (10K to 100K rows), short and business relevant. The labels let students measure each prompt version\nMIT\n\n\n\n\n\n\n\nAnthropic: Effective context engineering for AI agents (Sep 2025).\nStanford CS25 V6: Andrew Lampinen’s talk on what models learn from their parameters vs. from the context, a good bridge to “fine-tune or put it in the prompt?”.\nStanford CS329Z, lecture 2, and CS224V on context management, for instructors who want more depth.\n\n\n\n\n\nDeepLearning.AI: Context Engineering (Chroma). The full course is about 20 hours, so assign selected lessons only.\n\n\n← Session 4 · Overview · Session 6 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "5 · Prompt and context engineering"
     ]
@@ -1677,7 +1725,7 @@
     "section": "",
     "text": "Once the output is structured (session 3) and the team can measure it (session 4), the next lever is what goes into the model. “Context engineering” is the 2025 to 2026 framing: the skill is assembling the right instructions, examples, data and memory, not finding magic words. Industry data shows that most teams still write prompts by hand (see evidence), so this is a skill students will use immediately.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "5 · Prompt and context engineering"
     ]
@@ -1689,7 +1737,7 @@
     "section": "",
     "text": "Writing a good prompt\n\nThe anatomy: role, task, context, constraints, output format, examples.\nZero-shot vs. few-shot (adding examples), and how to pick good examples.\nStep-by-step instructions and asking the model to reason, and when reasoning models make this unnecessary.\nSystem prompts: personas, tone and brand voice, rules the model must always follow.\nReducing hallucinations: allow “I don’t know”, require quotes or sources, separate facts from opinions.\n\nPrompts as business assets\n\nVersioning prompts like code, keeping a prompt library, and testing changes (A/B on the dev set, with the method from session 4).\nPrompt sensitivity: small wording changes, big result changes, and why testing beats intuition.\n\nContext engineering\n\nThe context window as a budget: instructions, examples, data, memory and tool results all compete for space and cost.\nOrdering and formatting context (sections, tables, delimiters).\nLong-context pitfalls: information “lost in the middle” and quality loss as context grows.\nConversation state and memory: short-term (this chat) vs. long-term (saved facts); summarizing old turns.\nWhen long context is enough and retrieval is not needed (preview of session 6).\nCost tools: shorter prompts and prompt caching.\n\nSecurity preview\n\nPrompt injection in one example: text in the input that tries to override your instructions (full treatment in session 12).",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "5 · Prompt and context engineering"
     ]
@@ -1701,7 +1749,7 @@
     "section": "",
     "text": "Time\nActivity\n\n\n\n\n0:00 to 0:50\nConcepts: prompts as assets\n\n\n0:50 to 1:20\nConcepts: context engineering\n\n\n1:20 to 1:55\nHands-on (below)\n\n\n1:55 to 2:00\nWrap-up",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "5 · Prompt and context engineering"
     ]
@@ -1713,7 +1761,7 @@
     "section": "",
     "text": "A prompt playground first, then the notebook. Students read, run and change it; no coding from scratch.\n\nIn the Claude Console Workbench or the OpenAI Playground, iterate a system prompt that labels financial news headlines as positive, negative or neutral. No code.\nIn the notebook, run three versions (zero-shot, few-shot with 3 examples, few-shot with 15) on a 200-headline dev set, then write a fourth version.\nCompare accuracy (with confidence intervals), tokens used and cost. Decide which prompt goes to “production”, run it once on a 300-headline test set, and defend it with the numbers.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "5 · Prompt and context engineering"
     ]
@@ -1725,7 +1773,7 @@
     "section": "",
     "text": "Dataset\nWhy it fits\nLicense\n\n\n\n\nzeroshot/twitter-financial-news-sentiment\nLabeled financial news headlines (10K to 100K rows), short and business relevant. The labels let students measure each prompt version\nMIT",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "5 · Prompt and context engineering"
     ]
@@ -1737,7 +1785,7 @@
     "section": "",
     "text": "Anthropic: Effective context engineering for AI agents (Sep 2025).\nStanford CS25 V6: Andrew Lampinen’s talk on what models learn from their parameters vs. from the context, a good bridge to “fine-tune or put it in the prompt?”.\nStanford CS329Z, lecture 2, and CS224V on context management, for instructors who want more depth.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "5 · Prompt and context engineering"
     ]
@@ -1749,7 +1797,7 @@
     "section": "",
     "text": "DeepLearning.AI: Context Engineering (Chroma). The full course is about 20 hours, so assign selected lessons only.\n\n\n← Session 4 · Overview · Session 6 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 2 · Working with LLMs",
       "5 · Prompt and context engineering"
     ]
@@ -1761,7 +1809,7 @@
     "section": "",
     "text": "Module 3 · Agent Engineering: engineer the system · 2 hours\n← Session 6 · Overview · Session 8 →\n\n\nBy the end of this session, students can explain how an LLM “uses tools”, read a 60-line agent written in plain Python, connect the agent to a company’s data safely, and explain what MCP standardizes.\n\n\n\nEverything so far (structured outputs, context, retrieval) can become a tool. Students discover they already have the building blocks of an agent. Following CS329Z, the agent is shown in plain Python before any framework, so session 8 can show what a framework adds.\n\n\n\nFrom answering to acting\n\nWhat a tool is: a function, an API, a SQL query, a calculator, a search.\nWhy LLMs should not do math or look up numbers “in their head”: the tool does it, the model decides when.\n\nFunction calling\n\nDescribing a tool to the model: name, purpose and typed arguments (a schema, like session 3).\nThe model chooses a tool and its arguments; your code runs it. The model never touches the data directly.\nWriting good tool descriptions is prompt engineering for tools.\n\nThe agent loop\n\nReason → act → observe, repeated until done.\nStop conditions and a maximum number of steps (an agent must never loop forever).\nErrors returned to the model as information, so it can recover.\n\nSafe tool design for business data\n\nRead-only tools first; write actions (send, update, pay) need approval.\nValidating arguments and limiting what a tool can return.\nTools for analytics: SQL and text-to-SQL, pandas summaries, KPI calculators, internal APIs.\n\nMCP (Model Context Protocol)\n\nThe problem it solves: every app × every data source = too many custom connections.\nThe pieces: host app, client, server; what a server exposes (tools, resources, prompts); local vs. remote servers.\nThe ecosystem: the same server works in Claude, ChatGPT, Microsoft Copilot, VS Code and custom agents. MCP is now vendor-neutral under the Linux Foundation’s Agentic AI Foundation.\nSecurity: only connect servers you trust, and give them the least access possible.\n\nAgent vs. chatbot vs. workflow (preview of session 9)\n\n\n\n\n\n\nTime\nActivity\n\n\n\n\n0:00 to 0:45\nConcepts: tools and the loop\n\n\n0:45 to 1:05\nConcepts: MCP\n\n\n1:05 to 1:50\nHands-on: the lab\n\n\n1:50 to 2:00\nWrap-up\n\n\n\n\n\n\nStudents read, run and change it; no coding from scratch.\n\nRead the agent loop (about 60 lines) and the three sales tools.\nRun it offline with the scripted mock model, then with a real model.\nWatch the agent find the underperforming store and explain why.\nSee the same tools exposed through an MCP server.\nMeasure tool-selection accuracy on a small test set.\n\n\n\n\n\n\n\nDataset\nWhy it fits\nLicense\n\n\n\n\nAcme Outdoor weekly sales (in the lab)\nSynthetic retail data (6 stores, 4 categories, 12 weeks) with one store built to decline, so the agent has something real to find\nGenerated for the course (MIT)\n\n\ngretelai/synthetic_text_to_sql (optional)\nQuestions paired with SQL queries across business domains, to discuss and test text-to-SQL tools\nApache 2.0\n\n\n\n\n\n\n\nHF Agents Course, unit 1: an agent from scratch.\nMCP: introduction and the MCP Python SDK.\nStanford CS329Z, lecture 4 (tool use, function calling and MCP).\n\n\n\n\n\nDataCamp: Introduction to Model Context Protocol (MCP) (3 h).\nDeepLearning.AI: MCP, Build Rich-Context AI Apps with Anthropic.\n\n\nNote for instructors: the lab uses MCP Python SDK 2.x, where the server class is MCPServer. Many 2025 tutorials, including these short courses, use the 1.x name FastMCP.\n\n\n← Session 6 · Overview · Session 8 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "7 · Tool calling, the agent loop and MCP"
     ]
@@ -1773,7 +1821,7 @@
     "section": "",
     "text": "Everything so far (structured outputs, context, retrieval) can become a tool. Students discover they already have the building blocks of an agent. Following CS329Z, the agent is shown in plain Python before any framework, so session 8 can show what a framework adds.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "7 · Tool calling, the agent loop and MCP"
     ]
@@ -1785,7 +1833,7 @@
     "section": "",
     "text": "From answering to acting\n\nWhat a tool is: a function, an API, a SQL query, a calculator, a search.\nWhy LLMs should not do math or look up numbers “in their head”: the tool does it, the model decides when.\n\nFunction calling\n\nDescribing a tool to the model: name, purpose and typed arguments (a schema, like session 3).\nThe model chooses a tool and its arguments; your code runs it. The model never touches the data directly.\nWriting good tool descriptions is prompt engineering for tools.\n\nThe agent loop\n\nReason → act → observe, repeated until done.\nStop conditions and a maximum number of steps (an agent must never loop forever).\nErrors returned to the model as information, so it can recover.\n\nSafe tool design for business data\n\nRead-only tools first; write actions (send, update, pay) need approval.\nValidating arguments and limiting what a tool can return.\nTools for analytics: SQL and text-to-SQL, pandas summaries, KPI calculators, internal APIs.\n\nMCP (Model Context Protocol)\n\nThe problem it solves: every app × every data source = too many custom connections.\nThe pieces: host app, client, server; what a server exposes (tools, resources, prompts); local vs. remote servers.\nThe ecosystem: the same server works in Claude, ChatGPT, Microsoft Copilot, VS Code and custom agents. MCP is now vendor-neutral under the Linux Foundation’s Agentic AI Foundation.\nSecurity: only connect servers you trust, and give them the least access possible.\n\nAgent vs. chatbot vs. workflow (preview of session 9)",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "7 · Tool calling, the agent loop and MCP"
     ]
@@ -1797,7 +1845,7 @@
     "section": "",
     "text": "Time\nActivity\n\n\n\n\n0:00 to 0:45\nConcepts: tools and the loop\n\n\n0:45 to 1:05\nConcepts: MCP\n\n\n1:05 to 1:50\nHands-on: the lab\n\n\n1:50 to 2:00\nWrap-up",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "7 · Tool calling, the agent loop and MCP"
     ]
@@ -1809,7 +1857,7 @@
     "section": "",
     "text": "Students read, run and change it; no coding from scratch.\n\nRead the agent loop (about 60 lines) and the three sales tools.\nRun it offline with the scripted mock model, then with a real model.\nWatch the agent find the underperforming store and explain why.\nSee the same tools exposed through an MCP server.\nMeasure tool-selection accuracy on a small test set.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "7 · Tool calling, the agent loop and MCP"
     ]
@@ -1821,7 +1869,7 @@
     "section": "",
     "text": "Dataset\nWhy it fits\nLicense\n\n\n\n\nAcme Outdoor weekly sales (in the lab)\nSynthetic retail data (6 stores, 4 categories, 12 weeks) with one store built to decline, so the agent has something real to find\nGenerated for the course (MIT)\n\n\ngretelai/synthetic_text_to_sql (optional)\nQuestions paired with SQL queries across business domains, to discuss and test text-to-SQL tools\nApache 2.0",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "7 · Tool calling, the agent loop and MCP"
     ]
@@ -1833,7 +1881,7 @@
     "section": "",
     "text": "HF Agents Course, unit 1: an agent from scratch.\nMCP: introduction and the MCP Python SDK.\nStanford CS329Z, lecture 4 (tool use, function calling and MCP).",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "7 · Tool calling, the agent loop and MCP"
     ]
@@ -1845,7 +1893,7 @@
     "section": "",
     "text": "DataCamp: Introduction to Model Context Protocol (MCP) (3 h).\nDeepLearning.AI: MCP, Build Rich-Context AI Apps with Anthropic.\n\n\nNote for instructors: the lab uses MCP Python SDK 2.x, where the server class is MCPServer. Many 2025 tutorials, including these short courses, use the 1.x name FastMCP.\n\n\n← Session 6 · Overview · Session 8 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "7 · Tool calling, the agent loop and MCP"
     ]
@@ -1857,7 +1905,7 @@
     "section": "",
     "text": "Module 3 · Agent Engineering: engineer the system · 2 hours\n← Session 8 · Overview · Session 10 →\n\n\nBy the end of this session, students can map a business process to the right level of AI autonomy, choose among the standard workflow patterns, and decide with data whether an agent is worth its extra cost.\n\n\n\nWith a reliable agent in hand, the question becomes how to organize the work. Often the answer is not an agent: 80% of production cases use predefined workflows, and Gartner expects over 40% of agent projects to be canceled by 2027 (see evidence). This is where business analytics students shine: process mapping, cost-benefit and measurement.\n\n\n\nThe autonomy spectrum\n\nSingle call → chain of calls → workflow → agent → multi-agent system.\nMore autonomy = more flexibility, but also more cost, latency and unpredictability.\nWhen not to use an agent: stable processes with known steps.\n\nWorkflow patterns (Anthropic’s reference list)\n\nPrompt chaining: fixed steps, each feeding the next.\nRouting: classify the input, then send it to the right handler.\nParallelization: split a job, or ask several times and vote.\nOrchestrator and workers: one model plans, others execute.\nEvaluator and optimizer: one model drafts, another critiques, repeat.\n\nFeedback loops (“loop engineering”)\n\nSuccess criteria a machine can check.\nVerifiers and evaluators inside the loop.\nStop conditions, budgets (steps, tokens, money) and escalation to a person.\nWhere the term comes from, and a caveat: it is spreading in industry (IBM, LangChain), but the only empirical study so far (Lulla et al., 2026) is about coding agents and finds no systematic evidence of benefits yet.\n\nMulti-agent systems\n\nWhen several specialized agents help, and why they often fail: coordination, cost, errors that compound.\n\nDesigning for people\n\nHuman-in-the-loop checkpoints and handoffs.\nMapping an existing business process (as in a process diagram) to a workflow before writing any prompt.\n\nMeasuring the choice\n\nAccuracy, cost per task, latency and the number of human interventions.\n\n\n\n\n\n\n\n\n\n\n\nTime\nActivity\n\n\n\n\n0:00 to 0:15\nExercise: map a customer-support process on the whiteboard\n\n\n0:15 to 1:05\nConcepts above\n\n\n1:05 to 1:50\nHands-on mini experiment (below)\n\n\n1:50 to 2:00\nDebrief: when is the agent worth it?\n\n\n\n\n\n\nStudents read, run and change it; no coding from scratch. Handle 50 customer support messages (100 if time allows) three ways:\n\nA fixed workflow: classify → route → draft a reply from a template.\nA single agent with the same tools.\nAn evaluator-optimizer loop: draft, critique against a checklist, revise.\n\nCompare accuracy (routing vs. the true labels), cost per message, latency and how often a human would need to step in. Recommend one design, with numbers.\n\n\n\n\n\n\nDataset\nWhy it fits\nLicense\n\n\n\n\nbitext customer support dataset\nCustomer messages with true categories and intents (so routing accuracy can be measured) and sample responses (useful for the evaluator’s checklist)\nCDLA-Sharing-1.0\n\n\n\n\n\n\n\nAnthropic: Building effective agents: the reference for workflow patterns.\nLangChain: The art of loop engineering and IBM: What is loop engineering?.\nLulla et al. (2026), Loop Engineering and Measuring Agents in Production: what the evidence says.\nDeepLearning.AI: Loop Engineering with LangChain Deep Agents (about 1 h 15 min).\nStanford CS329Z, lectures 6 and 8 (design patterns, multi-agent systems and why they fail).\n\n\n\n\n\nDataCamp: Multi-Agent Systems with LangGraph.\n\n\n← Session 8 · Overview · Session 10 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "9 · Workflows and loops"
     ]
@@ -1869,7 +1917,7 @@
     "section": "",
     "text": "With a reliable agent in hand, the question becomes how to organize the work. Often the answer is not an agent: 80% of production cases use predefined workflows, and Gartner expects over 40% of agent projects to be canceled by 2027 (see evidence). This is where business analytics students shine: process mapping, cost-benefit and measurement.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "9 · Workflows and loops"
     ]
@@ -1881,7 +1929,7 @@
     "section": "",
     "text": "The autonomy spectrum\n\nSingle call → chain of calls → workflow → agent → multi-agent system.\nMore autonomy = more flexibility, but also more cost, latency and unpredictability.\nWhen not to use an agent: stable processes with known steps.\n\nWorkflow patterns (Anthropic’s reference list)\n\nPrompt chaining: fixed steps, each feeding the next.\nRouting: classify the input, then send it to the right handler.\nParallelization: split a job, or ask several times and vote.\nOrchestrator and workers: one model plans, others execute.\nEvaluator and optimizer: one model drafts, another critiques, repeat.\n\nFeedback loops (“loop engineering”)\n\nSuccess criteria a machine can check.\nVerifiers and evaluators inside the loop.\nStop conditions, budgets (steps, tokens, money) and escalation to a person.\nWhere the term comes from, and a caveat: it is spreading in industry (IBM, LangChain), but the only empirical study so far (Lulla et al., 2026) is about coding agents and finds no systematic evidence of benefits yet.\n\nMulti-agent systems\n\nWhen several specialized agents help, and why they often fail: coordination, cost, errors that compound.\n\nDesigning for people\n\nHuman-in-the-loop checkpoints and handoffs.\nMapping an existing business process (as in a process diagram) to a workflow before writing any prompt.\n\nMeasuring the choice\n\nAccuracy, cost per task, latency and the number of human interventions.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "9 · Workflows and loops"
     ]
@@ -1893,7 +1941,7 @@
     "section": "",
     "text": "Time\nActivity\n\n\n\n\n0:00 to 0:15\nExercise: map a customer-support process on the whiteboard\n\n\n0:15 to 1:05\nConcepts above\n\n\n1:05 to 1:50\nHands-on mini experiment (below)\n\n\n1:50 to 2:00\nDebrief: when is the agent worth it?",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "9 · Workflows and loops"
     ]
@@ -1905,7 +1953,7 @@
     "section": "",
     "text": "Students read, run and change it; no coding from scratch. Handle 50 customer support messages (100 if time allows) three ways:\n\nA fixed workflow: classify → route → draft a reply from a template.\nA single agent with the same tools.\nAn evaluator-optimizer loop: draft, critique against a checklist, revise.\n\nCompare accuracy (routing vs. the true labels), cost per message, latency and how often a human would need to step in. Recommend one design, with numbers.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "9 · Workflows and loops"
     ]
@@ -1917,7 +1965,7 @@
     "section": "",
     "text": "Dataset\nWhy it fits\nLicense\n\n\n\n\nbitext customer support dataset\nCustomer messages with true categories and intents (so routing accuracy can be measured) and sample responses (useful for the evaluator’s checklist)\nCDLA-Sharing-1.0",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "9 · Workflows and loops"
     ]
@@ -1929,7 +1977,7 @@
     "section": "",
     "text": "Anthropic: Building effective agents: the reference for workflow patterns.\nLangChain: The art of loop engineering and IBM: What is loop engineering?.\nLulla et al. (2026), Loop Engineering and Measuring Agents in Production: what the evidence says.\nDeepLearning.AI: Loop Engineering with LangChain Deep Agents (about 1 h 15 min).\nStanford CS329Z, lectures 6 and 8 (design patterns, multi-agent systems and why they fail).",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "9 · Workflows and loops"
     ]
@@ -1941,7 +1989,7 @@
     "section": "",
     "text": "DataCamp: Multi-Agent Systems with LangGraph.\n\n\n← Session 8 · Overview · Session 10 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 3 · Agent engineering",
       "9 · Workflows and loops"
     ]
@@ -1953,7 +2001,7 @@
     "section": "",
     "text": "Module 4 · AI Application Engineering: evaluate and ship the solution · 2 hours\n← Session 10 · Overview · Session 12 →\n\n\nBy the end of this session, students can evaluate open-ended answers, RAG and agents, use an LLM as a judge without fooling themselves, and monitor an app after launch so that a drop in quality is caught before users notice.\n\n\n\nSession 4 taught the foundations (test sets, metrics, confidence intervals, error analysis) on tasks with one right answer. Now the system is complete and deployed (session 10), so this session covers what is harder and only makes sense at this point: open-ended answers, multi-step agents, and life after launch.\nIt is also the most valuable session for the job market: 87% of teams run evaluations and 70% use LLM judges, but only 12% are very confident they would catch a drop in quality (see evidence). Business analytics students already have the statistics this requires.\n\n\n\nFrom foundations to full systems\n\nWhat carries over from session 4: dev and test sets, metrics, confidence intervals, error analysis, the scorecard.\nWhat is new: answers with no single right version, many steps per task, and real users after launch.\n\nMetrics by layer (the first two rows were covered in session 4)\n\n\n\n\n\n\n\nLayer\nWhat to measure\n\n\n\n\nStructured outputs\nSchema compliance, field accuracy\n\n\nClassification and routing\nAccuracy, precision and recall, confusion matrix\n\n\nRAG\nRetrieval recall@k, faithfulness, answer relevance\n\n\nTool calling\nTool selection, argument correctness\n\n\nAgents\nTask completion, the path taken (trajectory), steps and cost per task\n\n\nBusiness app\nCost per task, latency, user satisfaction, business value\n\n\n\nLLM-as-judge\n\nWhen to use it: open-ended answers where exact checks do not work.\nWriting the rubric: simple pass/fail criteria are easier to trust than 1-to-10 scales.\nPairwise comparisons: “which of these two answers is better?”\nKnown biases: position, length, a model favoring its own style.\nCalibrating the judge against a sample of human labels, and deciding when it can be trusted.\n\nHuman evaluation\n\nWho labels (people who know the business), labeling guidelines, and agreement between raters (Cohen’s kappa in one slide).\n\nEvaluating RAG\n\nRetrieval: did we find the right passage (recall@k)?\nGeneration: is the answer supported by the passage (faithfulness), and does it answer the question (relevance)?\nAlways report the two separately, so the team knows which part to fix.\n\nEvaluating agents\n\nThe outcome: was the task completed?\nThe path (trajectory): right tools, right order, wasted steps, arguments that were wrong.\nCost and steps per task, and safety: did the agent try something it was not allowed to do?\n\nObservability\n\nTracing every request: inputs, context, tool calls, outputs, cost and latency, with the framework’s tracing (session 8).\nUsing traces for error analysis: the same “read the failures” habit from session 4, on real traffic.\n\nReliability after launch\n\nMonitoring quality, cost and latency over time; drift when user questions change or the provider updates the model.\nRegression tests: rerun the test set whenever a prompt, model or tool changes, like unit tests for software.\nOnline signals: thumbs up or down, escalations to a human, A/B tests with real users.\nThe flywheel: every production failure becomes a new test example.\nAdversarial testing (red-teaming), continued in session 12.\n\n\n\n\n\n\n\n\n\n\n\nTime\nActivity\n\n\n\n\n0:00 to 0:10\nRecap: what carries over from session 4\n\n\n0:10 to 1:00\nConcepts: judges, human labels, RAG and agent evaluation\n\n\n1:00 to 1:20\nConcepts: observability, monitoring and regression tests\n\n\n1:20 to 1:55\nHands-on (below)\n\n\n1:55 to 2:00\nFinal report briefing\n\n\n\n\n\n\nStudents read, run and change it; no coding from scratch.\n\nAnswer 30 FinanceBench questions from their evidence passages, and score the answers with an LLM judge.\nHand-label 20 answers and measure how often the judge agrees with the humans.\nScore the session 8 agent’s trajectories on Acme Outdoor questions: right tools, right order, steps used.\nChange one prompt and run a regression test: compare before and after with the paired bootstrap from session 4.\nApply the same pipeline to the team’s own app.\n\n\n\n\n\n\n\nDataset\nWhy it fits\nLicense\n\n\n\n\nPatronusAI/financebench\n150 questions with reference answers and evidence: a ready-made golden set\nCC BY-NC 4.0\n\n\nAcme Outdoor weekly sales (from the session 7 lab)\nQuestions with known answers, so agent trajectories can be checked\nGenerated for the course (MIT)\n\n\nThe team’s own test set\nBuilt since session 4\nTeam’s\n\n\n\n\n\n\n\nAnthropic: Demystifying evals for AI agents: how to evaluate multi-step agents.\nStanford CS329T syllabus: a whole course on building and evaluating agentic systems.\nStanford CME 295, lecture 8 (LLM-as-a-judge and agent evaluation).\nHF Agents Course, bonus unit 2: observability and evaluation of agents.\n\n\n\n\n\nDeepLearning.AI: Evaluating AI Agents (Arize, about 2 h 40 min).\n\n\n← Session 10 · Overview · Session 12 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "11 · Evaluating apps and agents"
     ]
@@ -1965,7 +2013,7 @@
     "section": "",
     "text": "Session 4 taught the foundations (test sets, metrics, confidence intervals, error analysis) on tasks with one right answer. Now the system is complete and deployed (session 10), so this session covers what is harder and only makes sense at this point: open-ended answers, multi-step agents, and life after launch.\nIt is also the most valuable session for the job market: 87% of teams run evaluations and 70% use LLM judges, but only 12% are very confident they would catch a drop in quality (see evidence). Business analytics students already have the statistics this requires.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "11 · Evaluating apps and agents"
     ]
@@ -1977,7 +2025,7 @@
     "section": "",
     "text": "From foundations to full systems\n\nWhat carries over from session 4: dev and test sets, metrics, confidence intervals, error analysis, the scorecard.\nWhat is new: answers with no single right version, many steps per task, and real users after launch.\n\nMetrics by layer (the first two rows were covered in session 4)\n\n\n\n\n\n\n\nLayer\nWhat to measure\n\n\n\n\nStructured outputs\nSchema compliance, field accuracy\n\n\nClassification and routing\nAccuracy, precision and recall, confusion matrix\n\n\nRAG\nRetrieval recall@k, faithfulness, answer relevance\n\n\nTool calling\nTool selection, argument correctness\n\n\nAgents\nTask completion, the path taken (trajectory), steps and cost per task\n\n\nBusiness app\nCost per task, latency, user satisfaction, business value\n\n\n\nLLM-as-judge\n\nWhen to use it: open-ended answers where exact checks do not work.\nWriting the rubric: simple pass/fail criteria are easier to trust than 1-to-10 scales.\nPairwise comparisons: “which of these two answers is better?”\nKnown biases: position, length, a model favoring its own style.\nCalibrating the judge against a sample of human labels, and deciding when it can be trusted.\n\nHuman evaluation\n\nWho labels (people who know the business), labeling guidelines, and agreement between raters (Cohen’s kappa in one slide).\n\nEvaluating RAG\n\nRetrieval: did we find the right passage (recall@k)?\nGeneration: is the answer supported by the passage (faithfulness), and does it answer the question (relevance)?\nAlways report the two separately, so the team knows which part to fix.\n\nEvaluating agents\n\nThe outcome: was the task completed?\nThe path (trajectory): right tools, right order, wasted steps, arguments that were wrong.\nCost and steps per task, and safety: did the agent try something it was not allowed to do?\n\nObservability\n\nTracing every request: inputs, context, tool calls, outputs, cost and latency, with the framework’s tracing (session 8).\nUsing traces for error analysis: the same “read the failures” habit from session 4, on real traffic.\n\nReliability after launch\n\nMonitoring quality, cost and latency over time; drift when user questions change or the provider updates the model.\nRegression tests: rerun the test set whenever a prompt, model or tool changes, like unit tests for software.\nOnline signals: thumbs up or down, escalations to a human, A/B tests with real users.\nThe flywheel: every production failure becomes a new test example.\nAdversarial testing (red-teaming), continued in session 12.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "11 · Evaluating apps and agents"
     ]
@@ -1989,7 +2037,7 @@
     "section": "",
     "text": "Time\nActivity\n\n\n\n\n0:00 to 0:10\nRecap: what carries over from session 4\n\n\n0:10 to 1:00\nConcepts: judges, human labels, RAG and agent evaluation\n\n\n1:00 to 1:20\nConcepts: observability, monitoring and regression tests\n\n\n1:20 to 1:55\nHands-on (below)\n\n\n1:55 to 2:00\nFinal report briefing",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "11 · Evaluating apps and agents"
     ]
@@ -2001,7 +2049,7 @@
     "section": "",
     "text": "Students read, run and change it; no coding from scratch.\n\nAnswer 30 FinanceBench questions from their evidence passages, and score the answers with an LLM judge.\nHand-label 20 answers and measure how often the judge agrees with the humans.\nScore the session 8 agent’s trajectories on Acme Outdoor questions: right tools, right order, steps used.\nChange one prompt and run a regression test: compare before and after with the paired bootstrap from session 4.\nApply the same pipeline to the team’s own app.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "11 · Evaluating apps and agents"
     ]
@@ -2013,7 +2061,7 @@
     "section": "",
     "text": "Dataset\nWhy it fits\nLicense\n\n\n\n\nPatronusAI/financebench\n150 questions with reference answers and evidence: a ready-made golden set\nCC BY-NC 4.0\n\n\nAcme Outdoor weekly sales (from the session 7 lab)\nQuestions with known answers, so agent trajectories can be checked\nGenerated for the course (MIT)\n\n\nThe team’s own test set\nBuilt since session 4\nTeam’s",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "11 · Evaluating apps and agents"
     ]
@@ -2025,7 +2073,7 @@
     "section": "",
     "text": "Anthropic: Demystifying evals for AI agents: how to evaluate multi-step agents.\nStanford CS329T syllabus: a whole course on building and evaluating agentic systems.\nStanford CME 295, lecture 8 (LLM-as-a-judge and agent evaluation).\nHF Agents Course, bonus unit 2: observability and evaluation of agents.",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "11 · Evaluating apps and agents"
     ]
@@ -2037,7 +2085,7 @@
     "section": "",
     "text": "DeepLearning.AI: Evaluating AI Agents (Arize, about 2 h 40 min).\n\n\n← Session 10 · Overview · Session 12 →",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "11 · Evaluating apps and agents"
     ]
@@ -2049,7 +2097,7 @@
     "section": "",
     "text": "Session 13 · Final project presentations\nFinal session · 2 hours · About 15 minutes per team, including questions\n← Session 12 · Overview\n\nSuggested format. Each team presents a live demo of its deployed app and covers:\n\nThe business problem and who it helps.\nThe architecture, and why it fits the problem (simple designs are welcome).\nEvaluation results on the team’s test set, with the metrics introduced during the course.\nBusiness value, cost per use and latency.\nSecurity, limitations and what they would do next.\n\nGrading criteria are in grading.\n\n← Session 12 · Overview",
     "crumbs": [
-      "Overview",
+      "Home",
       "Module 4 · Application engineering",
       "13 · Final presentations"
     ]
