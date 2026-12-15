@@ -1,0 +1,5 @@
+openai>=1.0
+pandas>=2.0
+numpy>=1.26
+mcp>=2,<3
+pytest>=8
