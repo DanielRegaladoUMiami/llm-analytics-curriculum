@@ -5,17 +5,12 @@
 
 ---
 
-## At a glance
+## Summary
 
-| Item | Detail |
-|---|---|
-| **Format** | 12 sessions of 2 hours, 2 per week over 6 weeks, plus a final presentation session |
-| **Audience** | **Business school** students in a master's in business analytics, **not** computer science or engineering. They know Python (pandas), statistics and introductory machine learning; no deep learning background is assumed |
-| **Backbone** | Three skills that outlast any tool: **understand the model → engineer the system → evaluate the solution**. Evaluation is taught early (session 4), used every week, and extended to full systems (session 11) |
-| **Running theme** | LLM → LLM with structured outputs → with retrieval → with tools → agent → agentic workflow |
-| **Reference case** | *Acme Outdoor*, a fictional retailer used in every in-class demo. Students apply each session to **their own project** |
-| **Principles** | Concepts over tools · intuition and visuals before math · notebooks students read, run and change (no coding from scratch) · business data in every session · evaluation every week · free tools first |
-| **Cost** | Only the **free tier** of Hugging Face, free Colab or laptops, and one hosted LLM provider paid from the course budget. See [what is free](docs/hugging-face-and-data.md) |
+- **Format:** 12 sessions of 2 hours (2 per week for 6 weeks), plus final presentations.
+- **Audience:** business analytics master's students, not computer science or engineering. They know Python, statistics and introductory machine learning.
+- **Approach:** understand the model, engineer the system, evaluate the solution. Each team applies every session to its own project, using notebooks they read, run and change.
+- **Cost:** free tools first (Hugging Face free tier, Colab, Ollama) plus one hosted LLM provider. See [what is free](docs/hugging-face-and-data.md).
 
 ## Schedule
 
@@ -82,16 +77,6 @@ The project milestones follow the same order: M2 (end of week 2) is the baseline
 - **If you are preparing a session:** open its folder under [`sessions/`](sessions/). Each one lists learning objectives, key topics, a suggested in-class plan, data, free-tier notes, resources, and the suggested homework or project checkpoint. Every link has been checked.
 - **If you are budgeting the course:** read [Hugging Face and data](docs/hugging-face-and-data.md).
 - **If you want to see what a lab feels like:** run the [session 7 sample lab](labs/session-07-agent-from-scratch/README.md). It works offline in mock mode.
-
-## Status
-
-| Part | Status |
-|---|---|
-| Curriculum, evidence, project, stack, logistics | ✅ Draft ready for review |
-| Session 7 lab (agent from scratch + MCP) | ✅ Runnable sample |
-| Notebooks for sessions 1, 3 and 4 | ✅ Sample, ready for review (run free with Ollama, or in Colab with an API key) |
-| Notebooks for the other sessions | ⏳ Same pattern, once the samples are approved (datasets already chosen) |
-| Reference implementation (Acme Outdoor) | ⏳ To build |
 
 ---
 
